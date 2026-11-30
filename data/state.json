@@ -1,30 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Španielske voľby: Krajná pravica môže vstúpiť do vlády",
-      "ts": 1796013414.7657042
-    },
-    {
-      "headline": "Mikaela Shiffrinová po zmenenej stratégii skončila v Killingtone na stupňoch víťazov",
-      "ts": 1796013414.7657042
-    },
-    {
-      "headline": "Zdravotný stav na Slovensku: Problémom sú civilizačné choroby a alkohol",
-      "ts": 1796013414.7657042
-    },
-    {
-      "headline": "Vysoké ceny nafty zvyšujú záujem Slovákov o jazdené elektromobily",
-      "ts": 1796013414.7657042
-    },
-    {
-      "headline": "V Čile zadržali štrnásť francúzskych bežcov za neoprávnený vstup",
-      "ts": 1796013414.7657042
-    },
-    {
-      "headline": "Izrael schválil pilotné nasadenie medzinárodných síl v Pásme Gazy",
-      "ts": 1796013414.7657042
-    },
-    {
       "headline": "Európa hľadá riešenie migrácie v Ruande, päť krajín chce deportovať prvých sto ľudí",
       "ts": 1796017035.5493274
     },
@@ -127,13 +103,79 @@
     {
       "headline": "Slovenský stávkar trafil všetky čísla a vyhral miliónovú výhru",
       "ts": 1796025413.8378196
+    },
+    {
+      "headline": "Žilinka zrušil obvinenia v kauze Kajúcnik",
+      "ts": 1796027857.4018478
+    },
+    {
+      "headline": "Súd oslobodil správkyňu Bašternákovho majetku",
+      "ts": 1796027857.4018478
+    },
+    {
+      "headline": "Izraelská polícia vyšetruje útoky na novinárov",
+      "ts": 1796027857.4018478
+    },
+    {
+      "headline": "Tragická nehoda autobusu v Mjanmarsku",
+      "ts": 1796027857.4018478
+    },
+    {
+      "headline": "Polícia vyšetruje vraždu v obci pri Nitre",
+      "ts": 1796027857.4018478
+    },
+    {
+      "headline": "Ocenenie Roma Spirit pozná svojich víťazov",
+      "ts": 1796027857.4018478
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.1-flash-lite",
     "topics": [
       {
-        "headline": "Pri nehode autobusu v Mjanmarsku zahynulo najmenej 24 ľudí",
+        "headline": "Žilinka zrušil obvinenia v kauze Kajúcnik",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/domov/c/kauza-kajucnik-sa-rozpadla-zilinka-zrusil-vsetky-obvinenia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/3PSzT0D/koniec-kajucnika-maros-zilinka-urobil-sokujuce-rozhodnutie/"
+          ]
+        ],
+        "perex": "Generálny prokurátor Maroš Žilinka zrušil obvinenia šiestich osôb vrátane policajta Jána Čurillu a prokurátora Michala Šúreka. Uznesenie vyšetrovateľa Úradu inšpekčnej služby označil za nezákonné."
+      },
+      {
+        "headline": "Súd oslobodil správkyňu Bašternákovho majetku",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/8Kkwl82/po-vyse-troch-rokoch-a-viacerych-zvratoch-sud-oslobodil-spravkynu-basternakovho-majetku/"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/domov/c/byvala-konkurzna-spravkyna-basternakovho-majetku-uz-nie-je-obzalovana?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Špecializovaný trestný súd oslobodil spod obžaloby bývalú konkurznú správkyňu Lenku Ivanovú. Obžaloba sa týkala porušovania povinnosti pri správe cudzieho majetku, keďže správkyňa nepodala žaloby voči prevodom majetku na blízkych."
+      },
+      {
+        "headline": "Izraelská polícia vyšetruje útoky na novinárov",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/izraelska-policia-vysetruje-dalsie-utoky-na-novinarov-na-zapadnom-brehu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/srkd46H/izraelski-osadnici-mali-zautocit-na-novinarov-na-zapadnom-brehu-jordanu-pripadom-sa-zaobera-policia-izraela/"
+          ]
+        ],
+        "perex": "Izraelské úrady sa zaoberajú incidentmi, pri ktorých mali osadníci na Západnom brehu napadnúť troch novinárov pracujúcich pre zahraničné médiá. Jednému z nich mali útočníci ukradnúť fotoaparát a fyzicky ho napadnúť."
+      },
+      {
+        "headline": "Tragická nehoda autobusu v Mjanmarsku",
         "links": [
           [
             "SME",
@@ -144,74 +186,43 @@
             "https://www.noviny.sk/krimi/1293838-pri-nehode-autobusu-so-stredoskolakmi-v-mjanmarsku-zahynulo-najmenej-24-ludi"
           ]
         ],
-        "perex": "Pri tragickej nehode autobusu v Mjanmarsku prišlo o život najmenej 24 osôb. Vozidlo viezlo devätnásť žiakov, niekoľkých pedagógov a zamestnancov školy."
+        "perex": "Pri nehode autobusu v Mjanmarsku zahynulo najmenej 24 ľudí. Vozidlo prevážalo stredoškolákov, pedagógov a zamestnancov školy."
       },
       {
-        "headline": "Slovenský stávkar trafil všetky čísla a vyhral miliónovú výhru",
+        "headline": "Polícia vyšetruje vraždu v obci pri Nitre",
         "links": [
           [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlRtR3VmUHpQeGN2bFd4TjBCeUI0TGVWQzNQZmVWd2dRdUxGQ1NQTHFQUGpKa3dZX1pJWDhsVDhOMTh3ZjhjZmdOd0ptd3BnOHBjdG5NdUdscTRHWktCVXd3RldSeU1UWlQwQVBfQ3NIMl9NcGVBTFV2RWo4Q0kzMWNpdlBZOWx3ajVVdHpaSXRKVkpvVkNobkZwZVNKQ0YtbmhyZXlpRGZ0NzZGQ1o1elplNUp5Ry1GS2c?oc=5"
+            "Noviny.sk",
+            "https://www.noviny.sk/krimi/1293830-policia-zasahuje-v-obci-pri-nitre-zena-mala-zavrazdit-manzela"
           ]
         ],
-        "perex": "Šťastný stávkar zo Slovenska pred Vianocami správne uhádol všetky vylosované čísla. Podarilo sa mu vyhrať parádnu finančnú sumu."
+        "perex": "Polícia zasahuje v obci pri Nitre, kde malo dôjsť k násilnému činu. Podľa dostupných informácií mala žena zavraždiť svojho manžela."
+      },
+      {
+        "headline": "Ocenenie Roma Spirit pozná svojich víťazov",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/domov/c/ocenenie-roma-spirit-ziskali-viacere-organizacie-aj-jednotlivci?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Teraz.sk",
+            "https://www.teraz.sk/slovensko/ocenenie-roma-spirit-ziskali-opat-via/1011521-clanok.html"
+          ]
+        ],
+        "perex": "Organizácie aj jednotlivci si prevzali ocenenie Roma Spirit za prínos k integrácii a rozvoju rómskych komunít. V kategórii osobnosť bola ocenená Lýdia Šuchová za projekt Veda v osade."
       }
     ],
-    "ts": 1796025413.837812
+    "ts": 1796027857.4018419
   },
   "meta": {
-    "last_collection_ts": 1796026255.8661904,
+    "last_collection_ts": 1796027746.2603254,
     "last_feed_error_ts": 1795930576.63165,
     "last_llm_error_ts": 1796015696.5526435,
-    "last_run_ts": 1796026256.461733,
-    "last_synthesis_ts": 1796025413.837807
+    "last_run_ts": 1796027747.671645,
+    "last_synthesis_ts": 1796027857.4018235
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/domov/c/v-nedelu-bude-chladno-maximalna-teplota-vystupi-na-styri-stupne?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Pozrite si predpoveď počasia.",
-      "pub": 1795940758,
-      "s": "SME",
-      "t": "V nedeľu bude chladno, maximálna teplota vystúpi na štyri stupne",
-      "ts": 1795941338.427187,
-      "u": "97166587558fb10fbb2d"
-    },
-    {
-      "l": "https://www.sme.sk/domov/c/poslanci-budu-od-utorka-pokracovat-v-schodzi-rozhodovat-maju-aj-o-zruseni-trestneho-cinu-prikrmovania?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Poslancov čaká viacero návrhov.",
-      "pub": 1795940119,
-      "s": "SME",
-      "t": "Poslanci budú od utorka pokračovať v schôdzi, rozhodovať majú aj o zrušení trestného činu prikrmovania",
-      "ts": 1795941338.4271903,
-      "u": "1dcebc89e22a27550098"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/meLCdyT/pakistan-vysle-vojakov-do-saudskej-arabie-reaguje-na-utoky-jemenskych-povstalcov/",
-      "p": "Pakistan posilní vojenskú prítomnosť v Saudskej Arábii v rámci obrannej spolupráce oboch krajín. Rozhodnutie prichádza po opakovaných útokoch jemenských povstalcov húsíov na saudskoarabské ciele.",
-      "pub": 1795940826,
-      "s": "Aktuality",
-      "t": "Pakistan vyšle vojakov do Saudskej Arábie. Reaguje na útoky jemenských povstalcov",
-      "ts": 1795941338.4271932,
-      "u": "62444b28cddeb79e8725"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/jNfcDUa/eizenkot-ponukol-netanjahuovi-striedanie-vo-funkcii-premiera-izrael-cakaju-koalicne-rokovania/",
-      "p": "Po októbrových voľbách sa ani jednému z politických blokov nepodarilo získať parlamentnú väčšinu. Netanjahu teraz ponúka svojmu politickému súperovi spoločnú vládu, v ktorej by si striedali premiérsky post.",
-      "pub": 1795940551,
-      "s": "Aktuality",
-      "t": "Eizenkot ponúkol Netanjahuovi striedanie vo funkcii premiéra. Izrael čakajú koaličné rokovania",
-      "ts": 1795941338.4271955,
-      "u": "7ef71a027dcc31aae71c"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/svet/clanok/2087721-gorbacov-sa-mohol-stat-zastupcom-sefa-kgb-odpocuvali-ho-americania-cez-globus-ktory-mu-daroval-bush?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Kto v Moskve presadzoval, aby Michail Gorbačov stúpal na kariérnom rebríčku čoraz vyššie? A prečo tajná služba chcela rozmontovať dar, ktorý už ako šéf Kremľa dostal od amerického prezidenta? Aj o tom porozprával plukovník KGB Alexej Jegorov v rozhovore, ktorý poskytol ruskému časopisu Nacionaľnaja ",
-      "pub": 1795940100,
-      "s": "Pravda",
-      "t": "Gorbačov sa mohol stať zástupcom šéfa KGB. Odpočúvali ho Američania cez glóbus, ktorý mu daroval Bush?",
-      "ts": 1795941338.4272175,
-      "u": "d87d239efc04e994211f"
-    },
     {
       "l": "https://www.sme.sk/svet/c/iran-pouzil-pocas-utokov-na-americke-jednotky-system-starlink-pise-washington-post?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "eherán prísne kontroluje prístup k internetu.",
@@ -3109,6 +3120,123 @@
       "t": "ŠTS oslobodil spod obžaloby bývalú konkurznú správkyňu Bašternákovho majetku",
       "ts": 1796026256.4613583,
       "u": "84544ef018fe57f4d1b5"
+    },
+    {
+      "l": "https://www.sme.sk/kultura/c/to-ze-ste-dokazali-oddialit-zblizenie-s-ruskom-ku-ktoremu-meciar-smeroval-bola-vasa-hviezdna-hodina-hovori-kosatik?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Český autor ponúka zaujímavý odstup od našej interpretácie slovenských dejín a súčasnosti.",
+      "pub": 1796027111,
+      "s": "SME",
+      "t": "To, že ste dokázali oddialiť zblíženie s Ruskom, ku ktorému Mečiar smeroval, bola vaša hviezdna hodina, hovorí Kosatík",
+      "ts": 1796027747.6711574,
+      "u": "6a6d607d9b3b892dc588"
+    },
+    {
+      "l": "https://www.sme.sk/komentare/c/cynicka-obluda-dalsi-vtip-ktory-sa-napisal-uplne-sam?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Lepšiu definíciu hlásnej trúby by už ani nešlo vymyslieť.",
+      "pub": 1796026812,
+      "s": "SME",
+      "t": "Cynická obluda: Ďalší vtip, ktorý sa napísal úplne sám",
+      "ts": 1796027747.6711612,
+      "u": "a0457365b79e6ff844af"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/kauza-kajucnik-sa-rozpadla-zilinka-zrusil-vsetky-obvinenia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Čurillu či prokurátora Šúreka stíhali za údajné lámanie svedkov.",
+      "pub": 1796026677,
+      "s": "SME",
+      "t": "Kauza Kajúcnik sa rozpadla. Žilinka zrušil všetky obvinenia",
+      "ts": 1796027747.671163,
+      "u": "0ad9f0cc093f9caa097c"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/byvala-konkurzna-spravkyna-basternakovho-majetku-uz-nie-je-obzalovana?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Obžaloba sa týkala porušovania povinnosti pri správe cudzieho majetku v štádiu pokusu.",
+      "pub": 1796026651,
+      "s": "SME",
+      "t": "Bývalá konkurzná správkyňa Bašternákovho majetku už nie je obžalovaná",
+      "ts": 1796027747.6711652,
+      "u": "cf0773552004335403d8"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/existujuce-nehnutelnosti-zdrazeli-rychlejsie-nez-nove?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Z regionálneho hľadiska ceny nehnuteľností medzikvartálne vzrástli v šiestich z ôsmich krajov.",
+      "pub": 1796026275,
+      "s": "SME",
+      "t": "Existujúce nehnuteľnosti zdraželi rýchlejšie než nové",
+      "ts": 1796027747.6711662,
+      "u": "1d6c7071b528e52026e5"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2088133-spanielski-vojaci-nato-volby-krajna-pravica-lest-mnohonarodna-brigada?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Víťazstvo pravice v španielskych parlamentných voľbách otvára aj otázku ďalšieho pôsobenia španielskych vojakov v zahraničí. Kým konzervatívna Ľudová strana (PP) podporuje posilňovanie kontingentov NATO, krajne pravicová strana Vox v minulosti kritizovala rozsah zahraničných vojenských misií.",
+      "pub": 1796027402,
+      "s": "Pravda",
+      "t": "Odídu španielski vojaci zo Slovenska? Predstavitelia pravice už o zahraničných misiách hovorili",
+      "ts": 1796027747.6711679,
+      "u": "bc152600117fa9021f65"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2088127-zilinka-zrusil-obvinenia-curillu-sureka-a-dalsich-vysetrovatel-podla-neho-porusil-zakladnu-zasadu-trestneho-konania?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Generálny prokurátor Maroš Žilinka zrušil obvinenia šiestich osôb vrátane policajta Jána Čurillu a prokurátora Michala Šúreka v kauze Kajúcnik. Uznesenie vyšetrovateľa Úradu inšpekčnej služby (ÚIS) označil za nezákonné a neopodstatnené. Vyšetrovateľovi zároveň uložil, aby vo veci opätovne konal a ro",
+      "pub": 1796026800,
+      "s": "Pravda",
+      "t": "Žilinka zrušil obvinenia Čurillu a jeho kolegov. Odhalil zásadné pochybenia vyšetrovateľa",
+      "ts": 1796027747.6711707,
+      "u": "6779cb56766c26def192"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2088119-basternak-prevadzal-majetok-na-blizkych-spravkyna-nepodala-zaloby-kauza-ma-prekvapivy-verdikt?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Špecializovaný trestný súd (ŠTS) v Pezinku oslobodil spod obžaloby Lenku I., bývalú konkurznú správkyňu majetku Ladislava Bašternáka. Obžaloba bola podaná pre zločin porušovania povinnosti pri správe cudzieho majetku v štádiu pokusu. Podľa súdu skutok nie je trestným činom.",
+      "pub": 1796026260,
+      "s": "Pravda",
+      "t": "Bašternák prevádzal majetok na blízkych, správkyňa nepodala žaloby. Kauza má prekvapivý verdikt",
+      "ts": 1796027747.6711721,
+      "u": "a1e777a8fb3305d920d2"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/sud-oslobodil-byvalu-konkurznu-spra/1011530-clanok.html",
+      "p": "Lenka I. ešte ako konkurzná správkyňa nepodala odporovacie žaloby voči právnym úkonom Bašternáka, ktorými previedol časť majetku na svojich blízkych ešte pred odsúdením.",
+      "pub": 1796026080,
+      "s": "Teraz.sk",
+      "t": "Súd oslobodil bývalú konkurznú správkyňu Bašternákovho majetku",
+      "ts": 1796027747.6711738,
+      "u": "b22ca67dd1972396eb6b"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/radime-chronicka-obstrukcna-chorob/1011528-clanok.html",
+      "p": "CHOCHP je chronické ochorenie, pri ktorom dochádza k zúženiu dýchacích ciest a obmedzeniu prúdenia vzduchu do pľúc.",
+      "pub": 1796025900,
+      "s": "Teraz.sk",
+      "t": "Radíme: Chronická obštrukčná choroba pľúc sa často rozvíja nenápadne",
+      "ts": 1796027747.6711752,
+      "u": "d16316fa8f655943f344"
+    },
+    {
+      "l": "https://www.noviny.sk/krimi/1293853-kosice-auto-zrazilo-chodkynu-smrtelna-nehoda",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "V Košiciach zrazilo auto chodkyňu. Žena na mieste zraneniam podľahla",
+      "ts": 1796027747.6711767,
+      "u": "b44c2cc2e9d5d692bce6"
+    },
+    {
+      "l": "https://www.noviny.sk/slovensko/1293852-zilinka-curillovci-zrusenie-obvinenia-kajucnik",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Žilinka zrušil obvinenia „čurillovcov“ v kauze Kajúcnik. Označil ich za nezákonné",
+      "ts": 1796027747.6711783,
+      "u": "6c59b8cbf2fa319cdaa1"
+    },
+    {
+      "l": "https://www.noviny.sk/ranne-noviny/1293843-pocasie-s-miriam-jarosovou",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Počasie s Miriam JAROŠOVOU",
+      "ts": 1796027747.6711795,
+      "u": "422f9358e7f982f542f4"
     }
   ],
   "recent_alerts": [
@@ -5062,6 +5190,29 @@
       },
       "title": "Polícia zasahuje v obci pri Nitre. Žena mala zavraždiť manžela",
       "ts": 1796024143.1123257
+    },
+    {
+      "links": [
+        "https://www.sme.sk/domov/c/kauza-kajucnik-sa-rozpadla-zilinka-zrusil-vsetky-obvinenia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+        "https://www.pravda.sk/spravy/domace/clanok/2088127-zilinka-zrusil-obvinenia-curillu-sureka-a-dalsich-vysetrovatel-podla-neho-porusil-zakladnu-zasadu-trestneho-konania?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+        "https://www.noviny.sk/slovensko/1293852-zilinka-curillovci-zrusenie-obvinenia-kajucnik"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Generálny prokurátor Maroš Žilinka zrušil obvinenia v kauze Kajúcnik, čo má zásadný dopad na verejné dianie a slovenské justičné prostredie.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "crime",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": false,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Kauza Kajúcnik sa rozpadla. Žilinka zrušil všetky obvinenia",
+      "ts": 1796027750.1046605
     }
   ],
   "seen": {
@@ -5216,7 +5367,6 @@
     "0444a04f681357f36722": 1795350953.4139411,
     "044efa9bcdf4222d8595": 1795347339.4780915,
     "045665a20a6734c09dc5": 1795777857.4948833,
-    "045bd0a0bd00c4b6dac2": 1794816658.1521273,
     "045f76388fccd84070af": 1794995739.3869336,
     "04651770c58083be8411": 1795245649.0292203,
     "0469921307e0edc95777": 1795188957.9415638,
@@ -5440,6 +5590,7 @@
     "0ab45512423c05642669": 1796026256.4613514,
     "0ab659821c38519276be": 1795722946.2903395,
     "0ad2b850459b9a3929b6": 1795522250.6867864,
+    "0ad9f0cc093f9caa097c": 1796027747.671162,
     "0adf2d35aa39a091108a": 1795167347.0198371,
     "0ae7ea61d7298f897c87": 1795719342.218005,
     "0afafed7b2edfc66c77e": 1795795852.9470448,
@@ -5929,7 +6080,6 @@
     "17f7a1bed76d1e11e486": 1795269345.4671757,
     "180a3c1ab567da59a8d4": 1795882865.7390144,
     "180d1932be2c2a2b7fc4": 1795095348.511768,
-    "180d859e151739a59c0f": 1794816658.1521423,
     "181158b63c66d1d4c5bc": 1795254940.3559864,
     "1817be36685bc76b8493": 1795322144.3517582,
     "18187c7e51354d27d0fc": 1795446650.0751033,
@@ -6134,6 +6284,7 @@
     "1d54cae58f697e707ae0": 1795236943.6189702,
     "1d56eb7202ccb8c1a619": 1795173056.2488022,
     "1d591346db37687aab9c": 1795866942.8839478,
+    "1d6c7071b528e52026e5": 1796027747.6711657,
     "1d6cd9ece44cf053aba9": 1796019056.7114882,
     "1d744acd4b26d0fb962f": 1794927341.7337513,
     "1d78ff5d302821c8eb88": 1795595742.2275345,
@@ -6145,7 +6296,6 @@
     "1d9186a4aceb4a6ca795": 1794905757.6977735,
     "1d9352babe3e159a393b": 1795719342.218012,
     "1da5f4a1d9bb928652af": 1795169450.9532428,
-    "1dafa53d77afa2369bcf": 1794816658.1521244,
     "1dbcbcc0c18932eb6fe5": 1794855073.568387,
     "1dbd35af4a25766b37b0": 1795236943.6189618,
     "1dc631e31f12d1d10131": 1795458050.3331141,
@@ -6842,7 +6992,6 @@
     "316c1913ba87fb1e955c": 1795456545.7984385,
     "316dce0f4f94a1587ffb": 1795973740.8310745,
     "316fbcb508668a294fb8": 1795643748.8076375,
-    "31751042d7ae31e8157e": 1794816658.152122,
     "31755c3a67eee1100c1f": 1794927341.7337556,
     "3183cbd4f89dfc13d5ee": 1795179345.5029626,
     "319e34ac6c219fa0e890": 1795555250.077462,
@@ -7366,6 +7515,7 @@
     "3ef936b6454a1f00bd19": 1795085741.3654008,
     "3f0195361013dad27cc5": 1795532141.8446958,
     "3f06b079dd695ab88c65": 1795636546.828876,
+    "3f07b78e592fd7ba2541": 1796027747.6711805,
     "3f15b032f1c5bee8ada8": 1795555250.077453,
     "3f16a64155b3f9f9cc8c": 1795625742.612309,
     "3f17abe02bafe26277bd": 1795857648.007314,
@@ -7427,7 +7577,6 @@
     "40c440858dba1de52373": 1795267249.905032,
     "40ca86c09cd0cca619c0": 1795186542.8249922,
     "40e4f940ea6c5f1dee74": 1795864851.8509405,
-    "40ef9f72ad2535c3c60d": 1794816658.1521385,
     "40fd5cce1c889c3911d4": 1795011055.0421956,
     "40ffecc66306e6b05c21": 1795677055.8054955,
     "410b3c346a0669d4c623": 1795200943.402641,
@@ -7476,6 +7625,7 @@
     "42186e84473eeb446c01": 1794929744.9492264,
     "42295c3d8008b66a556e": 1794983737.884741,
     "422d332f9a780f504056": 1795020949.379224,
+    "422f9358e7f982f542f4": 1796027747.6711788,
     "424395a233e7a38550c8": 1795523761.0699215,
     "42489f6776927722dd53": 1795673447.5707605,
     "4249b6afcf92c4a5bc1a": 1795790151.1953416,
@@ -8389,7 +8539,6 @@
     "5c90091a1e7c4a60525b": 1795062942.911961,
     "5c90e772389d8c48c437": 1795787743.6580038,
     "5c91f76bc003b60c8440": 1795640155.8378224,
-    "5c93c5af7ed099fdfedd": 1794817741.1590827,
     "5ca1f8fde11e78074eaf": 1795149344.2400408,
     "5cb8adc26a53a65ff18d": 1794840992.6850936,
     "5cbd51388f9299548197": 1795540850.1972234,
@@ -8456,7 +8605,6 @@
     "5e7503d67aa574bd0d18": 1795667748.0291905,
     "5e7655d86650c5e18997": 1795421449.6368988,
     "5e7d84fcde0a664de5cf": 1794989482.2548163,
-    "5e811444d75e77b84d74": 1794817741.1590586,
     "5e91c91ded83934003c8": 1795800056.9024403,
     "5e9456cd82cc2b81ac6f": 1795022455.1422565,
     "5e951907d7c041336588": 1795084560.3249052,
@@ -8545,6 +8693,7 @@
     "60cfe9a2effa5648ea2d": 1795374661.5570607,
     "60d2d3a8d18e42fab4eb": 1795174544.5486238,
     "60d65f0dc23d0695c4ff": 1795882865.7390072,
+    "60d92313b32fbf1fd778": 1796027747.6711843,
     "60f279d08c726d835c08": 1795629344.5379298,
     "60f2d952205ce23ec992": 1795597872.0685258,
     "60f6904fbacadaaa6bf6": 1795494944.9203315,
@@ -8780,6 +8929,7 @@
     "6757fc8206a0b92bc373": 1795772144.3309376,
     "676127ce0cce9995fe83": 1794921049.9613922,
     "6777f2b5e9ac9ff5bec4": 1795712147.0780468,
+    "6779cb56766c26def192": 1796027747.6711688,
     "677a54c9586f75540c3c": 1795187448.6081362,
     "678e8b81afb6880221c9": 1795240539.6568434,
     "679895274af2a2a1b949": 1795683343.0934029,
@@ -8906,6 +9056,7 @@
     "6a5cb51c35f16c6e4948": 1795236943.6189456,
     "6a6177f0b70dc652d360": 1795083053.8043973,
     "6a6971994a83bf2eda99": 1795544451.9151375,
+    "6a6d607d9b3b892dc588": 1796027747.6711519,
     "6a71ae4101efd4cee30d": 1795932648.8430128,
     "6a72f358ef26ae5922d9": 1795089340.6433537,
     "6a80bb1eedd7cb9c066b": 1795533061.663125,
@@ -8981,6 +9132,7 @@
     "6c4834c196198950398f": 1795335051.720806,
     "6c5524c65d334b754afb": 1795288851.9594698,
     "6c579886344842d1d5e2": 1795805749.4031749,
+    "6c59b8cbf2fa319cdaa1": 1796027747.6711774,
     "6c5b076f5c9c9b5f0028": 1795759850.6802258,
     "6c613241272bf85d3fb7": 1794855073.5683913,
     "6c6577dc8b56de2ac066": 1795581330.5652022,
@@ -9055,7 +9207,6 @@
     "6e3b12219af7fb009880": 1795443665.7893486,
     "6e41929df534af136244": 1795544451.9151456,
     "6e434d3f7f66aeaddb6e": 1795788684.8756633,
-    "6e4b26b9bd8b8a0e3d4e": 1794817741.1590812,
     "6e684109494fd396816a": 1794855073.5683887,
     "6e6d74459edf736d52ab": 1795523761.069923,
     "6e78f656411677adaf23": 1794916539.808726,
@@ -9247,7 +9398,6 @@
     "734339cf3bb4ab3e6522": 1795720851.9401786,
     "734bc988eec1471c4f53": 1795449341.2257764,
     "734c0e01799f81116099": 1795358146.0435972,
-    "73540e827520c36ebfd6": 1794816658.1521297,
     "7358f583a4a228109f09": 1794915344.1629217,
     "735f185242379652165b": 1795520143.5252855,
     "7365a57c2315e1640814": 1795440949.5407865,
@@ -9263,7 +9413,6 @@
     "738ed89aa89fa59cb365": 1795814452.9742162,
     "73990170f4efb86257a0": 1795972252.666291,
     "739b1bcb0567afdefb6a": 1795898141.9102843,
-    "739e40bb06db01352acb": 1794816658.1521332,
     "73b039c37d757c18bd68": 1795378247.7215624,
     "73bb1b0826821b1c223a": 1795032652.223968,
     "73c94ab38caae82244e0": 1794911749.022925,
@@ -9407,6 +9556,7 @@
     "776e5e50b52831d90511": 1795792257.0439174,
     "7781db0d53550f677e9c": 1795114544.0171034,
     "7784c14ae56c5450777c": 1795434956.4333801,
+    "77871b23fcc77b4643da": 1796027747.6711874,
     "778f8fa897e366c65491": 1795202451.508696,
     "7790030234187a975ce0": 1795456545.7984295,
     "77a40e52d4523b877abc": 1795702257.0173647,
@@ -9467,7 +9617,6 @@
     "7948cfa9b862fb8b1dc8": 1794988551.2362027,
     "794b57dda1149ce6176c": 1795866942.883973,
     "794cd2e7373b54172811": 1795535749.3943639,
-    "795d9c9b23bd0ce3d607": 1794817741.1590698,
     "796b93eae66540c8c67f": 1795636546.828856,
     "796e83ef6b40c0fe5b67": 1795587655.443919,
     "79756edb7304de3c470d": 1794820254.4983413,
@@ -9928,7 +10077,6 @@
     "85974efed9d580c2e8a0": 1795116047.7466595,
     "859c3334c4c91d68628a": 1795198853.036004,
     "85a37941495b9a730fd7": 1795433741.3743908,
-    "85a59776dc1cc3df289b": 1794816658.1521368,
     "85abae407c276202c020": 1795097452.7413914,
     "85ad17535e8e5f15bffe": 1795448144.2412696,
     "85af1e5afdba2e56b9c4": 1795671347.3093102,
@@ -9969,7 +10117,6 @@
     "86b74e40bd74ead94863": 1795667748.0291631,
     "86bc9caa1056bdcec5d0": 1795003847.2488089,
     "86bcc5a6f26d3bfca273": 1795182953.608715,
-    "86e148e893f0c966f310": 1794816658.1521463,
     "86e5a01968fcb8da8d8d": 1795595742.2275138,
     "86e806aaa3d9a233a1bd": 1795674940.9943511,
     "86ea8fecd8741ab8661a": 1795792257.0439012,
@@ -10331,7 +10478,6 @@
     "90f2f770903c34b82729": 1795800056.90246,
     "90f63ab37919b9b27645": 1795265743.3281572,
     "90f6e8979e481ff1013b": 1795504245.9175262,
-    "90f8f1d4a6b4bb78871f": 1794816658.1521404,
     "90fa3260ffdeb14c965b": 1795186542.8249936,
     "90fee666db6814f6d808": 1795887879.6367176,
     "910aa4373e9f747ddeda": 1794924653.1312308,
@@ -10821,7 +10967,6 @@
     "9f48c1274ecdb7807640": 1795950648.961956,
     "9f4fa5bd08605f9d71ef": 1795494944.9203804,
     "9f588e3b6c123c0e5d88": 1794845472.6636217,
-    "9f5ef5271ff6bb6b8f94": 1794816658.1521306,
     "9f6bddd2722006fb53e3": 1795959346.0939436,
     "9f6bf29e62f3de39d3c1": 1795695054.4707296,
     "9f73674d1acc7ef70e0a": 1795608656.9424658,
@@ -10856,6 +11001,7 @@
     "a024793e8d791bc0bb8f": 1795524945.2922359,
     "a037b2d9d828096b575f": 1795792257.0438793,
     "a041186a410818199431": 1795790151.195384,
+    "a0457365b79e6ff844af": 1796027747.6711593,
     "a0497d7064f2147dceae": 1795103747.3530388,
     "a049b22873d48dfab6c7": 1795761340.577198,
     "a049dc72f7cf8e878db5": 1795165848.1941323,
@@ -10869,7 +11015,6 @@
     "a08a246e0aca090aca52": 1795454465.241499,
     "a08bb18985338e479311": 1795985740.7103734,
     "a094f5a0d91626d52d0b": 1794838253.387464,
-    "a09ec9ef08960c5a3ca3": 1794817741.1590765,
     "a0a12eb0ffe2ea93b9fd": 1795092948.3287587,
     "a0b3ff33908f3cf1f754": 1795494944.9203398,
     "a0c771950a06cda4f2ee": 1794895850.6241934,
@@ -10910,6 +11055,7 @@
     "a1dc416f32f3f9a28952": 1794999343.8194606,
     "a1dc9f6393eb8b585cbc": 1795262140.5048983,
     "a1e20591c84c8d225bfc": 1795930576.6316552,
+    "a1e777a8fb3305d920d2": 1796027747.6711717,
     "a1eeb41998b6c565eae1": 1795557344.7439077,
     "a1f8720260aeef87e04c": 1795287338.5011754,
     "a209b65237da412f843b": 1794985854.7558002,
@@ -11509,6 +11655,7 @@
     "b214c118d3e2a497a6dc": 1795890954.050226,
     "b21643b963adf536af6f": 1795667748.0291915,
     "b21ed40c397ff78a95e9": 1795187448.6081386,
+    "b22ca67dd1972396eb6b": 1796027747.6711729,
     "b237d979db7e1d1b34c7": 1795611342.6267104,
     "b241fd02c2406db0968d": 1795520143.525275,
     "b257f973010449afe0df": 1795152945.2823162,
@@ -11592,6 +11739,7 @@
     "b42cf5aaa82f4285fbaf": 1795898141.910283,
     "b437349b9bf26a7dcc94": 1795768548.5848072,
     "b43af4cda0c9411ffa23": 1795581330.5652492,
+    "b44c2cc2e9d5d692bce6": 1796027747.671176,
     "b451c3eb0239461cccea": 1795553746.287603,
     "b461c866ee8bc0eb827d": 1794825343.5154123,
     "b461f32046f43335b08e": 1795200943.4026446,
@@ -11620,7 +11768,6 @@
     "b511d887c12ca7653769": 1795979450.6905968,
     "b5133a6a0120adaf2afe": 1795795852.9470515,
     "b5159b411c124d3a5878": 1795112451.7247248,
-    "b519390e7d543b350c0d": 1794817741.1590784,
     "b526747ae151c5d138e0": 1795208140.2536895,
     "b5275ac32e9d999965b4": 1795280143.7828093,
     "b529309c6b3a4b96fe26": 1795581330.5652435,
@@ -11728,7 +11875,6 @@
     "b8205f837d5aaa4874c0": 1795422948.2533722,
     "b8234dfc68067ad74878": 1795932648.8430164,
     "b823e173e2525ac27068": 1794934548.4369733,
-    "b825be6ca823c0a2c1f5": 1794817741.159088,
     "b82f66531baf79c81df0": 1795893051.0229263,
     "b831e101f7ffae09bdea": 1794923744.535816,
     "b833849ce153bb043e62": 1796026256.461356,
@@ -11866,6 +12012,7 @@
     "bbff89c856eb17c5ca00": 1795782942.1306956,
     "bc09677f460b1f545e2d": 1795509354.0157084,
     "bc0fca145f33019baa5c": 1795439456.2642515,
+    "bc152600117fa9021f65": 1796027747.6711667,
     "bc15cbff5934d6636b5e": 1795372546.2148008,
     "bc18bcd4a7b7d1c44062": 1795086654.3024888,
     "bc20628d10f653852057": 1795260051.681586,
@@ -12359,7 +12506,6 @@
     "c9b41ec1e060dc42a9a7": 1795340139.894722,
     "c9ba962ef41d652b6411": 1795809342.73195,
     "c9cb042ff092d1fe3764": 1795965056.584374,
-    "c9cd8b5f98324c481eb9": 1794816658.1521153,
     "c9d343d66eb7f94944f2": 1795965056.5843604,
     "c9d5120d4b2323e9a000": 1794866156.4336166,
     "ca12423f17c88cb72470": 1795240539.6568346,
@@ -12381,7 +12527,6 @@
     "ca883c8a5dd8a630009c": 1794976540.457861,
     "ca8ad7a5647f991f112e": 1796013342.351719,
     "ca8d49bc8ed64d188dbc": 1795792257.0438895,
-    "ca939d3b2b055a5581e9": 1794816658.1521485,
     "ca9c24c0402f74ea07da": 1794999343.8194416,
     "ca9cb62ad3efcc1c436e": 1795155051.1714294,
     "caa02d0db2ecb6d18de5": 1795600549.712553,
@@ -12530,6 +12675,7 @@
     "cee4ddcc01dbbf35364c": 1795766138.8222535,
     "ceeb2a2478bb43e38300": 1795265743.3281605,
     "cef1b14d5260e65b0dfa": 1795710941.0148382,
+    "cf0773552004335403d8": 1796027747.6711636,
     "cf0d70ad70694013c688": 1795627252.5623882,
     "cf1ee00d91cdca53643c": 1795601453.4730968,
     "cf381a6cb0b319a29ecc": 1794903048.6735854,
@@ -12614,6 +12760,7 @@
     "d1485c559f1b3f80c81c": 1796019056.7114916,
     "d1542ed0690e85bdccb9": 1795002949.985647,
     "d155a91f3c8976603089": 1795550146.1687183,
+    "d16316fa8f655943f344": 1796027747.6711743,
     "d1789919922549e9dd85": 1794982269.830502,
     "d17f2bc50c87a9f50c82": 1795634456.040556,
     "d181ebde59341ddd9ba1": 1795505765.0945797,
@@ -12713,7 +12860,6 @@
     "d3e86b1ea45a5b1149f8": 1795160137.7308064,
     "d4025778a16c4cc4cd8e": 1795494944.9203672,
     "d40d91cf2fee8db88e54": 1795262140.5049188,
-    "d417129652beb54d5049": 1794817741.1590722,
     "d42309b47ee65f17e030": 1795211744.8667636,
     "d42a57e78e61e6450987": 1795809342.7319546,
     "d42b1622c4c6ac1bc739": 1795160137.7308183,
@@ -12768,7 +12914,6 @@
     "d55f394c817369b61594": 1795514144.6278443,
     "d5621e6a1b497430a3df": 1794994541.7243567,
     "d5681fac44b8e0dac63c": 1796016941.7622,
-    "d56ae7c7dc9f47f06299": 1794816658.1521356,
     "d574047f2f3a28da7c86": 1794834651.6079352,
     "d578b5b7b0c6b78bea12": 1794827450.0214052,
     "d57d573f056aee3c18f3": 1795524945.2922328,
@@ -13141,7 +13286,6 @@
     "dfe9976007a7c258c0f5": 1795456545.7984412,
     "dff50b0857cdefc3e567": 1795667748.029187,
     "dff586090044d77196b5": 1795757739.298896,
-    "dffd29a5ee14a3f6d536": 1794817741.1590745,
     "e011256637467fe9b2ca": 1795787743.6579962,
     "e0173025218c0374dcf0": 1795669854.9425962,
     "e022fb8ad2396539216e": 1795340139.8947158,
@@ -13238,7 +13382,6 @@
     "e2e4f18df26729874eb7": 1795703744.6194494,
     "e2e75f8917bb90a563d2": 1795456545.7984052,
     "e2ef555e78fcd9a0822f": 1795708547.574123,
-    "e2f80fac53eba81b5171": 1794817741.159084,
     "e2f845441c0ea387b677": 1794830143.3528326,
     "e2fc549e096e555ef6a6": 1795183848.0701826,
     "e2fe0bfeba9ccab53580": 1795022455.1422622,
@@ -13515,7 +13658,6 @@
     "ea4263aca03639e7e048": 1795553746.2875764,
     "ea438305f16dedd464ef": 1795007451.596811,
     "ea45cbd412e852281711": 1794928258.4759197,
-    "ea461b1d0f160ccfbc65": 1794817741.1590853,
     "ea54b90481ed1f982c4b": 1795467346.6905322,
     "ea6326193cb7977fd60b": 1795767055.7390637,
     "ea66e03c22071faba575": 1795722946.2903478,
@@ -13643,7 +13785,6 @@
     "ee0bb1839df41b934149": 1795877741.3547292,
     "ee0ffd5048a29cbc8cff": 1795587655.4439135,
     "ee10054ab271267f7fe2": 1795001743.122603,
-    "ee14c50bf700c01b5d7a": 1794816658.1521318,
     "ee17f5e6f8eb148c74bb": 1795408539.833076,
     "ee1dbba1c726817c0257": 1795525856.139212,
     "ee2482362a283e5551b6": 1795784140.103339,
@@ -13839,7 +13980,6 @@
     "f2f7d40d10c227acae37": 1795108857.5798159,
     "f30656a51f4d573b21a3": 1794953449.049928,
     "f3082ac81d8d95e1f14f": 1795529464.0617545,
-    "f3187729a9ce88c5b9ef": 1794817741.1590798,
     "f32986f344abea0480c3": 1795168557.5232499,
     "f3324b7eb2a480c47adf": 1796022653.1193168,
     "f3333accfb00f9491f81": 1795002949.9856563,
@@ -14333,66 +14473,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796026256.461316
+      "ts": 1796027747.6711233
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/ntc-jasna-narodne-treningove-centrum-lyzovanie-2026112908193285954",
-      "p": "Zväz slovenského lyžovania (ZSL) dosiahol kľúčový míľnik vo svojej dlhodobej stratégii rozvoja športovej infraštruktúry. Oficiálnym podpisom zmluvy pri príležitosti otvorenia zimnej sezóny v Jasnej v sobotu 28. novembra vzniklo v horskom stredisku unikátne Národné tréningové centrum (NTC) pre alpské",
-      "s": "Šport.sk",
-      "t": "Prelomová novinka pre slovenské lyžovanie! V Jasnej vzniklo Národné tréningové centrum za milióny eur",
-      "ts": 1795941338.4272213,
-      "u": "0071428c4da9007691b9"
-    },
     {
       "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/skoky-na-lyziach-kapustikova-postupila-do-hlavnej-sutaze-2026112909083274863",
       "p": "Slovenská skokanka na lyžiach Kira Mária Kapustíková opäť postúpila do hlavnej súťaže na podujatí Svetového pohára v rakúskom Hinzenbachu. V nedeľnej kvalifikácii na strednom mostíku obsadila 30. miesto, za skok dlhý rovných 81 metrov dostala známku 98,7 bodu.",
@@ -15976,6 +16108,30 @@
       "t": "San Antonio zdolalo Boston a vedie NBA, Lakers uspeli v Memphise",
       "ts": 1796026256.4613676,
       "u": "7265cb72d8ff69d7347c"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/petra-vlhova-dnes-rozbila-ocakavania-v-nicom-sa-nezmenila-komentar-2026113000213030109",
+      "p": "Kedysi sa zdalo, že slalomársky trón si vlastnými úspechmi ukula na mieru Mikaela Shiffrinová a nikto iný naň nemá nárok. Zlomiť túto ilúziu dokázala až Petra Vlhová a po jednej zásadnej zmene prišli víťazstvá, trofeje a medaily. Avšak ten istý nekompromisný prístup, ktorý z nej urobil šampiónku a z",
+      "s": "Šport.sk",
+      "t": "KOMENTÁR TÝŽDŇA Petra Vlhová sa v ničom nezmenila. Len rozbila očakávania",
+      "ts": 1796027747.6711836,
+      "u": "3f07b78e592fd7ba2541"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/mbappe-hadka-brankar-sivera-real-madrid-2026113008094980191",
+      "p": "Zápas medzi Realom Madrid a Alavésom (1:2) priniesol na trávniku poriadne napätie. Hráči bieleho baletu nedokázali duel otočiť, pričom časté prerušenia a naťahovanie času zo strany baskických futbalistov Madridčanov ešte viac znervóznili.",
+      "s": "Šport.sk",
+      "t": "Mbappé nemal pochopenie pre brankára Alavésu: Keď sa ťa dotkne Bellingham, skončíš v nemocnici",
+      "ts": 1796027747.6711857,
+      "u": "60d92313b32fbf1fd778"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/okuliar-prispel-golom-k-triumfu-wilkes-/1011534-clanok.html",
+      "p": "Slovenský útočník zaznamenal tretí gól v sezóne. Na strane hostí nastúpil v útoku Alex Čiernik, no do kanadského bodovania sa nezapísal.",
+      "s": "TERAZ.SK",
+      "t": "Okuliar prispel gólom k triumfu Wilkes-Barre/Scranton",
+      "ts": 1796027747.6711886,
+      "u": "77871b23fcc77b4643da"
     }
   ],
   "sport_source_status": {
@@ -15983,25 +16139,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796026256.461335
+      "ts": 1796027747.6711435
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796026256.4613383
+      "ts": 1796027747.6711462
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796026256.461341
+      "ts": 1796027747.671149
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796026256.4613397
+      "ts": 1796027747.6711478
     }
   }
 }
