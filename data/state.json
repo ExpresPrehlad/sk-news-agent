@@ -1,22 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Tragédia v zahraničnej zoo: Únik medveďov si vyžiadal život ošetrovateľa",
-      "ts": 1796101929.4021423
-    },
-    {
-      "headline": "Lekárske pochybenie: Muž prišiel o orgány pre nesprávnu diagnózu rakoviny",
-      "ts": 1796101929.4021423
-    },
-    {
-      "headline": "Tesco predalo nákupné centrá na Slovensku, čakajú ich zmeny názvov",
-      "ts": 1796101929.4021423
-    },
-    {
-      "headline": "František Mikloško kritizuje mlčanie cirkvi ku korupcii na Slovensku",
-      "ts": 1796101929.4021423
-    },
-    {
       "headline": "Množia sa ruské útoky na Ukrajine",
       "ts": 1796105459.3256452
     },
@@ -159,122 +143,100 @@
     {
       "headline": "Vandal v malej obec ničí majetok aj zaparkované autá",
       "ts": 1796115384.189337
+    },
+    {
+      "headline": "Prieskum AKO: Voľby by vyhrala koalícia PS a Demokrati",
+      "ts": 1796116864.749467
+    },
+    {
+      "headline": "Netanjahu zvoláva protesty po zlyhaní rokovaní o novej vláde",
+      "ts": 1796116864.749467
+    },
+    {
+      "headline": "Poľsko plánuje vyslať vojakov na obranu Pobaltia bez aktivácie článku 5",
+      "ts": 1796116864.749467
+    },
+    {
+      "headline": "Drony zaútočili na ruský Petrohrad, výbuchy hlásia aj z Kyjeva",
+      "ts": 1796116864.749467
+    },
+    {
+      "headline": "Enviropolícia obvinila páchateľa z brutálneho týrania mačky v Snine",
+      "ts": 1796116864.749467
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash",
+    "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Dlhé čakačky na operácie: Pacienti čelia aj deväťmesačným lehotám",
+        "headline": "Prieskum AKO: Voľby by vyhrala koalícia PS a Demokrati",
         "links": [
           [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2088681-pre-bolest-sa-ledva-hybe-operaciu-ma-o-devat-mesiacov-zverejnili-ako-dlho-cakame-na-zakroky?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Úrad pre dohľad nad zdravotnou starostlivosťou zverejnil novú analýzu čakacích dôb na plánované zákroky. Výsledky ukazujú, že pacienti s vážnymi bolesťami čakajú na operácie aj deväť mesiacov."
-      },
-      {
-        "headline": "Poslanec Ferenčák oznámi pred hlasovaním konflikt záujmov",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/ferencak-pred-hlasovanim-oznamim-ze-som-v-konflikte-zaujmov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/VBVYzJd/novy-prieskum-ps-a-demokrati-by-vyhrali-volby-narastol-ale-aj-smer/"
           ],
           [
+            "SME",
+            "https://www.sme.sk/domov/c/prieskum-politickych-stran-november-ako-2026?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Ak by sa parlamentné voľby konali v novembri, vyhrala by ich koalícia PS a Demokrati so ziskom 24,2 percenta hlasov. Na druhom mieste by skončil Smer-SD s podporou 17,2 percenta voličov."
+      },
+      {
+        "headline": "Netanjahu zvoláva protesty po zlyhaní rokovaní o novej vláde",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/5LRIZwJ/netanjahu-burcuje-svojich-privrzencov-k-masovemu-protestu-pred-izraelskym-parlamentom/"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/netanjahu-zvolava-obcanov-do-ulic-po-zlyhani-rokovani-o-vlade?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Izraelský líder Benjamin Netanjahu vyzval svojich priaznivcov na masový protest pred parlamentom. Reaguje tak na snahy o vytvorenie novej koalície bez jeho účasti."
+      },
+      {
+        "headline": "Poľsko plánuje vyslať vojakov na obranu Pobaltia bez aktivácie článku 5",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/Bp3FVTh/polsko-vysle-vojakov-na-obranu-pobaltia-aj-bez-aktivacie-clanku-5-nato/"
+          ]
+        ],
+        "perex": "Varšava je pripravená vyslať svojich vojakov do Pobaltia ešte pred oficiálnou aktiváciou článku 5 Zmluvy o NATO. Týmto krokom chce odradiť Moskvu a preveriť pevnosť aliancie."
+      },
+      {
+        "headline": "Drony zaútočili na ruský Petrohrad, výbuchy hlásia aj z Kyjeva",
+        "links": [
+          [
             "Noviny.sk",
-            "https://www.noviny.sk/slovensko/1294353-ferencak-obvinenie-zrusenie-prikrmovanie"
+            "https://www.noviny.sk/zahranicie/1294356-ukrajinske-drony-utok-petrohrad-rusko-putin-17-oblasti"
           ]
         ],
-        "perex": "Poslanec Ján Ferenčák vyhlásil, že pred hlasovaním oznámi svoj konflikt záujmov. Tvrdí, že nepotrebuje zrušenie trestného činu prikrmovania, z ktorého je v súčasnosti obvinený."
+        "perex": "Ukrajinské drony zaútočili na rodné mesto ruského prezidenta Vladimira Putina. Výbuchy boli hlásené aj z ukrajinského hlavného mesta Kyjev."
       },
       {
-        "headline": "Slovensku hrozia vyššie clá na vývoz áut do USA",
-        "links": [
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2088847-autam-zo-slovenska-hrozia-vyssie-cla-sefcovic-bude-za-eu-rokovat-s-usa?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Európska únia sa usiluje zachovať doterajšie 15-percentné clo na dovoz automobilov do Spojených štátov. Americká strana však otvorila otázku zvyšovania poplatkov, pričom za EÚ bude vyjednávať Maroš Šefčovič."
-      },
-      {
-        "headline": "Krajinské dotácie z Maďarska prúdili na Slovensko cez občianske združenie",
-        "links": [
-          [
-            "Denník N",
-            "https://dennikn.sk/5723662/orbanove-vlady-dali-na-slovensku-podporu-na-noviny-s-milionovym-nakladom-roznasali-ich-tajomnici-smk/"
-          ]
-        ],
-        "perex": "Občianske združenie z Dunajskej Stredy získalo za posledných sedem rokov z Maďarska dotácie vo výške 1,7 milióna eur. Finančné prostriedky slúžili na podporu novín s miliónovým nákladom, pričom ich roznášali funkcionári SMK."
-      },
-      {
-        "headline": "Poľský prezident veto zmeny v oblasti interrupcií",
+        "headline": "Enviropolícia obvinila páchateľa z brutálneho týrania mačky v Snine",
         "links": [
           [
             "Noviny.sk",
-            "https://www.noviny.sk/zahranicie/1294335-polsky-prezident-zablokoval-zmeny-v-interrupciach-tusk-reagoval"
+            "https://www.noviny.sk/krimi/1294394-brutalne-tyranie-macky-snina-enviropolicia-obvinenie"
           ]
         ],
-        "perex": "Poľský prezident zablokoval schválenú legislatívnu zmenu týkajúcu sa interrupcií. Na jeho rozhodnutie okamžite reagoval premiér Donald Tusk."
-      },
-      {
-        "headline": "Vandal v malej obec ničí majetok aj zaparkované autá",
-        "links": [
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/regiony/clanok/2088661-v-malej-dedinke-vystraja-zahadny-fantom-ludia-su-z-neho-na-nervy-nici-auta-aj-obecny-majetok?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Obyvatelia malej dediny čelia vyčíňaniu neznámeho páchateľa, ktorý posprejoval vozidlá a prepichol pneumatiky na šestnástich autách. Vandal rovnako zničil obecný majetok vrátane zastávky a okolia domu smútku."
+        "perex": "Prípad brutálneho týrania zvieraťa v Snine má dohru v podobe policajného obvinenia. Zlomyseľne utýraná mačka zomierala v silných bolestiach."
       }
     ],
-    "ts": 1796115384.189325
+    "ts": 1796116864.7494583
   },
   "meta": {
-    "last_collection_ts": 1796116244.4575648,
+    "last_collection_ts": 1796116856.057857,
     "last_feed_error_ts": 1796099768.0528674,
     "last_llm_error_ts": 1796068669.262479,
-    "last_run_ts": 1796116244.9046657,
-    "last_synthesis_ts": 1796115384.1893196
+    "last_run_ts": 1796116856.5942762,
+    "last_synthesis_ts": 1796116864.749453
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/svet/c/hroch-usmrtil-rusku-turistku-v-juhoafrickej-republike?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "K útoku došlo v národnom mokraďovom parku iSimangaliso.",
-      "pub": 1796029161,
-      "s": "SME",
-      "t": "Hroch usmrtil ruskú turistku v Juhoafrickej republike",
-      "ts": 1796029851.8040853,
-      "u": "aa55aabfcaa62565c81e"
-    },
-    {
-      "l": "https://www.sme.sk/domov/c/sme-advent-mlady-oravec-prezil-pad-z-vysky-38-metrov-teraz-sa-s-pomocou-rodiny-aj-verejnosti-vracia-do-zivota?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Oliver začal hýbať hlavou aj oboma rukami.",
-      "pub": 1796029018,
-      "s": "SME",
-      "t": "SME Advent: Mladý Oravec prežil pád z výšky 38 metrov, teraz sa s pomocou rodiny aj verejnosti vracia do života",
-      "ts": 1796029851.8040879,
-      "u": "1f75f69ecf35baf47054"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTAwZGVWbms5Y3NCT29uaVZtay1oRTJzUFM5UzY1OS14Mmw0RGlPZ0ZNTnkwSlZtYVJ2RjlTQ0ptTmtUbGVlR1lhNmNzOFQ0d3dsd2VSdlhkRUJVS2JDdkpwOUUtSXdEbWNvYmplZFlWa3kxb2d6TzZlbkYxRG1DeVFEU1BQOVJRT2xmajNUVFZQbTR6bXFrbmNWOXJibnc?oc=5",
-      "p": "Diskusia: VIDEO: Okuliar pomohol svojmu tímu k víťazstvu. Zaznamenal šťastný gól Sportnet",
-      "pub": 1796029256,
-      "s": "SME (GNews)",
-      "t": "Diskusia: VIDEO: Okuliar pomohol svojmu tímu k víťazstvu. Zaznamenal šťastný gól",
-      "ts": 1796029851.8040893,
-      "u": "72af0f673843d85d5507"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjA0Y3lOSE5YaVQtVFNJUXlSY1piLXBFWkd6dElRRnpESV9PWlRmNDgyVXAyQnlKVERfYjJOT3dGZWVrYkxPUjNXZlVzY1pqN2hrd1RwY2V5SF9CNVZ6bUpTNm1fZlVXMm1BX09RdVZzT2NKcU8xRmNRNmd4Rkh0MDI0empqc21wWDExdHJ5V3otQ1U1eXI5YVl3?oc=5",
-      "p": "Diskusia: Slovan v Slovnaft Cupe, štart ME v hádzanej žien či vyvrcholenie sezóny F1 (TV tipy) Sportnet",
-      "pub": 1796029256,
-      "s": "SME (GNews)",
-      "t": "Diskusia: Slovan v Slovnaft Cupe, štart ME v hádzanej žien či vyvrcholenie sezóny F1 (TV tipy)",
-      "ts": 1796029851.804091,
-      "u": "8c42a5243d494530ee64"
-    },
     {
       "l": "https://www.sme.sk/svet/c/korejskeho-expremiera-odsudili-na-tri-roky-vazenia-v-pripade-zanedbania-povinnosti?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "V tomto prípade bol na dva roky väzenia odsúdený aj bývalý šéf prezidentskej kancelárie",
@@ -5305,6 +5267,51 @@
       "t": "Drony zaútočili na Putinovo rodné mesto. Výbuchy hlásia aj z Kyjeva",
       "ts": 1796116244.904079,
       "u": "8b9612c54956dc52cec1"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/prieskum-politickych-stran-november-ako-2026?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Pozrite si výsledky prieskumu preferencií agentúry AKO za november 2026.",
+      "pub": 1796116385,
+      "s": "SME",
+      "t": "Prieskum AKO: Voľby by v novembri vyhrala koalícia PS a Demokrati pred Smerom a Republikou",
+      "ts": 1796116856.5938635,
+      "u": "b6b045ef77976ddeae18"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/netanjahu-zvolava-obcanov-do-ulic-po-zlyhani-rokovani-o-vlade?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Svojim podporovateľom povedal, aby protestovali proti spojeniu Eizenkota s arabskými stranami.",
+      "pub": 1796116304,
+      "s": "SME",
+      "t": "Netanjahu zvoláva občanov do ulíc po zlyhaní rokovaní o vláde",
+      "ts": 1796116856.5938666,
+      "u": "945e61a63a4031f9b00e"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3htUjZiTHp2ZzRyNFhIdWFoVWEzVTluTTNFeXhkMklka2VCV2JWcy1pZFRxZDVwcktuRHRTWng5VGM5aVFscFNwWU9fMXgxRkRiZ3o2RHliZEhCNHppZndzODJwWU9Uc2Z0cFQ2dmp6eEZGUmU1dWlwQmxrUHNVS1NMR3J0cDNvclI5UVBOUXhia3JjOUZTbTlyRFhyRFNMSDFUWTZxZUU?oc=5",
+      "p": "Stavba nadjazdu zmení dopravu v Trebišove. Mesto upozorňuje na nové zákazy Korzár",
+      "pub": 1796111298,
+      "s": "SME (GNews)",
+      "t": "Stavba nadjazdu zmení dopravu v Trebišove. Mesto upozorňuje na nové zákazy",
+      "ts": 1796116856.5938678,
+      "u": "a65ed30c87f3d1eef755"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/prieskum-volby-by-v-novembri-vyhrala-k/1011841-clanok.html",
+      "p": "Pred bránami parlamentu by ostali SNS (4,4 percenta), Maďarská aliancia (3,6 percenta), Sme rodina (3,1 percenta) a Právo na pravdu (2 percentá).",
+      "pub": 1796115840,
+      "s": "Teraz.sk",
+      "t": "Prieskum: Voľby by v novembri vyhrala koalícia PS a Demokrati",
+      "ts": 1796116856.5938692,
+      "u": "bb47bcb6fee2bacac546"
+    },
+    {
+      "l": "https://www.noviny.sk/krimi/1294394-brutalne-tyranie-macky-snina-enviropolicia-obvinenie",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Brutálne týranie mačky v Snine: Zviera zomieralo v bolestiach, enviropolícia vzniesla obvinenie",
+      "ts": 1796116856.5938704,
+      "u": "d6bd654e9cc98c034127"
     }
   ],
   "recent_alerts": [
@@ -7569,6 +7576,7 @@
     "005b56eeb34d0c136ff1": 1795715744.5133588,
     "005d3a28f0f508cbcde3": 1796059257.2901614,
     "005f2c9eca049b1fcdfa": 1796061340.4302015,
+    "0065e572465058ef8847": 1796116856.5938764,
     "0071428c4da9007691b9": 1795941338.4272184,
     "00811cf1a4f37048f30e": 1795612253.9169395,
     "008e57713a1523e25b05": 1794931857.9695382,
@@ -7696,7 +7704,6 @@
     "03d5647e41aef020d8fe": 1795601453.4730997,
     "03e181647d575f3b7ea1": 1795538146.6240172,
     "03e1cf7cb39d13a8b916": 1795114544.017113,
-    "03e23375999a828d5ca2": 1794906655.1196513,
     "03e308effd26c14a2534": 1795019741.8585331,
     "03e313732752eba331ce": 1795358146.0435948,
     "03eab228c6331331a140": 1794910275.1521983,
@@ -9297,6 +9304,7 @@
     "30bf35473186c0910176": 1795636546.8288996,
     "30c1bdf826c0a6ed1f04": 1795961450.0170019,
     "30c3fb08d3da8f7a39d9": 1795528547.42748,
+    "30d687d8d3fa75dcf173": 1796116856.5938745,
     "30e54ac6e9efef96a210": 1795090247.435843,
     "30f33f9b1bd8414f4030": 1795156542.6527772,
     "30f90f5570ee353ff19c": 1795596941.6810436,
@@ -9325,7 +9333,6 @@
     "319e34ac6c219fa0e890": 1795555250.077462,
     "31a2e16531bb54ef0053": 1795975849.253912,
     "31a5af13ea14391f874e": 1795206052.6029382,
-    "31b7743caf4376eca0e7": 1794906655.119647,
     "31c1b8d6b31c7c1fc273": 1796110542.6192791,
     "31c36ae52732c26ee57a": 1795236943.6189325,
     "31c3cbde2b6453566a0a": 1795667748.0292077,
@@ -10086,7 +10093,6 @@
     "45d9c6a17b7b17138f3c": 1795794946.785512,
     "45dbe0b9017e096408b5": 1795595742.2274861,
     "45e400c2992ec742723c": 1795002949.985632,
-    "45e7262a98c2b3c01959": 1794906655.1196568,
     "45f7c15f1e65b95cc15f": 1794911749.0229146,
     "45f86da9a2f5d90b2d79": 1795700147.61558,
     "46004919be785a3187d8": 1795185346.3712556,
@@ -10311,7 +10317,6 @@
     "4c5780a085f417dd57b3": 1795756259.003797,
     "4c581f4badd7993f14d4": 1795507852.7910423,
     "4c5e063b6eaf57b00c66": 1796057745.69066,
-    "4c665194c22460b32525": 1794906655.1196585,
     "4c66ffadeda47a267512": 1795702257.017362,
     "4c6e70ca0003693970d2": 1795726541.479558,
     "4c7ff3668fa57a3d7083": 1795779357.9590516,
@@ -10489,7 +10494,6 @@
     "510e8064615abcb74429": 1795472451.7194266,
     "511b13d784d297e829ea": 1795332938.0745904,
     "511bdf51c75cfc689922": 1795695054.4707406,
-    "511c2acd137560657371": 1794906655.1196504,
     "5123a8c3bc0857ee8a05": 1795786543.0816624,
     "5125bd93e46c4e624763": 1795516539.2039995,
     "51427833867ca8b67a63": 1795208140.2536876,
@@ -11169,7 +11173,6 @@
     "64cc3a97079fe90ae935": 1795006546.0115786,
     "64da4d22714d0ca8b582": 1795605055.304084,
     "64e3d6cf8c8147a4f773": 1794985854.755824,
-    "64f347e0481fcc8730d0": 1794906655.1196597,
     "64fd5c0845a0a75c8f1c": 1795507852.7910461,
     "64fdd3955896909432a7": 1795530943.3736637,
     "64feba94a7a16af3d205": 1795600549.7125506,
@@ -12458,7 +12461,6 @@
     "86f227ecf0e09744dac1": 1795112451.7247345,
     "86f38e42fc32408b9873": 1795715744.5133514,
     "86f40ac3f539fdb9969f": 1795185346.3712487,
-    "86f51604cc0c6bc83709": 1794906655.1196487,
     "8701861fd70887a6a04a": 1795790151.1953716,
     "870ca3f7b8453b0a6396": 1795165848.19412,
     "870e67c145799e57953f": 1794990949.3232915,
@@ -12955,6 +12957,7 @@
     "9439dc36728686900145": 1795432253.3952458,
     "943acad057ed6faf303b": 1795705847.7849114,
     "9441c1b3599be527204e": 1796068540.8725057,
+    "945e61a63a4031f9b00e": 1796116856.593865,
     "945f45842c3050f24fad": 1795084560.3249195,
     "946066605a5612ae645b": 1795523761.0699167,
     "94645c228b1d7b3e008b": 1795790151.1953561,
@@ -13571,6 +13574,7 @@
     "a64510f9153918a2c9a9": 1795774252.2517717,
     "a64e082e9b5423231fec": 1795581330.5652277,
     "a65466d632da72a5945d": 1795256280.1565914,
+    "a65ed30c87f3d1eef755": 1796116856.5938673,
     "a66e13d2a2b4ebb95581": 1795731653.1725788,
     "a67a58477f93dabd106e": 1795360250.2959347,
     "a67bde2108ccde4bb600": 1795093854.358539,
@@ -14152,7 +14156,6 @@
     "b60d394c6e44225c8d9a": 1795754140.7420614,
     "b60d3b3d48700f5148ed": 1795408539.8330636,
     "b61e0ba73f6f714a7321": 1795807255.4523447,
-    "b6245011c5dfd0c1d7d3": 1794906655.1196525,
     "b627501b34f65d56ef24": 1795424143.4296565,
     "b62ff1d73a6813daeed2": 1795754140.7420573,
     "b634fc6eab1606793c34": 1794921049.9613838,
@@ -14167,6 +14170,7 @@
     "b68d5f1fdc12ed386775": 1795504245.917515,
     "b68eca34901db0bfadea": 1795185346.3712418,
     "b6ae866f53fafefdf4b7": 1795965056.5843785,
+    "b6b045ef77976ddeae18": 1796116856.5938594,
     "b6b291338313868dc58a": 1795896653.677271,
     "b6b7f655273fd9a3c156": 1795719342.218022,
     "b6d0572e6ee096c0eccc": 1795068659.4026732,
@@ -14324,6 +14328,7 @@
     "bb1ae62cf6db03ab010a": 1795712147.0780683,
     "bb21c94e10cdcfa35b7f": 1795510542.482823,
     "bb35963e5f1cb78a1fde": 1794913845.7884235,
+    "bb47bcb6fee2bacac546": 1796116856.5938685,
     "bb520027e6260f74570d": 1794999343.8194718,
     "bb57f94097a27b230aa5": 1795281653.5982049,
     "bb5da3e87bf7beabe3d7": 1795083053.804414,
@@ -14519,7 +14524,6 @@
     "c0812469de5aa3b32cfa": 1795773346.8622584,
     "c0818cbeb5c7a5980378": 1796022653.1193087,
     "c0918a4536bb92d51a0d": 1795961450.0170043,
-    "c09293220fd988808098": 1794906655.1196537,
     "c09e5ad85a1e02d8759c": 1795027563.2851405,
     "c09fbe8647327a37e998": 1796054145.5629768,
     "c0a798c21659c2a8f01e": 1794994541.7243626,
@@ -14575,6 +14579,7 @@
     "c1cb5f82a7974a1e9e31": 1795002949.9856439,
     "c1e38fb7255ee4eeb504": 1796099768.0529191,
     "c1ed008172453906d56e": 1796064944.1340132,
+    "c1eebef3e7bb2081aa73": 1796116856.5938714,
     "c1f14b1718e0c7139a98": 1795777857.494889,
     "c1f5e9b94861cc1e3b3a": 1795178147.5030444,
     "c1f6784fa29f90232111": 1795703744.6194298,
@@ -14683,7 +14688,6 @@
     "c4e198522f7acbfeaf4f": 1795003847.248779,
     "c4eb9d1a81fc0a868636": 1795435847.2123632,
     "c4ff1cbaac58a8fa7f2f": 1796019056.7115047,
-    "c5072cef861d9a785f44": 1794906655.119643,
     "c507cd9e0616d47a3eeb": 1795861264.2712536,
     "c521c4bea40be98b1a91": 1795102544.007487,
     "c526e79d8590cb6e90a9": 1795096552.824869,
@@ -15254,13 +15258,11 @@
     "d584d62263f6bc2cb317": 1795795852.94705,
     "d588a758cf078bbd7460": 1794998142.0079052,
     "d58a9958b6c686185c73": 1796066458.272815,
-    "d596dfdddce853128e1d": 1794906655.1196458,
     "d59a63711019f69eb057": 1795494944.920343,
     "d5b9ceee47e832faedf2": 1796062850.9502234,
     "d5be0c00a7623049e1fe": 1795451749.0794542,
     "d5c8554c66b708e4c900": 1795617342.0043638,
     "d5d6b95d46aa0de0c1b3": 1795926956.1287596,
-    "d5dae4cc72652dca750c": 1794906655.1196551,
     "d5eaeec8ed0677ce9962": 1795779357.9590538,
     "d5ee22557c762c8c6a4f": 1795690545.8920228,
     "d5f920cf9c2114e7afa5": 1795361744.9829905,
@@ -15289,6 +15291,7 @@
     "d6a2fe8f4a097eaca468": 1795584052.1353717,
     "d6aba35e1047470171a2": 1795325746.86757,
     "d6ad86a9137df6578b59": 1795195252.1492722,
+    "d6bd654e9cc98c034127": 1796116856.59387,
     "d6c4edbc3f4c0e042320": 1795161346.399238,
     "d6cadc07aca8327bbd8d": 1795600549.712555,
     "d6d764e2797fb4a18e0e": 1795544451.9151826,
@@ -15812,7 +15815,6 @@
     "e5b5d5d3afcbe9eebad5": 1795618546.255847,
     "e5be50f250e166d47245": 1795807255.452324,
     "e5c1914728b884590471": 1795160137.7308218,
-    "e5c2d4bda23eb8f4da99": 1794906655.1196365,
     "e5c34dbb7533effcae3f": 1795456545.7984326,
     "e5d095513458d4b0a140": 1796116244.9040728,
     "e5dad9a3e454cd09f10c": 1795507852.7910378,
@@ -16792,90 +16794,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796116244.904032
+      "ts": 1796116856.593835
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/sport-extra/clanok/marc-marquez-sukromie-majetok-garaz-partnerka-2026113008321381558",
-      "p": "Marc Márquez získal svoj ôsmy titul majstra sveta v kráľovskej triede MotoGP. Jazdec tímu Ducati tak rozšíril svoju zbierku na desať svetových titulov a v historických štatistikách prekonal aj Valentina Rossiho. Jeho úspech sa však neodráža iba na pretekárskej trati.",
-      "s": "Šport.sk",
-      "t": "FOTO Pohľad do súkromia Marca Márqueza. Luxusné sídlo za milióny eur, garáž snov a úspešná partnerka",
-      "ts": 1796029851.8040943,
-      "u": "c0d614b4203a6e6e7479"
-    },
-    {
-      "l": "https://sport.aktuality.sk/kvizy/clanok/liga-majstrov-bez-napovedy-z-mobilu-otestuj-sa-a-hraj-o-vouchery-od-bistrosk-2026112409035711521",
-      "p": "Kto vyhral, si pamätá skoro každý. Pri detailoch je to už ťažšie. V tomto kvíze preveríme, koľko vieš o finále, trénerských legendách a jednej slovenskej stope v Lige majstrov. Zodpovedaj päť otázok a jednu od Bistro.sk a hraj o voucher na jedlo.",
-      "s": "Šport.sk",
-      "t": "🍕Kvíz Liga majstrov bez nápovedy z mobilu. Otestuj sa a hraj o vouchery od Bistro.sk",
-      "ts": 1796029851.804097,
-      "u": "85cc95e0afa4c7425f1a"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQUFoeV9UcGl1dlozbG9YamlOUEhNekRfS1FoaDNKY25PLV9MZTFvMUliNGRvclZHZ1p5T1c5SUVMLTlpWFFxam1kWXE0bWRWbE8tei15dmhmRnc0OGR2WExpYzdsUjRyS3JBcUlOZHh2UlZaR1dYZVV4VjV2cHNDNmRBbldGVTVXWVk1cjlnRHBOVDRZMjB0OERZMjNhWkRFSUtndGJudEViU2lkSW5ySy1QaWxyZ25u?oc=5",
-      "p": "Slafkovský v presilovke ešte nedal gól a prišiel v nej o miesto. Nič by sa tým nemalo zmeniť, hovorí Sportnet",
-      "s": "SPORTNET",
-      "t": "Slafkovský v presilovke ešte nedal gól a prišiel v nej o miesto. Nič by sa tým nemalo zmeniť, hovorí",
-      "ts": 1796029851.8040993,
-      "u": "af4db61283fafdb02ba5"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/atletmi-roka-2026-sa-stali-prekazkari/1011545-clanok.html",
-      "p": "Obaja počas sezóny vo svojich disciplínach neprehrali a vytvorili svetové rekordy.",
-      "s": "TERAZ.SK",
-      "t": "Atlétmi roka 2026 sa stali prekážkari Dos Santos a Russellová",
-      "ts": 1796029851.8041003,
-      "u": "a719611d37438a725472"
-    },
     {
       "l": "https://sport.aktuality.sk/futbal/clanok/milan-skriniar-gol-fenerbahce-emre-belozoglu-2026113009261181488",
       "p": "Slovenský futbalový obranca Milan Škriniar sa strelecky presadil pri nedeľňajšom domácom víťazstve Fenerbahce Istanbul nad Erzurumsporom 3:0 v najvyššej tureckej súťaži.",
@@ -18363,6 +18333,30 @@
       "t": "Dva slovenské rekordy na MS v plávaní. Potocká zabojuje o postup do finále",
       "ts": 1796116244.9040945,
       "u": "8fb8e68f36eb0d486d62"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/legendarny-phil-kessel-vstupil-do-siene-slavy-spolu-so-svojou-sestrou-amandou-2026120109123488025",
+      "p": "Novými členmi Hokejovej siene slávy USA sa stali T. J. Oshie, Ryan Suter, Stan Wong a súrodenci Phil a Amanda Kesselovci. Do elitnej spoločnosti osobností amerického hokeja ich uviedli počas slávnostnej ceremónie vo Washingtone.",
+      "s": "Šport.sk",
+      "t": "Legendárny Phil Kessel vstúpil do Siene slávy spolu so svojou sestrou Amandou",
+      "ts": 1796116856.5938735,
+      "u": "c1eebef3e7bb2081aa73"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3FuZXRSZjZKSEs3VVVlZG1TcTlsOTJwYUVvQXpvRWRHdFI3cnNKdUpVT1BrOGtiTzlPNDAyYmhJbDhadmE0ZGh3Y3I1RDcwX2tvSUdKVk9EekItUDhZY0JsUWNmVll3ZVAzX1k5SnhDZEZESEU4b3ZIbUcyR2N1QTBoSEV6Y2J5Q1Bva05qNlkxSUY0SnlmMjhwaHcta0J5UU5VNUJ2dGxGZmJCU2FGYQ?oc=5",
+      "p": "Sme otrokyne prezlečené za väzenkyne. Odsúdená Brazílčanka prosí o záchranu z Ruska Sportnet",
+      "s": "SPORTNET",
+      "t": "Sme otrokyne prezlečené za väzenkyne. Odsúdená Brazílčanka prosí o záchranu z Ruska",
+      "ts": 1796116856.593876,
+      "u": "30d687d8d3fa75dcf173"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3lqVmhZUWY0OGU5RnNRNUFtV1B0Ym1naEcyTnZuUFZzOG5qekdIYk1lNzZUcC1ObEg4YTNEaHp4VG41N2QtSy11ZHJ5VTdMN0Y5QjZEWnNvQ1hfY1p1LWwwVnZRb2hpMEtXVzJJRU5BeVVEbXUxX3VDT3RsMGU5TzExRFczTVRpTld3?oc=5",
+      "p": "Slafkovský ani nevystrelil na bránku. Trápenie Montrealu pokračuje, rozhodol jediný gól Sportnet",
+      "s": "SPORTNET",
+      "t": "Slafkovský ani nevystrelil na bránku. Trápenie Montrealu pokračuje, rozhodol jediný gól",
+      "ts": 1796116856.5938776,
+      "u": "0065e572465058ef8847"
     }
   ],
   "sport_source_status": {
@@ -18370,25 +18364,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796116244.90405
+      "ts": 1796116856.593852
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796116244.904053
+      "ts": 1796116856.5938544
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796116244.904056
+      "ts": 1796116856.5938568
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796116244.9040549
+      "ts": 1796116856.5938559
     }
   }
 }
