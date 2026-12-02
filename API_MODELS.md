@@ -53,7 +53,7 @@ RSS zdroje, športovú prioritizáciu ani spôsob publikovania.
 ## Modely a bezplatná prevádzka
 
 - Mimoriadne: Gemini 3.5 Flash-Lite → 3.1 Flash-Lite → 3.5 Flash.
-- Top témy: Gemini 3.8 Flash → 3.5 Flash → 3.5 Flash-Lite → 3.1 Flash-Lite.
+- Top témy: Gemini 3.5 Flash-Lite → 3.1 Flash-Lite → 3.8 Flash → 3.5 Flash.
 - Spoločná záloha: Nemotron 3 Super `:free` → Gemma 4 31B `:free` →
   Nemotron 3 Ultra `:free`.
 - Pôvodné Gemini modely zostávajú dostupné pri chybe/nedostupnosti nových.

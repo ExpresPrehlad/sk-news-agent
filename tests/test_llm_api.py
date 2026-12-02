@@ -223,7 +223,7 @@ class RouterTests(unittest.TestCase):
         self.gemini.reset_mock()
         self.gemini.return_value = TOPICS
         topics, model = digest.synthesize([ARTICLE])
-        self.assertEqual(model, "gemini/gemini-3.8-flash")
+        self.assertEqual(model, "gemini/gemini-3.5-flash-lite")
         self.assertEqual(topics[0].links, [("SME", LINK)])
 
     def test_invalid_json_safety_verdict_and_invented_link_trigger_fallback(self):
@@ -242,7 +242,7 @@ class RouterTests(unittest.TestCase):
         self.gemini.side_effect = ['{"topics": []}', TOPICS]
         topics, model = digest.synthesize([ARTICLE])
         self.assertEqual(len(topics), 1)
-        self.assertEqual(model, "gemini/gemini-3.5-flash")
+        self.assertEqual(model, "gemini/gemini-3.1-flash-lite")
 
     def test_model_stripping_tracking_keeps_source_and_avoids_extra_call(self):
         original = LINK + "?utm_source=rss"

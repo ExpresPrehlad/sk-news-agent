@@ -167,10 +167,10 @@ GEMINI_TRIAGE_MODELS: list[str] = [
     "gemini-3.5-flash",
 ]
 GEMINI_SYNTHESIS_MODELS: list[str] = [
-    "gemini-3.8-flash",
-    "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash",
 ]
 # Spätná kompatibilita pre volania bez určenia úlohy.
 GEMINI_MODELS: list[str] = GEMINI_TRIAGE_MODELS
