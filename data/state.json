@@ -1,30 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Trump tvrdí, že Turecko sa zbaví systémov S-400 výmenou za stíhačky F-35",
-      "ts": 1796195517.1578548
-    },
-    {
-      "headline": "Snemovňa USA schválila legislatívu na zverejnenie ďalších Epsteinových spisov",
-      "ts": 1796195517.1578548
-    },
-    {
-      "headline": "Cyklóna priniesla do Los Angeles silné zrážky a spôsobila povodne",
-      "ts": 1796195517.1578548
-    },
-    {
-      "headline": "Albánsko zadržalo dvoch Nemcov pre účasť na násilných protestoch",
-      "ts": 1796195517.1578548
-    },
-    {
-      "headline": "Novozélandská strana požiadala o prepočítanie tesných volebných výsledkov",
-      "ts": 1796195517.1578548
-    },
-    {
-      "headline": "V Trnave hasiči zasahujú pri požiari návesu kamióna s naloženým bagrom",
-      "ts": 1796195517.1578548
-    },
-    {
       "headline": "Brutálny útok revízorov v bratislavskej MHD vyhrotil verejnú diskusiu",
       "ts": 1796196976.2249084
     },
@@ -147,214 +123,130 @@
     {
       "headline": "Tomáš Hellebrandt ženie žilinskú nemocnicu pred súd",
       "ts": 1796208980.302662
+    },
+    {
+      "headline": "Ruské rafinérie hlásia prepad výroby, Rusko muselo začať dovážať palivá",
+      "ts": 1796210487.568346
+    },
+    {
+      "headline": "Kongres USA schválil nový mechanizmus na odtajnenie Epsteinových spisov",
+      "ts": 1796210487.568346
+    },
+    {
+      "headline": "Venezuelská vláda oznámila amnestiu pre časť opozičných väzňov",
+      "ts": 1796210487.568346
+    },
+    {
+      "headline": "Cyklóna v Los Angeles spôsobila masívne záplavy a uviaznutie ľudí",
+      "ts": 1796210487.568346
+    },
+    {
+      "headline": "Novozélandská Národná strana požiadala o prepočítanie tesných výsledkov volieb",
+      "ts": 1796210487.568346
+    },
+    {
+      "headline": "Poľská komisia pre kauzu Pegasus podala 11 trestných oznámení",
+      "ts": 1796210487.568346
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.5-flash",
     "topics": [
       {
-        "headline": "Vláda schválila pomoc pre ohrozený Kolačkov, obyvateľov presťahujú",
+        "headline": "Ruské rafinérie hlásia prepad výroby, Rusko muselo začať dovážať palivá",
         "links": [
           [
+            "Pravda",
+            "https://www.pravda.sk/spravy/ekonomika/clanok/2089977-ruska-ropa-rafinerie-benzin-nafta-spracovanie-ropy-vojna-na-ukrajine-pohonne-latky-zbrane-drony?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/ukrajina-rusko-zelenskyj-putin-trump-online-minuta-po-minute-2-12-2026?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Spracovanie ropy v ruských rafinériách kleslo v novembri na najnižšiu úroveň za takmer tri desaťročia. Ukrajinské dronové útoky na ropnú infraštruktúru tak prinútili ropnú veľmoc dovážať pohonnú látku zo zahraničia."
+      },
+      {
+        "headline": "Kongres USA schválil nový mechanizmus na odtajnenie Epsteinových spisov",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/snemovna-usa-schvalila-zakon-na-zverejnenie-dalsich-epsteinovych-spisov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/AESRmWc/pod-dychajucim-kopcom-v-kolackove-rastie-napatie-nie-je-jasne-kam-prestahuju-550-ludi-z-osady/"
+            "https://www.aktuality.sk/clanok/fMBOVP5/americky-kongres-chce-prinutit-ministerstvo-spravodlivosti-zverejnit-epsteinove-spisy/"
+          ]
+        ],
+        "perex": "Americká Snemovňa reprezentantov prijala zákon na zverejnenie utajovaných dokumentov spojených so zosnulým sexuálnym delikventom Jeffrey Epsteinom. Zákonodarcovia tým reagujú na podozrenia, že časť kľúčových spisov bola pred verejnosťou skrytá."
+      },
+      {
+        "headline": "Venezuelská vláda oznámila amnestiu pre časť opozičných väzňov",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/venezuelska-prezidentka-oznamila-ze-v-decembri-prepusti-cast-politickych-vaznov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/E1tOmXy/docasna-prezidentka-venezuely-oznamila-amnestiu-vo-vazeni-zostavaju-stovky-ludi/"
+          ]
+        ],
+        "perex": "Dočasná prezidentka Venezuely Delcy Rodríguezová prísľúbila decembrové prepustenie politických väzňov, ktorí sa zúčastnili na protestoch. Presné podmienky milosti zatiaľ neboli zverejnené a stovky ľudí naďalej zostávajú vo väzení."
+      },
+      {
+        "headline": "Cyklóna v Los Angeles spôsobila masívne záplavy a uviaznutie ľudí",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/cyklona-priniesla-do-los-angeles-silne-zrazky-povodne-uvaznili-ludi-v-autach?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "Noviny.sk",
-            "https://www.noviny.sk/slovensko/1294937-kolackov-poziar-pomoc-statu-1-5-miliona-eur-evakuacia-opatrenia-unimobunky"
+            "https://www.noviny.sk/zahranicie/1294867-el-nino-zaplavy-los-angeles-zosuvy-premiera-duny"
           ]
         ],
-        "perex": "Vláda rozhodla o vyčlenení 1,5 milióna eur na riešenie situácie po požiari a hroziacom zosuve pôdy v obci Kolačkov. Ohrozených obyvateľov rómskej osady dočasne ubytujú v unimobunkách."
+        "perex": "Extrémne zrážky a povodne v americkom Los Angeles uväznili mnohých vodičov v autách a spôsobili zosuvy pôdy. Nepriaznivé počasie narušilo aj dianie v Hollywoode, pričom musela byť odložená filmová premiéra."
       },
       {
-        "headline": "Žilinka varuje pred zrušením tzv. prikrmovania",
+        "headline": "Novozélandská Národná strana požiadala o prepočítanie tesných výsledkov volieb",
         "links": [
           [
             "SME",
-            "https://www.sme.sk/domov/c/zrusenie-tzv-prikrmovania-by-viedlo-k-zaniku-trestnosti-skutkov-uviedol-zilinka?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2089901-zilinka-varuje-pred-krokom-koalicie-zrusenie-prikrmovania-by-znamenalo-zanik-trestnosti-vsetkych-doterajsich-skutkov?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Generálny prokurátor Maroš Žilinka upozornil, že zrušenie trestných činov prijatia a poskytnutia nenáležitej výhody by viedlo k zániku trestnosti doterajších skutkov. Opozícia tento návrh koalície ostro kritizovala."
-      },
-      {
-        "headline": "Svedok v kauze vraždy novinára odmietol prepojenie na Gašpara",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/svedok-odmietol-ze-by-sprostredkoval-andruskoovi-odkaz-od-gaspara?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2089843-svedok-v-kauze-kuciakovej-vrazdy-prehovoril-o-gasparovi-andrusko-podla-neho-nehovori-pravdu?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Expolicajt Ján Szénási počas svedeckej výpovede odmietol, že by v minulosti sprostredkoval Zoltánovi Andruskóovi odkaz od Tibora Gašpara. Samotný Gašpar vyjadrenia poprel."
-      },
-      {
-        "headline": "Šéf Nvidie pripustil, že čipy firmy sa dostali do Číny",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/nG8JA1r/sef-nvidie-priznal-ze-cipy-firmy-sa-dostali-do-ciny-napriek-americkym-zakazom/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/sef-nvidie-priznal-ze-jej-cipy-sa-dostali-do-ciny-tvrdi-demokrat-meeks?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Jensen Huang čelil v americkom Kongrese otázkam zákonodarcov týkajúcim sa dodávok čipov do Číny. Priznal, že sa tam dostali napriek americkým zákazom."
-      },
-      {
-        "headline": "Vatikán odsúdil útoky izraelských osadníkov na kostoly v Predjordánsku",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/vatikan-varoval-pred-nepriatelstvom-osadnikov-voci-krestanom-v-predjordansku?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.sme.sk/svet/c/novozelandska-narodna-strana-poziadala-o-prepocitanie-hlasov-v-dvoch-obvodoch?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/s2z9Ob4/vatikan-odsudil-utoky-izraelskych-osadnikov-na-kostoly-varuje-pred-ohrozenim-krestanov/"
+            "https://www.aktuality.sk/clanok/74DGOqG/novy-zeland-prepocitava-hlasy-tesne-volby-mozu-zmenit-rokovania-o-novej-vlade/"
           ]
         ],
-        "perex": "Vatikán varoval pred stupňujúcim sa násilím a nepriateľstvom osadníkov voči kresťanom na okupovanom Západnom brehu Jordánu. Odsúdil najmä nedávne podpaľačské útoky."
+        "perex": "Prepočítavanie hlasov prebieha v dvoch volebných obvodoch s mimoriadne tesným výsledkom. Konečný verdikt môže zmeniť celkové pomery sil v parlamente a ovplyvniť rokovania o zostavení novej vlády."
       },
       {
-        "headline": "Tomáš Hellebrandt ženie žilinskú nemocnicu pred súd",
+        "headline": "Poľská komisia pre kauzu Pegasus podala 11 trestných oznámení",
         "links": [
           [
             "SME",
-            "https://www.sme.sk/domov/c/exposlanec-hellebrandt-zaluje-zilinsku-nemocnicu-o-ochranu-osobnosti?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.sme.sk/svet/c/polska-komisia-pre-kauzu-pegasus-podala-11-trestnych-oznameni?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2089935-hellebrandt-po-takmer-troch-rokoch-zenie-zilinsku-nemocnicu-pred-sud-tvrdi-ze-nikoho-neohrozil?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/qchtuBs/polska-komisia-podala-11-trestnych-oznameni-pre-kauzu-pegasus/"
           ]
         ],
-        "perex": "Bývalý poslanec Tomáš Hellebrandt podal civilnú žalobu na ochranu osobnosti proti Fakultnej nemocnici v Žiline. Prípad sa týka jeho hospitalizácie spred takmer troch rokov."
+        "perex": "Oznámenia smerujú voči bývalým predstaviteľom vlády za nelegálne sledovanie cez špionážny softvér Pegasus. Vyšetrovacia komisia im pripisuje priamu politickú aj právnu zodpovednosť."
       }
     ],
-    "ts": 1796208980.3026543
+    "ts": 1796210487.5683336
   },
   "meta": {
-    "last_collection_ts": 1796209850.250915,
+    "last_collection_ts": 1796210459.8520694,
     "last_feed_error_ts": 1796198186.7370481,
     "last_llm_error_ts": 1796191869.527627,
-    "last_run_ts": 1796209850.658734,
-    "last_synthesis_ts": 1796208980.3026495
+    "last_run_ts": 1796210460.0662787,
+    "last_synthesis_ts": 1796210487.5683281
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/bratislava/c/pri-nocnom-poziari-bytu-v-petrzalke-zahynula-jedna-osoba?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Predbežná priama materiálna škoda spôsobená požiarom bola vyčíslená na 120-tisíc eur.",
-      "pub": 1796123323,
-      "s": "SME",
-      "t": "Pri nočnom požiari bytu v Petržalke zahynula jedna osoba",
-      "ts": 1796123455.626726,
-      "u": "64023b261cc4de8c83d9"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/izraelski-osadnici-zautocili-na-krestanske-chramy-na-zapadnom-brehu-jordanu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Jeden z chrámov osadníci podpálili a na jeho steny napísali heslá v hebrejčine.",
-      "pub": 1796122763,
-      "s": "SME",
-      "t": "Izraelskí osadníci zaútočili na kresťanské chrámy na Západnom brehu Jordánu",
-      "ts": 1796123455.62673,
-      "u": "0898b7839d072a5ad62c"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/TUmPV9S/rast-cien-byvania-na-slovensku-sa-spomaluje-no-stale-zostava-dvojciferny/",
-      "p": "Reality na Slovensku sú o vyše 10 percent drahšie než vlani, hoci rast cien slabne. Najviac rastú staršie nehnuteľnosti a výrazne zdražuje bývanie v Bratislave.",
-      "pub": 1796122975,
-      "s": "Aktuality",
-      "t": "Rast cien bývania na Slovensku sa spomaľuje, no stále zostáva dvojciferný",
-      "ts": 1796123455.6267316,
-      "u": "e8246d1d2825695ea6fe"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/FKeswVd/europsky-sud-pre-ludske-prava-odsudil-rusko-za-porusenie-prav-deti-ktore-zmizli-na-kryme/",
-      "p": "Európsky súd pre ľudské práva rozhodol, že Rusko porušilo práva ukrajinských detí, ktoré zmizli zo zariadení sociálnej starostlivosti na Kryme.",
-      "pub": 1796122624,
-      "s": "Aktuality",
-      "t": "Európsky súd pre ľudské práva odsúdil Rusko za porušenie práv detí, ktoré zmizli na Kryme",
-      "ts": 1796123455.626733,
-      "u": "e9d03face30c2c59adb4"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/neznama-historia/clanok/2088655-dni-pokoja-namiesto-guliek-ako-ockovanie-deti-zastavovalo-vojny?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Neexistuje nič také ako nepriateľské dieťa, hovoril Ludwik Rajchman, zakladateľ Detského fondu OSN známeho pod skratkou UNICEF. Vychádzal zo zásady, že vo vojne potrebujú pomoc všetky deti bez ohľadu na stranu konfliktu.",
-      "pub": 1796122805,
-      "s": "Pravda",
-      "t": "Dni pokoja namiesto guliek. Ako očkovanie detí zastavovalo vojny",
-      "ts": 1796123455.6267343,
-      "u": "3f0a07d2faf97515b12f"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2089151-sutaj-estok-avizuje-novy-trestny-cin-z-utrpenia-zvierat-nikto-nesmie-robit-biznis-odkazuje?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Nelegálne množenie a nezákonné obchodovanie so zvieratami by mali byť po novom samostatným trestným činom. Oznámil to Matúš Šutaj Eštok (Hlas), podľa ktorého súčasná legislatíva neumožňuje dostatočne účinne postihovať množiteľov. Poukázal pritom na najväčší zásah proti nelegálnemu množeniu psov v hi",
-      "pub": 1796122800,
-      "s": "Pravda",
-      "t": "Šutaj Eštok avizuje nový trestný čin. Z utrpenia zvierat nikto nesmie robiť biznis, odkazuje",
-      "ts": 1796123455.6267362,
-      "u": "02f9bf29d61de4c8c0ee"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/svet/clanok/2089145-vojna-na-ukrajine-rusky-vojak-velitel-front-bojisko-vzbura-zbrane-rozviedka-hur?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Ukrajinská vojenská rozviedka (HUR) zverejnila údajne zachytený rozhovor medzi ruskými vojakmi v okupovanom Donbase. Jeden z príslušníkov ruskej armády sa v ňom ostro pustil do svojho veliteľa pre neúnosné podmienky na fronte a nedostatok základných zásob.",
-      "pub": 1796122800,
-      "s": "Pravda",
-      "t": "„Ty si popíjaš čaj, my pijeme vlastný moč.“ Ruský vojak vzbúril proti veliteľovi na fronte",
-      "ts": 1796123455.6267374,
-      "u": "0737d1f87b388945416a"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/ekonomika/clanok/2089135-dlh-mohol-byt-nizsi-o-12-percent-hdp-rozpoctova-rada-ukazala-kedy-slovensko-premarnilo-najvacsiu-sancu?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Slovensko mohlo mať na konci minulého roka výrazne nižší verejný dlh. Stačilo, aby vlády v obdobiach priaznivého ekonomického vývoja využívali vyššie príjmy štátu na znižovanie deficitu a nie na prijímanie ďalších výdavkových opatrení. Vyplýva to z analýzy Rady pre rozpočtovú zodpovednosť (RRZ), pod",
-      "pub": 1796122742,
-      "s": "Pravda",
-      "t": "Dlh mohol byť nižší o 12 percent HDP. Rozpočtová rada ukázala, kedy Slovensko premárnilo najväčšiu šancu",
-      "ts": 1796123455.6267402,
-      "u": "51464a43653246cff12c"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2089137-kauza-kuciak-pokracuje-na-sude-opat-otvoria-threemu-stovky-stran-este-neprecitali?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Súdny proces týkajúci sa vraždy investigatívneho novinára Jána Kuciaka, ktorý je spojený aj s trestnou vecou prípravy vrážd prokurátorov Maroša Žilinku, Daniela Lipšica a Petra Šufliarskeho dnes na Špecializovanom trestnom súde v Pezinku pokračuje ďalším dokazovaním.",
-      "pub": 1796122500,
-      "s": "Pravda",
-      "t": "Kauza Kuciak pokračuje: Na súde opäť otvoria Threemu, stovky strán ešte neprečítali",
-      "ts": 1796123455.6267412,
-      "u": "02af3e506b362cb5512c"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1294395-francuzsko-emilie-konigova-islamsky-stat-propaganda-16-rokov-vazeni",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Matka piatich detí podporovala teroristov. Vo Francúzsku dostala 16 rokov väzenia",
-      "ts": 1796123455.6267424,
-      "u": "6dd8fe34df222f862706"
-    },
-    {
-      "l": "https://www.noviny.sk/krimi/1294464-kradeze-katalyzatorov-pat-obvinenych-muzov-styri-kraje-policia",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Krádeže katalyzátorov objasnené. Niektoré autá zostali nepojazdné",
-      "ts": 1796123455.6267438,
-      "u": "3d60193c377c3abc197d"
-    },
-    {
-      "l": "https://www.noviny.sk/slovensko/1294455-kauza-ocistec-ma-dalsiu-zmenu-generalny-prokurator-odnal-pripad-celovskemu",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Kauza Očistec má ďalšiu zmenu. Generálny prokurátor odňal prípad Čeľovskému",
-      "ts": 1796123455.6267447,
-      "u": "7cf0f1c6ef2cf2c794cf"
-    },
     {
       "l": "https://www.sme.sk/index/c/inflacia-v-eurozone-sa-v-novembri-spomalila-na-trojmesacne-minimum?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Najvýraznejšie vývoj inflácie za minulý mesiac ovplyvnili ceny energií.",
@@ -5115,6 +5007,51 @@
       "t": "Na východe zasahovali desiatky policajtov. Pri akcii Mantinel zadržali troch Slovákov",
       "ts": 1796209850.6582146,
       "u": "a9f73008415a385e1fb6"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/PBkPDVR/papez-odsudil-utoky-na-kostoly-v-palestine-oznacil-ich-za-rasisticke/",
+      "p": "Lev XIV. označil útoky na palestínske kostoly za rasistické a vyzval na ochranu náboženskej slobody.",
+      "pub": 1796210012,
+      "s": "Aktuality",
+      "t": "Pápež odsúdil útoky na kostoly v Palestíne. Označil ich za rasistické",
+      "ts": 1796210460.0659575,
+      "u": "5c7d0c00ddd17252c0b8"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2089979-pod-prisahou-otocil-sef-nvidie-priznal-ze-cipy-putovali-aj-do-ciny-trump-ma-poziadal-o-dar-na-jeho-salu?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Najvyššie postavený demokrat vo Výbore pre zahraničné veci Snemovne reprezentantov USA Gregory Meeks povedal, že šéf spoločnosti Nvidia Jensen Huang pripustil, že niektoré čipy tejto firmy sa dostali do Číny napriek vývozným obmedzeniam. TASR o tom informuje na základe stredajšej správy agentúry AFP",
+      "pub": 1796210269,
+      "s": "Pravda",
+      "t": "Pod prísahou otočil. Šéf Nvidie priznal, že čipy putovali aj do Číny: Trump ma požiadal o dar na jeho sálu",
+      "ts": 1796210460.0659626,
+      "u": "15ac5f16fc82919a7cad"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/ekonomika/clanok/2089977-ruska-ropa-rafinerie-benzin-nafta-spracovanie-ropy-vojna-na-ukrajine-pohonne-latky-zbrane-drony?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Spracovanie ropy v ruských rafinériách kleslo v novembri na najnižšiu úroveň za takmer tri desaťročia. Ukrajinské útoky na ropnú infraštruktúru zároveň výrazne obmedzili výrobu pohonných látok. Moskva sa snaží prehlbujúci sa nedostatok palív zmierniť zvyšovaním dovozu a odkladaním údržby rafinérií.",
+      "pub": 1796210120,
+      "s": "Pravda",
+      "t": "Prepad, aký Rusko nezažilo desaťročia. Z ropnej veľmoci sa stal dovozca palív",
+      "ts": 1796210460.0659645,
+      "u": "04c282ab4cc512304691"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/sk8-spustilo-prihlasovanie-nominacii-n/1012212-clanok.html",
+      "p": "Slávnostné vyhlásenie ôsmich laureátov sa uskutoční 18. marca 2027 v Divadle Jána Palárika v Trnave.",
+      "pub": 1796209740,
+      "s": "Teraz.sk",
+      "t": "SK8 spustilo prihlasovanie nominácií na štvrtý ročník Ceny regiónov",
+      "ts": 1796210460.0659666,
+      "u": "703a10709fddad24aeb6"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/sns-vita-schvalenie-stropu-na-odmeny-p/1012209-clanok.html",
+      "p": "Limit bude platiť pre zamestnancov vykonávajúcich odborné činnosti, na vedúcich zamestnancov aj na štátnych zamestnancov vo verejnej funkcii.",
+      "pub": 1796209140,
+      "s": "Teraz.sk",
+      "t": "SNS víta schválenie stropu na odmeny pre štátnych zamestnancov",
+      "ts": 1796210460.0659688,
+      "u": "c91e49c2fa22ec9dbb6e"
     }
   ],
   "recent_alerts": [
@@ -7612,6 +7549,7 @@
     "0498184b4db3323f8a52": 1795079446.859684,
     "04b1dfa6932bee699189": 1795794946.78551,
     "04b77fdd60d835695f78": 1795445756.0744991,
+    "04c282ab4cc512304691": 1796210460.0659635,
     "04ca3d7796a9d56352e5": 1795439456.2642725,
     "04cb96bfdc345fe44ac2": 1795943465.2549028,
     "04d4d6f97c413f843ed3": 1795001743.1226125,
@@ -8236,6 +8174,7 @@
     "158def2aeda36f89f63d": 1795667748.0291932,
     "158fb7bf3bad88fc5365": 1796191845.3259342,
     "15a82e44c9d8a8ad5959": 1796209850.658186,
+    "15ac5f16fc82919a7cad": 1796210460.0659592,
     "15b1b0b9f8265ae4e509": 1795507852.7910554,
     "15b34bc9b955ec1655fd": 1795322144.3517978,
     "15b518d883a2bd9b3a43": 1795448144.241265,
@@ -9213,6 +9152,7 @@
     "321964854c3d6b962423": 1795606544.49843,
     "321bd01914efc253f8ca": 1795685742.1982834,
     "32205a6cd24d965cb167": 1796050543.8638358,
+    "3229948fc8beb85f9d49": 1796210460.0659697,
     "322c91bfb80f4cfc7e79": 1795870539.1408856,
     "323450cd3695ceaf917d": 1795553746.2875998,
     "3239d9646c7b1c5fbaef": 1795643748.8076367,
@@ -10730,6 +10670,7 @@
     "5c721274c92b0bcf6b6f": 1795613744.1856816,
     "5c746cb84c83f18211a7": 1795539344.9900415,
     "5c782906bb7944c485f5": 1795719342.2180154,
+    "5c7d0c00ddd17252c0b8": 1796210460.0659523,
     "5c8225c7e51f0574aa43": 1795780556.732877,
     "5c84d31de6b5a49fcb14": 1796134252.2827704,
     "5c8862f7491f3f22ecee": 1795428652.5028296,
@@ -11476,6 +11417,7 @@
     "703281c46e72a6a12cd9": 1795550146.1687083,
     "7038181bf64b1889b860": 1795263646.5628223,
     "70381b091f57aa6b8c4d": 1795548055.4723842,
+    "703a10709fddad24aeb6": 1796210460.0659654,
     "703c2fb168eb91e07898": 1795816542.10921,
     "704bd1fa9b05faf3f7de": 1795674940.9943597,
     "704dcf8341cf6aacd97c": 1795524945.2922306,
@@ -14684,6 +14626,7 @@
     "c9071881c36ae6660bc4": 1796061340.4301987,
     "c9118668a2381faa4a3a": 1795249245.5141306,
     "c91cba1088793205a382": 1795414249.135034,
+    "c91e49c2fa22ec9dbb6e": 1796210460.0659673,
     "c9260eaeffa8eb110db4": 1796052948.4986935,
     "c92ebb55c5b81cf6996c": 1796191845.325908,
     "c936a2797d512ad175af": 1796149250.6384234,
@@ -16630,74 +16573,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796209850.6581511
+      "ts": 1796210460.0659225
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/borussia-dortmund-zabojuje-o-postup-do-dalsieho-kola-bez-greckeho-mladika-2026120111043762025",
-      "p": "Nemecký futbalový klub Borussia Dortmund sa musí v osemfinálovom stretnutí Nemeckého pohára s Eintrachtom Frankfurt zaobísť bez služieb stredopoliara Konstantinosa Karetsasa. Devätnásťročného Grécka vyradilo z hry zranenie členka vo víkendovom zápase s Bayerom Leverkusen.",
-      "s": "Šport.sk",
-      "t": "Borussia Dortmund zabojuje o postup do ďalšieho kola bez gréckeho mladíka",
-      "ts": 1796123455.6267486,
-      "u": "f804e1417c3ebf6f61d0"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/mexicky-futbalista-hral-na-ms-vo-futbale-s-pozitivnym-dopingovym-testom-2026120110591408983",
-      "p": "Mexický futbalista Israel Reyes sa zúčastnil tohtoročných majstrovstiev sveta v USA, Kanade a Mexiku aj napriek tomu, že mal v marci neštandardný výsledok dopingového testu počas prípravných duelov s Portugalskom a Belgickom.",
-      "s": "Šport.sk",
-      "t": "Mexický futbalista hral na MS vo futbale s pozitívnym dopingovým testom",
-      "ts": 1796123455.6267507,
-      "u": "8441aaab7815adfdac0c"
-    },
     {
       "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/ms-slovenski-stolni-tenisti-zdolali-usa-na-japonsko-nestacili-2026120111310855419",
       "p": "Reprezentanti Slovenska v stolnom tenise zaznamenali na podujatí Svetového pohára miešaných družstiev v čínskom Čcheng-tu prvé víťazstvo. V stretnutí 2. skupiny triumfovali nad USA 8:3, neskôr však prehrali s Japonskom hladko 0:8.",
@@ -17985,6 +17912,14 @@
       "t": "Boston vyradil dres Bergerona, Chára: Nikdy mu nešlo o titulky",
       "ts": 1796209850.658225,
       "u": "72c86a76db9f0ed3b4a2"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/brankar-bayernu-skritizoval-nechutny-faul-na-svojho-kolegu-bolo-to-scestne-2026120211201260287",
+      "p": "Brankár Bayernu Mníchov Sven Ulreich ostro odsúdil nedovolený zákrok na Jonasa Urbiga v osemfinále Nemeckého pohára proti futbalistom Herthy Berlín (6:1).",
+      "s": "Šport.sk",
+      "t": "VIDEO Brankár Bayernu skritizoval nechutný faul na svojho kolegu: Bolo to scestné",
+      "ts": 1796210460.0659719,
+      "u": "3229948fc8beb85f9d49"
     }
   ],
   "sport_source_status": {
@@ -17992,25 +17927,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796209850.6581714
+      "ts": 1796210460.0659444
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796209850.658174
+      "ts": 1796210460.0659468
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796209850.6581767
+      "ts": 1796210460.0659494
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796209850.6581752
+      "ts": 1796210460.0659482
     }
   }
 }
