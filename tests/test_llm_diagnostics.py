@@ -127,6 +127,32 @@ class FallbackDiagnosticTests(unittest.TestCase):
         post.assert_called_once()
 
     @patch("requests.post")
+    def test_records_safe_gemini_model_and_quota_metadata(self, post):
+        limited = response({"error": {"status": "RESOURCE_EXHAUSTED", "details": [
+            {"violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}
+        ]}}, status=429)
+        success = gemini_reply()
+        success.json.return_value["modelVersion"] = "gemini-3.6-flash"
+        post.side_effect = [limited, success]
+        digest.synthesize([ARTICLE])
+        attempts = self.report()["tasks"][0]["attempts"]
+        self.assertEqual(attempts[0]["provider_status"], "RESOURCE_EXHAUSTED")
+        self.assertEqual(attempts[0]["quota_dimensions"], ["requests_per_day"])
+        self.assertEqual(attempts[1]["actual_model"], "gemini-3.6-flash")
+
+    @patch("requests.post")
+    def test_untrusted_gemini_metadata_is_not_recorded(self, post):
+        bad = response({"error": {"status": "secret-output"}}, status=503)
+        good = gemini_reply()
+        good.json.return_value["modelVersion"] = "secret-output"
+        post.side_effect = [bad, good]
+        digest.synthesize([ARTICLE])
+        attempts = self.report()["tasks"][0]["attempts"]
+        self.assertEqual(attempts[0]["provider_status"], "other")
+        self.assertEqual(attempts[1]["actual_model"], "other")
+        self.assertNotIn("secret-output", json.dumps(attempts))
+
+    @patch("requests.post")
     def test_all_failures_are_retained_including_truncation_usage(self, post):
         def answer(url, **kwargs):
             if "generativelanguage" in url:

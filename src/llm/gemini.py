@@ -50,6 +50,7 @@ class RateLimited(LLMError):
 def _rate_error(resp, model: str) -> RateLimited:
     seconds = 60.0
     daily = False
+    dimensions = set()
     try:
         seconds = max(seconds, float(resp.headers.get("Retry-After", "0")))
     except (TypeError, ValueError):
@@ -62,8 +63,17 @@ def _rate_error(resp, model: str) -> RateLimited:
             for violation in detail.get("violations", []):
                 quota = str(violation.get("quotaId", "")).lower().replace("_", "")
                 daily = daily or "perday" in quota
+                if "perday" in quota and "request" in quota:
+                    dimensions.add("requests_per_day")
+                elif "perminute" in quota and "token" in quota:
+                    dimensions.add("tokens_per_minute")
+                elif "perminute" in quota and "request" in quota:
+                    dimensions.add("requests_per_minute")
+                else:
+                    dimensions.add("other")
     except (ValueError, TypeError, AttributeError):
         pass
+    diagnostics.note_gemini_metadata(quota_dimensions=dimensions)
     return RateLimited(
         f"Gemini {model}: {'daily quota' if daily else 'rate limit'} (429)",
         cooldown_seconds=86400.0 if daily else seconds,
@@ -111,6 +121,12 @@ def generate(
                        else "network_error") from exc
 
     diagnostics.note_response(status=resp.status_code)
+    if resp.status_code != 200:
+        try:
+            error = resp.json().get("error", {})
+            diagnostics.note_gemini_metadata(error_status=error.get("status"))
+        except (ValueError, TypeError, AttributeError):
+            pass
     if resp.status_code == 429:
         raise _rate_error(resp, model)
     if resp.status_code != 200:
@@ -119,6 +135,7 @@ def generate(
 
     try:
         data = resp.json()
+        diagnostics.note_gemini_metadata(model_version=data.get("modelVersion"))
         candidate = data["candidates"][0]
         finish = candidate.get("finishReason")
         usage = data.get("usageMetadata")

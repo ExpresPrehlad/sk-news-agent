@@ -48,6 +48,24 @@ def note_request() -> None:
         attempt["http_requested"] = True
 
 
+def note_gemini_metadata(*, model_version=None, error_status=None, quota_dimensions=None) -> None:
+    """Record only predefined values; never persist raw provider metadata."""
+    attempt = _active_attempt.get()
+    if attempt is None:
+        return
+    models = {"gemini-3.1-flash-lite", "gemini-3.5-flash-lite",
+              "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.8-flash"}
+    statuses = {"RESOURCE_EXHAUSTED", "UNAVAILABLE", "INTERNAL", "NOT_FOUND",
+                "INVALID_ARGUMENT", "PERMISSION_DENIED", "UNAUTHENTICATED"}
+    if isinstance(model_version, str):
+        attempt["actual_model"] = model_version if model_version in models else "other"
+    if isinstance(error_status, str):
+        attempt["provider_status"] = error_status if error_status in statuses else "other"
+    if quota_dimensions:
+        attempt["quota_dimensions"] = sorted(set(quota_dimensions) & {
+            "requests_per_minute", "tokens_per_minute", "requests_per_day", "other"})
+
+
 def note_response(*, status: int, input_tokens=None, output_tokens=None,
                   reasoning_tokens=None, finish=None) -> None:
     attempt = _active_attempt.get()
@@ -135,6 +153,16 @@ def summary_lines() -> list[str]:
                 f"{a.get('http_status', '—')} | {a.get('error_code', '—')} | "
                 f"{location} | {a.get('seconds', 0):.2f} s |"
             )
+        for a in report["attempts"]:
+            details = []
+            if "actual_model" in a:
+                details.append(f"model podľa Gemini: `{a['actual_model']}`")
+            if "provider_status" in a:
+                details.append(f"stav Gemini: `{a['provider_status']}`")
+            if a.get("quota_dimensions"):
+                details.append("kvóta: " + ", ".join(a["quota_dimensions"]))
+            if details:
+                lines.append(f"- `{a['provider']}/{a['model']}`: " + "; ".join(details) + ".")
         for skip in report["skips"]:
             lines.append(f"- Preskočené `{skip['provider']}/{skip['model'] or '*'}`: "
                          f"`{skip['code']}`.")

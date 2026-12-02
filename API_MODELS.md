@@ -2,6 +2,12 @@
 
 ## Diagnostika a overenie fallbacku — 21. 10. 2026
 
+Diagnostika Gemini navyše ukladá potvrdenú verziu modelu z odpovede (ak ju
+poskytovateľ vráti), povolený typ chybového stavu a pri 429 rozpoznaný typ
+kvóty. Neznáme hodnoty sa označia ako `other`; neukladajú sa pôvodné chybové
+texty, kľúče, prompty ani odkazy. Hodnoty sú v Actions Summary a v artefakte
+`llm-diagnostics`; ak Gemini údaj nevráti, v zázname chýba.
+
 Redakčné pravidlá, poradie modelov, časové filtre a nulové cenové stropy sa nemenia.
 Pri zlyhaní Gemini sa už používa reťaz OpenRouter; nové meranie tento prechod
 výslovne potvrdzuje a rozlišuje ho od skutočne odoslaných HTTP požiadaviek.
