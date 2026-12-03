@@ -184,10 +184,10 @@
     "ts": 1796327758.4916055
   },
   "meta": {
-    "last_collection_ts": 1796327745.2639678,
-    "last_feed_error_ts": 1796295342.5487366,
+    "last_collection_ts": 1796329250.7005756,
+    "last_feed_error_ts": 1796329251.6394207,
     "last_llm_error_ts": 1796305140.2471197,
-    "last_run_ts": 1796327746.1676562,
+    "last_run_ts": 1796329251.6398687,
     "last_synthesis_ts": 1796327758.4916003
   },
   "recent": [
@@ -5491,6 +5491,51 @@
       "t": "Mladík sa na internete vyhrážal zabíjaním. Po incidente ho zadržali a hospitalizovali",
       "ts": 1796327746.1671734,
       "u": "adce66a15e2f2e3c2865"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/5e7HmYF/pocasie-predpoved-na-piatok/",
+      "p": "Od severozápadu bude do našej oblasti zasahovať rozsiahla a mohutná tlaková výš. Po jej prednom okraji postúpi cez karpatskú oblasť ďalej na juhovýchod studený front. Neskôr počas dňa sa od severu nad Ukrajinu presunie vo vyšších vrstvách ovzdušia stred tlakovej níže.",
+      "pub": 1796328020,
+      "s": "Aktuality",
+      "t": "Slovensko čaká ďalšia mrazivá noc. Teploty klesnú až na -14 stupňov",
+      "ts": 1796329251.6394315,
+      "u": "74eacfe84007a577a926"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/GWgbuy5/advent-a-ine-krehke-knizne-pribehy/",
+      "p": "Predvianočný čas je vhodný na príbehy krehké a jemné, citlivé a láskyplné. Na krutosti (aj tie knižné) bude čas inokedy.",
+      "pub": 1796327737,
+      "s": "Aktuality",
+      "t": "Advent a iné krehké knižné príbehy",
+      "ts": 1796329251.639435,
+      "u": "2e1b58edb3db31be3269"
+    },
+    {
+      "l": "https://dennikn.sk/5724515/starosta-ukrajinskeho-slavutyca-na-zaciatku-vojny-ma-rusi-zajali-ked-zistili-kto-som-vojak-so-samopalom-si-chcel-urobit-spolocnu-fotku/",
+      "p": "Na začiatku ruskej invázie sa stal 25-tisícový Slavutyč jedným zo symbolov ukrajinského odporu. Mesto na úplnom severe Ukrajiny prežilo prvé týždne vojny v izolácii, počas ktorej sa doň potraviny dostávali len cez prísne stráženú lesnú cestičku. Koncom marca sa k nemu priblížili ruskí vojaci, ktorí ",
+      "pub": 1796328200,
+      "s": "Denník N",
+      "t": "Starosta ukrajinského Slavutyča: Na začiatku vojny ma Rusi zajali. Keď zistili, kto som, vojak so samopalom si chcel urobiť spoločnú fotku",
+      "ts": 1796329251.639438,
+      "u": "f43bbae4a6d64afd20f5"
+    },
+    {
+      "l": "https://dennikn.sk/5732669/simkovicova-vysvetluje-preco-nemoze-zasiahnut-proti-babkohre-o-tucniakoch-tabakova-spustila-dalsi-hoax-o-rozpravkach/",
+      "p": "Inscenácia Bratislavského bábkového divadla Tučniak s červenou čiapočkou je určená pre deti od piatich rokov a získala viacero medzinárodných ocenení. Odborná verejnosť vyzdvihuje jej príbeh o sile lásky a to, že neuteká pred realitou. Napriek tomu sa o nej v priebehu štvrtka začali na sociálnych si",
+      "pub": 1796328196,
+      "s": "Denník N",
+      "t": "Šimkovičová vysvetľuje, prečo nemôže zasiahnuť proti bábkohre o tučniakoch. Tabaková spustila ďalší hoax o rozprávkach",
+      "ts": 1796329251.6394393,
+      "u": "c9325efca541293521a5"
+    },
+    {
+      "l": "https://www.noviny.sk/slovensko/1295882-brusel-audit-eurofondy-slovensko-mirri-it-projekty",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Brusel posiela na Slovensko audítorov. Európska komisia preverí IT projekty na MIRRI",
+      "ts": 1796329251.639446,
+      "u": "71fcbe68bc2caf8bfc4c"
     }
   ],
   "recent_alerts": [
@@ -7548,6 +7593,27 @@
       },
       "title": "Na Úrad podpredsedu vlády zaútočili hekeri, mohli ukradnúť dáta",
       "ts": 1796304956.20465
+    },
+    {
+      "links": [
+        "https://www.noviny.sk/slovensko/1295882-brusel-audit-eurofondy-slovensko-mirri-it-projekty"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Európska komisia posiela audítorov na preverenie IT projektov rezortu investícií, čo má zásadný význam pre čerpanie eurofondov.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "economy",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": false,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Brusel posiela na Slovensko audítorov. Európska komisia preverí IT projekty na MIRRI",
+      "ts": 1796329257.5803452
     }
   ],
   "seen": {
@@ -7746,7 +7812,6 @@
     "057f64a2f8898589da03": 1796325655.3481336,
     "0588b5dafc4fb03ebc7d": 1795456545.798449,
     "058db83744515f75b27e": 1795890954.0502417,
-    "059e34160094c3e885a9": 1795119649.7452009,
     "059fd9313592747b6f40": 1796057745.6906476,
     "05e63c469af412ea2431": 1795280143.782781,
     "05e8b695157924158305": 1795274458.0687923,
@@ -7946,6 +8011,7 @@
     "0af836267dcec3d3b05d": 1796315749.4672654,
     "0afad748806f8453ba69": 1796204143.1263115,
     "0afafed7b2edfc66c77e": 1795795852.9470448,
+    "0b02d27d1122a63c6953": 1796329251.6394472,
     "0b0d0cb7438f94ba00c1": 1795852545.7759702,
     "0b143fe9452d25f8c450": 1795433741.3744001,
     "0b175419d42ee1bc3ce3": 1795125347.3155797,
@@ -9196,6 +9262,7 @@
     "2e177ad9be31e07d39b3": 1795200943.402619,
     "2e1a450792427c83556d": 1795256280.156562,
     "2e1afef5434d72267013": 1795618546.2558553,
+    "2e1b58edb3db31be3269": 1796329251.6394334,
     "2e1c87e9a9bc6cd62a44": 1796307061.0611463,
     "2e2a862cd5f0c869db8d": 1796045749.7310312,
     "2e32ed7a5c10b881c72d": 1795674940.9943612,
@@ -9688,7 +9755,6 @@
     "3bdc3a0d76811ace9700": 1796145651.7598033,
     "3bdd1f00601e945e183d": 1796038558.0627403,
     "3be2a40146b793f8367e": 1795713647.967881,
-    "3be7a254002f800a2c84": 1795119649.7451992,
     "3be7ea54aa045015237c": 1795780556.732871,
     "3bee4ab22cc91dbb4e85": 1795686946.9346178,
     "3c01307dd7e5ab97dd53": 1795283743.1368856,
@@ -10995,6 +11061,7 @@
     "6062de039a6672c797aa": 1796064944.134021,
     "6063f79d8ddbf7acfb90": 1795274458.0687728,
     "60682fea16ed73dea492": 1795879256.5270605,
+    "6070fccdb7496a453836": 1796329251.6394515,
     "60722af9a262f5fdd078": 1796134252.2827725,
     "60763d479c839c7bcf12": 1796301350.3110929,
     "6078a9e4929f8fdcccb1": 1795691452.8144016,
@@ -11688,8 +11755,8 @@
     "71ec72f72368c70efb86": 1795269345.4671686,
     "71ed632945bc777e2ec5": 1796117746.2915704,
     "71eda4112c60645d095c": 1795754140.7420483,
+    "71fcbe68bc2caf8bfc4c": 1796329251.6394453,
     "72001d78ab70d0670655": 1795433741.3743622,
-    "72055bb3a709e9ce9501": 1795119649.745194,
     "720c2c4bf20c5158d2a4": 1795542947.1511443,
     "721100007d57f351f605": 1795685742.1982908,
     "721d8dea35c1636cb7b5": 1795451749.0794399,
@@ -11812,6 +11879,7 @@
     "74d5ac53a14dc1d88f03": 1795617342.0043962,
     "74db2dccd60634e2b846": 1795889454.3922803,
     "74e2bbe72fbd777eb5e2": 1795959346.0939465,
+    "74eacfe84007a577a926": 1796329251.6394255,
     "74ff1d39598f7aa286f3": 1795756259.0038028,
     "75026aa9fe48c0fe809b": 1795434956.433379,
     "75029c9bf1dd1df6e46c": 1796272554.126527,
@@ -13392,7 +13460,6 @@
     "a0087ea47e5bf332b645": 1795979450.6906147,
     "a00ce402b0dbc6d8394a": 1796042150.1955695,
     "a00ffb87f05c1f5e9629": 1795417846.3727775,
-    "a0213c35406e51f1745b": 1795119649.7451923,
     "a022261dac43256bd97a": 1795944944.408717,
     "a024793e8d791bc0bb8f": 1795524945.2922359,
     "a037b2d9d828096b575f": 1795792257.0438793,
@@ -14080,7 +14147,6 @@
     "b338ffa11d06261fec82": 1795972252.6662881,
     "b33b8021d2be1687e8a0": 1795349458.6216147,
     "b344a9aca41b60cc00f6": 1795667748.0292113,
-    "b347d510a45da55eb457": 1795119649.7451894,
     "b352a57c36d691f90a9d": 1796016941.7621984,
     "b35a4568e7ce91aebb49": 1795335051.7207844,
     "b3620d74daf38b78241f": 1795700147.6155725,
@@ -14101,7 +14167,6 @@
     "b3b399528bc3aed2de3c": 1796232050.7346263,
     "b3b50972a2db7840a7be": 1795322144.3517683,
     "b3bdf11aa81f5c5813e1": 1796033452.7845747,
-    "b3c8a110208beda37a61": 1795119649.7451959,
     "b3cf5c6bd9f5e18e8643": 1795623058.851841,
     "b3d6613804d02ff97eb8": 1795955745.355512,
     "b3d83c438d0ca3225af2": 1795680662.1216865,
@@ -14846,7 +14911,6 @@
     "c880a2f0af68cdc4e38f": 1795608656.9424357,
     "c880d32ce0d1e947d792": 1796295342.548741,
     "c8883021c1490a45ccdb": 1795932648.8430288,
-    "c88de3677df5e58090e2": 1795119649.7451832,
     "c891614e805b1dce19b6": 1795408539.83313,
     "c891a03a8d8388ce8499": 1795173056.2488,
     "c89530a6b8c0d8b6982b": 1796217056.6529293,
@@ -14871,6 +14935,7 @@
     "c9260eaeffa8eb110db4": 1796052948.4986935,
     "c92938a23306c866985d": 1796304952.3838718,
     "c92ebb55c5b81cf6996c": 1796191845.325908,
+    "c9325efca541293521a5": 1796329251.6394384,
     "c936a2797d512ad175af": 1796149250.6384234,
     "c9480bd0cc143f47ff08": 1795777857.4949057,
     "c94d365f1946e8ea9a23": 1795236943.6189427,
@@ -14975,7 +15040,6 @@
     "cc65460b288f9ece5086": 1796135745.4511278,
     "cc70aa240895b7705232": 1795451749.0794425,
     "cc71b10b05f469284cbe": 1795181344.0764258,
-    "cc85d5181e860cb4c8ab": 1795119649.7452028,
     "cc8ab6c616ea93abb875": 1795181344.0764291,
     "cc9902c1479ff8c45994": 1795520143.5252829,
     "cca5e8cfda67e013cfb4": 1795202451.5086896,
@@ -16399,6 +16463,7 @@
     "f423876ca544ba6a5ad0": 1795790151.195378,
     "f4242775179b6b6fb88c": 1795936268.1190135,
     "f42b18c66621005e2ccd": 1795448144.2412453,
+    "f43bbae4a6d64afd20f5": 1796329251.6394362,
     "f443750563b15250b7f8": 1795414249.13503,
     "f46a03ee5ba3b9976dac": 1795894548.9735188,
     "f473a554e56f241544d6": 1795202451.508712,
@@ -16732,6 +16797,7 @@
     "fdcc2ad039f6e61248c2": 1795703744.6194258,
     "fdccb76e75e2e7ca2173": 1795810850.670367,
     "fdce5e15d987d17d9931": 1795192544.697681,
+    "fdda3a9ea62d463b8878": 1796329251.639453,
     "fdde6981103134429ee9": 1795374661.557048,
     "fddfd6e341f8c891e8b7": 1796296249.1464121,
     "fde2d37f72cbfd05954c": 1796191845.3259132,
@@ -16830,55 +16896,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796327746.1671276
+      "ts": 1796329251.1942112
     },
     "tnlive": {
-      "error": null,
+      "error": "HTTP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atnlive.sk%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
       "name": "TN Live",
-      "ok": true,
-      "ts": 1796327746.1671276
+      "ok": false,
+      "ts": 1796329251.1942112
     }
   },
   "sport_recent": [
@@ -18409,6 +18475,30 @@
       "t": "Zomrel legendárny kubánsky tréner Alcides Sagarra",
       "ts": 1796327746.167186,
       "u": "c9643b4d95e6953c7a4b"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/eurocup-ruzomberok-chartres-tesna-prehra-koniec-2026120320193721380",
+      "p": "Basketbalistky MBK Ružomberok sa rozlúčili s účinkovaním v aktuálnej edícii Európskeho pohára (EuroCup) prehrou, vo svojom záverečnom vystúpení nestačili na francúzsky C'Chartres Metropole Basket Feminin na jeho palubovke po výsledku 60:64.",
+      "s": "Šport.sk",
+      "t": "EuroCup: Ružomberčanky bojovali až do konca. Pohárovú púť ukončili tesnou prehrou",
+      "ts": 1796329251.6394503,
+      "u": "0b02d27d1122a63c6953"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/as-rim-fanusikovia-hajlovanie-pariz-uefa-2026120319090202714",
+      "p": "Francúzsky klub Paríž Saint-Germain oznámil, že podá trestné oznámenie na neznámeho páchateľa po tom, čo v sektore hostí na štadióne Park Princov zaznamenal nacistické pozdravy počas stredajšieho domáceho zápasu Ligy majstrov proti AS Rím.",
+      "s": "Šport.sk",
+      "t": "Bude aj tu UEFA príkra ako pri Slovane? Fanúšikovia AS Rím hajlovali v Paríži",
+      "ts": 1796329251.6394525,
+      "u": "6070fccdb7496a453836"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/ruzomberok-sa-s-europskym-poharom-roz/1012707-clanok.html",
+      "p": "Duel sa niesol v uvoľnenej atmosfére, keďže obe družstvá už poznali svoj osud. Chartres malo istý postup z 2. priečky, Liptáčky už nemohli nič zmeniť na svojom 4. mieste.",
+      "s": "TERAZ.SK",
+      "t": "Ružomberok sa s Európskym pohárom rozlúčil tesnou prehrou v Chartres",
+      "ts": 1796329251.6394536,
+      "u": "fdda3a9ea62d463b8878"
     }
   ],
   "sport_source_status": {
@@ -18416,25 +18506,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796327746.1671457
+      "ts": 1796329251.194232
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796327746.1671484
+      "ts": 1796329251.194235
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796327746.1671505
+      "ts": 1796329251.1942377
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796327746.1671495
+      "ts": 1796329251.1942368
     }
   }
 }
