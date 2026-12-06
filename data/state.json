@@ -1,26 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Polícia pátra po mužovi, ktorý v Bratislave poškodil autá a založil požiar",
-      "ts": 1796550949.9216688
-    },
-    {
-      "headline": "Slovenská akadémia vied od januára zlúči viaceré svoje ústavy",
-      "ts": 1796550949.9216688
-    },
-    {
-      "headline": "Bratislava vstúpi do nového roka s rozpočtovým provizóriom",
-      "ts": 1796550949.9216688
-    },
-    {
-      "headline": "Platby kartou na Slovensku prvýkrát prekonali výbery hotovosti",
-      "ts": 1796550949.9216688
-    },
-    {
-      "headline": "Protesty Hizballáhu v Bejrúte prerástli do násilných stretov",
-      "ts": 1796550949.9216688
-    },
-    {
       "headline": "Fico chce vyplatiť 13. dôchodky skôr, opozícia kritizuje načasovanie",
       "ts": 1796554557.8228443
     },
@@ -75,144 +55,148 @@
     {
       "headline": "Izrael oznámil zabitie veliteľa vojenského krídla Hamasu",
       "ts": 1796561743.1216722
+    },
+    {
+      "headline": "Le Penová ohlásila koniec: Ak v roku 2027 neuspeje, končí s kandidatúrou",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Chuck Schumer po takmer 50 rokoch opúšťa americký Kongres",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Záhada letu MH370 pokračuje: Po 12 rokoch sa obnovilo pátranie",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Pápež František odsúdil útoky na Ukrajine a vyzval na pomoc pre Gazu",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Spor o 13. dôchodky: Danko hovorí o rivalite Smeru a Hlasu",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Nemecký automobilový priemysel v problémoch: Výrobcovia hlásia pokles tržieb",
+      "ts": 1796565387.3753366
+    },
+    {
+      "headline": "Nemecko rieši alarmujúci nárast otráv alkoholom u detí",
+      "ts": 1796565387.3753366
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.1-flash-lite",
     "topics": [
       {
-        "headline": "Izrael oznámil zabitie veliteľa vojenského krídla Hamasu",
+        "headline": "Le Penová ohlásila koniec: Ak v roku 2027 neuspeje, končí s kandidatúrou",
         "links": [
           [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2092311-le-penova-odhalila-co-urobi-ak-prehra-prezidentske-volby-rok-2027-moze-byt-jej-poslednou-sancou?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ],
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/zahranicie/1296779-francuzsko-marine-le-penova-prezidentske-volby-2027-kandidatura"
+          ]
+        ],
+        "perex": "Predsedníčka francúzskeho Národného združenia Marine Le Penová vyhlásila, že v prípade neúspechu v prezidentských voľbách v roku 2027 sa už o úrad uchádzať nebude. Pripravuje sa tak na svoju štvrtú a pravdepodobne poslednú kandidatúru na hlavu štátu."
+      },
+      {
+        "headline": "Chuck Schumer po takmer 50 rokoch opúšťa americký Kongres",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/odovzda-stafetu-lider-demokratov-v-senate-schumer-uz-nebude-kandidovat?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/6NXSdM3/izrael-oznamil-zabitie-velitela-vojenskeho-kridla-hamasu-v-pasme-gazy/"
+            "https://www.aktuality.sk/clanok/i0bTunJ/chuck-schumer-po-takmer-50-rokoch-konci-v-kongrese-v-roku-2028-uz-kandidovat-nebude/"
+          ]
+        ],
+        "perex": "Dlhoročný líder demokratov v americkom Senáte Chuck Schumer oznámil, že v roku 2028 už nebude kandidovať do Kongresu. Jeho odchod po takmer polstoročnej kariére otvorí súboj o vplyvné senátorské kreslo aj o vedenie strany v hornej komore."
+      },
+      {
+        "headline": "Záhada letu MH370 pokračuje: Po 12 rokoch sa obnovilo pátranie",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/patranie-po-nezvestnom-lietadle-mh370-sa-obnovilo?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2092461-zahada-letu-mh370-ani-po-12-rokoch-nekonci-patranie-po-zmiznutom-lietadle-sa-opat-zacalo?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Rodiny obetí získali novú nádej po tom, čo sa v nedeľu oficiálne obnovilo pátranie po nezvestnom lietadle spoločnosti Malaysia Airlines. Do operácie sa zapojila spoločnosť Ocean Infinity, ktorá sa pokúsi objasniť osud stroja zmiznutého pred viac ako dekádou."
+      },
+      {
+        "headline": "Pápež František odsúdil útoky na Ukrajine a vyzval na pomoc pre Gazu",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/papez-odsudil-utoky-na-ukrajinu-ziadal-aj-o-pomoc-palestincanom-v-pasme-gazy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/BN97kPj/papez-lev-xiv-odsudil-utoky-na-ukrajine-a-vyzval-na-urychlenu-pomoc-obyvatelom-gazy/"
+          ]
+        ],
+        "perex": "Hlava katolíckej cirkvi počas víkendu ostro odsúdila ruské útoky na ukrajinské ciele vrátane energetickej infraštruktúry. Zároveň apelovala na urýchlenú humanitárnu pomoc pre obyvateľov Pásma Gazy, ktorých situáciu komplikujú záplavy."
+      },
+      {
+        "headline": "Spor o 13. dôchodky: Danko hovorí o rivalite Smeru a Hlasu",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/domace/clanok/2092449-kto-bude-platit-skorsie-13-dochodky-danko-a-grohling-sa-pustili-do-ostrej-politickej-debaty?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ],
+          [
+            "Teraz.sk",
+            "https://www.teraz.sk/slovensko/danko-tema-13-dochodkov-je-prejavom/1013229-clanok.html"
+          ]
+        ],
+        "perex": "Návrh premiéra Roberta Fica na skoršie vyplatenie 13. dôchodkov vyvolal ostrú politickú debatu medzi koaličnými partnermi a opozíciou. Andrej Danko označil tento krok za prejav súperenia medzi stranami Smer a Hlas, zatiaľ čo opozícia kritizuje načasovanie opatrenia."
+      },
+      {
+        "headline": "Nemecký automobilový priemysel v problémoch: Výrobcovia hlásia pokles tržieb",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/index/c/nemecki-vyrobcovia-zaostavaju-za-konkurenciou-citia-to-aj-automobilky?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "SME",
-            "https://www.sme.sk/svet/c/izrael-tvrdi-ze-v-gaze-zabil-velitela-vojenskeho-kridla-hamasu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.sme.sk/index/c/mercedes-benz-upusta-od-planu-rusenia-zavodov-v-nemecku?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ]
         ],
-        "perex": "Izraelská armáda tvrdí, že v Gaze zabilo veliteľa vojenského krídla Hamasu Náfiza Sabíha. Smrť veliteľa potvrdili aj zdroje blízke Hamasu."
+        "perex": "Nemecké automobilky vrátane koncernov Volkswagen, Mercedes-Benz a BMW čelia v dôsledku klesajúceho dopytu výraznému prepadu tržieb. Mercedes-Benz napriek zložitej situácii aktuálne upúšťa od plánov na rušenie svojich závodov v Nemecku."
+      },
+      {
+        "headline": "Nemecko rieši alarmujúci nárast otráv alkoholom u detí",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/fIP5SCg/v-nemecku-pribuda-deti-s-otravou-alkoholom-znepokojujuci-je-najma-narast-medzi-najmladsimi/"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/v-nemecku-pribudaju-pripady-otravy-alkoholom-medzi-detmi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Počet detí a dospievajúcich, ktorí v Nemecku potrebovali nemocničnú starostlivosť pre otravu alkoholom, opäť prudko vzrástol. Poisťovne v reakcii na tento znepokojujúci trend zdôrazňujú akútnu potrebu posilnenia preventívnych opatrení."
       }
     ],
-    "ts": 1796561743.1216598
+    "ts": 1796565387.3753324
   },
   "meta": {
-    "last_collection_ts": 1796563252.1229677,
+    "last_collection_ts": 1796565347.6301877,
     "last_feed_error_ts": 1796502981.8428495,
     "last_llm_error_ts": 1796480098.8782353,
-    "last_run_ts": 1796563252.6414862,
-    "last_synthesis_ts": 1796561743.1216552
+    "last_run_ts": 1796565348.193067,
+    "last_synthesis_ts": 1796565387.3753276
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/domov/c/rozhovory-s-chatbotom-mozu-sposobit-az-psychozu-ipcko-radi-ako-sa-vyhnut-tazkostiam?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Občianske združenie upozornilo, že umelej inteligencii sa ľahko zdôveruje človek aj preto, aby ho niekto vypočul.",
-      "pub": 1796477472,
-      "s": "SME",
-      "t": "Rozhovory s chatbotom môžu spôsobiť až psychózu. IPčko radí, ako sa vyhnúť ťažkostiam",
-      "ts": 1796477753.6346812,
-      "u": "77093425fa3c84d33c02"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/zomrel-autor-ikonickej-fotografie-pre-tapetu-windows-xp?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Charles O'Rear zomrel vo veku 84 rokov.",
-      "pub": 1796477206,
-      "s": "SME",
-      "t": "Zomrel autor ikonickej fotografie pre tapetu Windows XP",
-      "ts": 1796477753.6346846,
-      "u": "c7755281cb45a17c5213"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcVJwczJINGRSVkVYRmF6Zmh1TnBTU3Nvc2ZNMGNGYUE2ZzF4VFotdjMxUERvWUt0RGU0WjZfdTltVmVWcUN6eTdLb3h0OHFKNU04LWxFOElPd2FZY00yUDBHZmY0ckNpXzlZN3JTY2JnSWVYUzhlRGpkM2RuLXY0N09BNW5PZXBCVHlObGFJdnBWdw?oc=5",
-      "p": "Grécko začalo s prieskumom ložísk zemného plynu v Iónskom mori SME.sk",
-      "pub": 1796470325,
-      "s": "SME (GNews)",
-      "t": "Grécko začalo s prieskumom ložísk zemného plynu v Iónskom mori",
-      "ts": 1796477753.634688,
-      "u": "0c08e4786d579e7eeae1"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/H463YRV/kalinak-by-privital-odchod-zilinku-z-cela-prokuratury-karas-hovori-o-politickych-utokoch/",
-      "p": "Minister obrany by privítal zmenu na čele generálnej prokuratúry. S opozičným KDH diskutoval aj o voľbe ústavných sudcov či 13. dôchodkoch.",
-      "pub": 1796477262,
-      "s": "Aktuality",
-      "t": "Kaliňák by privítal odchod Žilinku z čela prokuratúry. Karas hovorí o politických útokoch",
-      "ts": 1796477753.6346893,
-      "u": "59de6d0a0d4ed1c63cc0"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2092087-kalinak-naznacil-ze-zilinka-by-mal-odist-karas-hovori-o-politickej-kulture?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Minister obrany Robert Kaliňák (Smer-SD) by privítal odchod Maroša Žilinku z postu generálneho prokurátora. V spore medzi premiérom Robertom Ficom (Smer-SD) a Žilinkom podľa neho chýba na strane šéfa prokuratúry sebareflexia. V relácii Slovenského rozhlasu Sobotné dialógy to uviedol minister obrany.",
-      "pub": 1796476533,
-      "s": "Pravda",
-      "t": "Kaliňák naznačil, že Žilinka by mal odísť. Karas hovorí o politickej kultúre",
-      "ts": 1796477753.6346915,
-      "u": "2c133e5f4dc082aa41ce"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/kalinak-by-privital-odchod-zilinku-z/1013087-clanok.html",
-      "p": "Kaliňák nevidí dôvod, prečo by nemohol premiér kritizovať prácu generálneho prokurátora, podľa Karasa je to vec politickej kultúry.",
-      "pub": 1796477400,
-      "s": "Teraz.sk",
-      "t": "Kaliňák by privítal odchod Žilinku z postu prokurátora",
-      "ts": 1796477753.6346934,
-      "u": "260e99411f21c6dea0f6"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/virolog-b-klempa-sa-stal-podpredsedom/1013085-clanok.html",
-      "p": "Klempa sa hantavírusom venuje dlhoročne a podieľal sa na objave prvých hantavírusov v Afrike.",
-      "pub": 1796476860,
-      "s": "Teraz.sk",
-      "t": "Virológ B. Klempa sa stal podpredsedom Medzinárodnej spoločnosti",
-      "ts": 1796477753.6346948,
-      "u": "020d5763107e4dde36fc"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/ipcko-rozhovory-s-chatbotom-mozu-pri/1013084-clanok.html",
-      "p": "Poukázalo na to na sociálnej sieti s tým, že nejde o oficiálnu diagnózu, ale skôr o neformálne označenie používané pri opise spomínaných situácií.",
-      "pub": 1796476440,
-      "s": "Teraz.sk",
-      "t": "IPčko: Rozhovory s chatbotom môžu prispieť k ťažkostiam",
-      "ts": 1796477753.6346967,
-      "u": "08b39b2a8b22fa3b6c6a"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTzhtQk52Wjd5UmwzeXdMaUMyeW1BdXVfQTBLT3ptaC0xQjdJZjcwOGVfZkpQZ2NzZ2tJRDE5a2p3OUtGY0tBZFRfYmpCcE1WTnFWT0ZibkV1X0xubktuX3UwaFdsdHV4ZUN5eVBPZnRDWEI5RjRkeFlWN0xMbUJ0YnZiMlNfN2EwUnV5NWNfQVVhWnljZ1FLcnNfdUxrWUxRYUlSWFdMY1A5b2NuNmxtS1FtSWwyNF9WSFBZZV94TDk5Q3djVGhfVm1PWjZJdVl1bVVQTDVsWkw1cHM?oc=5",
-      "p": "Sedem mesiacov v roku prespí, po novom ho môžete nosiť aj v peňaženke. Slovensko má novú päťeurovú mincu tnlive.sk",
-      "pub": 1796468400,
-      "s": "TN Live",
-      "t": "Sedem mesiacov v roku prespí, po novom ho môžete nosiť aj v peňaženke. Slovensko má novú päťeurovú mincu",
-      "ts": 1796477753.6346982,
-      "u": "bc0c1759b623997b777e"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGFxdGNPQk5CdXNURWFNMWpaMk01MHhkbERwVlBRVUNpTzhvOVlya0R3MGhDSzdqN0xUNGNDbC1BdmNwX2dSSWRCUWlic0plWlk0U3ljYlRnM3hkZExYVGJVVG9sR1VvaXhVb2pkMUQwNG5XWVpncWlVT2kyT2pVcUs2LWdIbVdaNkxjMlMzMWNYek9rX1BwOTVELVdMY3c1YnJzTzZMM2I4bVpUZll4U2x3U3IxeXA4bW03Q3BDdzRBcENhQTdLZW92QXk?oc=5",
-      "p": "Slovan dobyl Košice, Žilina si upevnila post lídra. Dobrý štart nového trénera Banskej Bystrice tnlive.sk",
-      "pub": 1796418540,
-      "s": "TN Live",
-      "t": "Slovan dobyl Košice, Žilina si upevnila post lídra. Dobrý štart nového trénera Banskej Bystrice",
-      "ts": 1796477753.6347003,
-      "u": "ddf35eff61f7765b55b3"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjVzUkFpbk9TcXMzY0tKTmI4NERVUG9YOU9MZ0tYeFZfU28tU1otZC1OTU9SRklZeDJZQUNmRlhkMHhULXNobE5MakFJTG5OTnNyWVRBTUM5T1FhRE1VRVZXdl9GQzEzMG52ZFhyWjBzM29YUk1PZ2VqbnJBTmcxTkpiT3JaNVZDdUc2OGVaRklQOWZkMjVua2RfWEppd2F4MUFyOTdiUi1LZUgyejVTQjl0Ylk5UHFWb1RUX0g1Y3RoV25wc0xr?oc=5",
-      "p": "Skvelý štart na domácom šampionáte. Slovenky šokovali favorita, na ME bodovali po 48 rokoch tnlive.sk",
-      "pub": 1796419140,
-      "s": "TN Live",
-      "t": "Skvelý štart na domácom šampionáte. Slovenky šokovali favorita, na ME bodovali po 48 rokoch",
-      "ts": 1796477753.6347013,
-      "u": "386d6ce893a5e66c90a2"
-    },
-    {
-      "l": "https://www.noviny.sk/slovensko/1296539-komarno-novy-utulok-pre-psy-dobrovolnici-adopcia",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Po 20 rokoch v nevyhovujúcich podmienkach sa dočkali. Psíky v Komárne majú nový útulok",
-      "ts": 1796477753.6347032,
-      "u": "ce39c31604981fff8977"
-    },
     {
       "l": "https://www.sme.sk/domov/c/oks-ma-za-sebou-25-rokov-cinnosti-planuju-pokracovat-v-partnerstve-so-sas?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Prvým predsedom strany sa stal v roku 2001 Peter Tatár. Od roku 2012 ju vedie Ondrej Dostál.",
@@ -2561,6 +2545,114 @@
       "t": "Sledujte NAŽIVO: Prelomí koalícia prezidentovo veto? V Na telo diskutujú Richard Takáč a Alojz Hlina",
       "ts": 1796563252.640792,
       "u": "e46701de172d49de4e6b"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/papez-odsudil-utoky-na-ukrajinu-ziadal-aj-o-pomoc-palestincanom-v-pasme-gazy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Ruské rakety zasiahli Kyjev aj Kanivskú vodnú elektráreň, Pásmo Gazy zasiahli záplavy.",
+      "pub": 1796565104,
+      "s": "SME",
+      "t": "Pápež odsúdil útoky na Ukrajinu. Žiadal aj o pomoc Palestínčanom v Pásme Gazy",
+      "ts": 1796565348.1923904,
+      "u": "a14a025a1b960c0d7234"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/patranie-po-nezvestnom-lietadle-mh370-sa-obnovilo?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "S pátraním pomôže spoločnosť spoločnosť Ocean Infinity vyše 12 rokov po incidente.",
+      "pub": 1796564421,
+      "s": "SME",
+      "t": "Pátranie po nezvestnom lietadle MH370 sa obnovilo",
+      "ts": 1796565348.192394,
+      "u": "c0ab40bba836b9bbd6b1"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/nemecki-vyrobcovia-zaostavaju-za-konkurenciou-citia-to-aj-automobilky?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Tržby koncernov Volkswagen, Mercedes-Benz a BMW v treťom štvrťroku medziročne klesli o 5,8 percenta na 136 miliárd eur.",
+      "pub": 1796563270,
+      "s": "SME",
+      "t": "Nemeckí výrobcovia zaostávajú za konkurenciou. Cítia to aj automobilky",
+      "ts": 1796565348.192396,
+      "u": "5b5282db7102058e1200"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aV016bWU5VE5pMjNkRG1zRkl1TXZDSHgtc19FLWJsTmx1VDJxNlpzUnpIOXZZcE95RzhBWTZITXNtaUpPZjh2QnRR?oc=5",
+      "p": "Krimi z regiónu Šariš Korzár",
+      "pub": 1762835230,
+      "s": "SME (GNews)",
+      "t": "Krimi z regiónu Šariš",
+      "ts": 1796565348.1923974,
+      "u": "c0312d441dd3ced1097d"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/BN97kPj/papez-lev-xiv-odsudil-utoky-na-ukrajine-a-vyzval-na-urychlenu-pomoc-obyvatelom-gazy/",
+      "p": "Víkendové ruské útoky si vyžiadali ďalšie obete, zatiaľ čo prívalové dažde v Gaze zaplavili tisíce stanov vysídlených Palestínčanov.",
+      "pub": 1796564450,
+      "s": "Aktuality",
+      "t": "Pápež Lev XIV. odsúdil útoky na Ukrajine a vyzval na urýchlenú pomoc obyvateľom Gazy",
+      "ts": 1796565348.1923985,
+      "u": "fe3748358d50507655af"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2092461-zahada-letu-mh370-ani-po-12-rokoch-nekonci-patranie-po-zmiznutom-lietadle-sa-opat-zacalo?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Pátranie po nezvestnom lietadle spoločnosti Malaysia Airlines na linke MH370 sa v nedeľu obnovilo. Oznámili to rodiny obetí, ktoré tak po viac ako 12 rokoch opäť získali nádej, že sa podarí vyriešiť jednu z najväčších záhad v histórii letectva. TASR o tom informuje na základe správy agentúry AFP.",
+      "pub": 1796563957,
+      "s": "Pravda",
+      "t": "Záhada letu MH370 ani po 12 rokoch nekončí. Pátranie po zmiznutom lietadle sa opäť začalo",
+      "ts": 1796565348.1923995,
+      "u": "bd0a464bd56c1407d2e3"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2092447-policia-nahanacka-auto-strom-toledo-ohio-usa-borovica?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Mala to byť bežná dopravná kontrola, napokon sa však zmenila na dramatickú policajnú naháňačku s nezvyčajným koncom. V americkom meste Toledo v štáte Ohio prenasledované vozidlo po náraze do obrubníka vyletelo do vzduchu a zasiahlo borovicu. Celý incident zachytila kamera policajného vozidla.",
+      "pub": 1796563481,
+      "s": "Pravda",
+      "t": "VIDEO: Policajná naháňačka sa skončila nezvyčajne. Auto vyletelo do vzduchu a narazilo do stromu",
+      "ts": 1796565348.192401,
+      "u": "357d728a2299d7c7ea87"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2092449-kto-bude-platit-skorsie-13-dochodky-danko-a-grohling-sa-pustili-do-ostrej-politickej-debaty?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Nápad predsedu vlády Roberta Fica (Smer-SD), ktorý v sobotu (5. 12.) avizoval, že 13. dôchodky by sa v roku 2027 mohli vyplácať už v septembri, vníma predseda SNS Andrej Danko ako prejav súperenia medzi Smerom-SD a Hlasom-SD. Obe strany totiž podľa neho prezentujú tento návrh ako vlastné opatrenie. ",
+      "pub": 1796563254,
+      "s": "Pravda",
+      "t": "Kto bude platiť skoršie 13. dôchodky? Danko a Gröhling sa pustili do ostrej politickej debaty",
+      "ts": 1796565348.1924026,
+      "u": "149b29bc7d79cedaf16f"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/danko-tema-13-dochodkov-je-prejavom/1013229-clanok.html",
+      "p": "Danko predpokladá, že do budúcoročných parlamentných volieb pôjde SNS samostatne.",
+      "pub": 1796563500,
+      "s": "Teraz.sk",
+      "t": "Danko: Téma 13. dôchodkov je prejavom rivality medzi Smerom a Hlasom",
+      "ts": 1796565348.1924038,
+      "u": "766d4de79f2b12c6dba5"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDVNb2N6QmRfS3lyMDhuWTlUaG5LTmYxaTZQUEZCN2xOdktya0M5U2pZSHY4WEFjVUJUb05MeGZrbHExUWxxZEZwRkZYX2RvemZNY0dlTDUwT21neWcxNU4wMUJmVXZTTzFuOXdIZl91Z0xCMUw3blk4R2JsY1JBSEFDcTFlVFFwbnJ3MVlqU0hnWEhpMGNXUWFLcWpIcnlQTk4wYjlzc25xWlBrQ1NBRXZpX1NNOWlzZ1hlRWFoZTF4TE5C?oc=5",
+      "p": "Štyria z desiatich Slovákov neinvestujú. Za ich rozhodnutím je najčastejšie jeden dôvod tnlive.sk",
+      "pub": 1796498340,
+      "s": "TN Live",
+      "t": "Štyria z desiatich Slovákov neinvestujú. Za ich rozhodnutím je najčastejšie jeden dôvod",
+      "ts": 1796565348.1924052,
+      "u": "89b6523e91fa2c88f3ae"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmNuN0ZuVWllMVYydGRrbzlWWXRzTWpwbFRpeWRZaC1faGdkOFUyUmYtcDNXNWR3Y3pqU3c1ajU2N2I0VVR5RjJRMGNOMkJFRXB6SEFoQmtUQXp0T1lncXNGYkVwSnFING9lTVl2MlpXOG9JR3FYcEN3WTVkaENfMTRSTFgwWW9FT0pTS3dzTzFreU5BdkhLNVNzYTFDRlh3NTJfbkVBZldhWGlxTHZXNjlFZGZZejlqaUU0SEM3RGQ3NlRlWHZySXBVQVU?oc=5",
+      "p": "Na telo: Takáč si dal preveriť vlastnú služobnú kartu. Prezradil, koľko z nej minul za tri roky tnlive.sk",
+      "pub": 1796551200,
+      "s": "TN Live",
+      "t": "Na telo: Takáč si dal preveriť vlastnú služobnú kartu. Prezradil, koľko z nej minul za tri roky",
+      "ts": 1796565348.1924062,
+      "u": "9ff06483f02b5f54a314"
+    },
+    {
+      "l": "https://www.noviny.sk/slovensko/1296785-humenne-zachrana-opustenych-zvierat-charitativny-mikulassky-punc",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Zranené a opustené zvieratá potrebujú pomoc. V Humennom ponúkali dobročinný punč",
+      "ts": 1796565348.1924076,
+      "u": "533b9d719ea47a4b6c2b"
     }
   ],
   "recent_alerts": [
@@ -4916,6 +5008,7 @@
     "023f44c77d1c62b2948a": 1795962954.152897,
     "02404ee95aeda8ece2e2": 1796234141.7706783,
     "02487cbc0e9254d3aabc": 1795696548.5383186,
+    "024a7f789a39719ac34e": 1796565348.1924188,
     "0254cf01a9ead6669955": 1796417739.731055,
     "026247bbbe8a7d636b77": 1796312150.0571234,
     "026b6abc00102e5da1be": 1795667748.029171,
@@ -4946,7 +5039,6 @@
     "0320685a5d5daa59c751": 1795814452.9742146,
     "032231f947e7c671f03a": 1795926956.1287038,
     "03294b5dde8d00214813": 1796056559.012108,
-    "032fcd3513b55689e44b": 1795354545.6996524,
     "033ae9cf27b9fbd2d4d5": 1795673447.5707803,
     "033e299ab99128f1d5ae": 1796034947.6893296,
     "03599c53b441e47868e5": 1796316947.0686052,
@@ -5394,7 +5486,6 @@
     "0f9e41bd756ff7859e4a": 1795433741.374397,
     "0fa71decc86c495d1b77": 1795882865.7390327,
     "0fae122c086de83c4dd2": 1795524945.2922285,
-    "0fc541dc4390e1f3dae7": 1795354545.6996562,
     "0fc82acd1d7529eb0c3a": 1796038558.0627553,
     "0fd4acac185eb915cf42": 1795504245.9175184,
     "0fdd0bec92cd161e881f": 1795719342.2179937,
@@ -5448,7 +5539,6 @@
     "10ff4d73cc34bde26833": 1796389849.642958,
     "11050138e40a73293d4b": 1795937746.6406744,
     "110997270a433f163e2c": 1795797348.562459,
-    "110a6873fde842812aba": 1795354545.6996546,
     "110a6d8a7cd995ee7132": 1796404867.609459,
     "1116253149ce3083c01b": 1795754140.7420225,
     "112846b75bc051333c8a": 1795438546.2150762,
@@ -5566,6 +5656,7 @@
     "14852ae710d4fb6cc4d4": 1796015455.5589795,
     "148c0dda9212ae32dd88": 1796049349.8069458,
     "1498a0f674dbb4e42254": 1795587655.4439273,
+    "149b29bc7d79cedaf16f": 1796565348.1924014,
     "149bb5f0fa6bed285bde": 1796044253.4631205,
     "149e7f25705902153d9e": 1796040656.1340559,
     "14a571656c34cad6a1d8": 1796495744.9923944,
@@ -5702,7 +5793,6 @@
     "18536a1fc996303e9d45": 1796061340.4302142,
     "1857c911762b1937288f": 1796384147.7947514,
     "185a859c1e7cfb38c0e5": 1796026256.461349,
-    "18681d0107f52d9a3b37": 1795354545.6996584,
     "186e201417d47fe3392f": 1795591245.6797671,
     "18701ae78b85e61fcf86": 1796315749.4672568,
     "189c0ceacefbd38bf6d9": 1795850452.4728756,
@@ -5934,7 +6024,6 @@
     "1ee21935e9abc0170d80": 1796052948.4986467,
     "1ee67858749442325f20": 1795722946.2903564,
     "1eebb7d07e3cd3079e99": 1796237752.195012,
-    "1eee6e78b61c20e84df8": 1795354545.6996536,
     "1ef0c8facc9720741fbe": 1795533061.663148,
     "1ef40d4b34697ad7b013": 1796307061.0611618,
     "1ef84c39aa64c0872f84": 1796139351.3815446,
@@ -5958,6 +6047,7 @@
     "1f74f8961a7ebe29f155": 1796387741.740718,
     "1f75f69ecf35baf47054": 1796029851.8040864,
     "1f7914dcfbd68b30af1f": 1795973740.8310783,
+    "1f7e6a620aab67eb1047": 1796565348.192409,
     "1f88f5c90439abff480c": 1795788684.8756595,
     "1f8a69ffbee754b4511f": 1796417739.7310479,
     "1f8af3659273c61943d1": 1796105453.8970423,
@@ -6444,6 +6534,7 @@
     "2d13dbcd495ae2164e22": 1796031347.3444068,
     "2d18b8c8253739b4bc81": 1795372546.2147944,
     "2d33c014fce2a000d404": 1796308567.0698824,
+    "2d3c7b33778cc7746502": 1796565348.1924176,
     "2d3d15e8181333a15770": 1795514144.627841,
     "2d51ab4b5fce0b94bd62": 1796332858.3874884,
     "2d5433713b30d6b56101": 1795887879.6367242,
@@ -6737,6 +6828,7 @@
     "356bd112c931b3762d85": 1795712147.07807,
     "356ea85bb5118af0beb9": 1795440949.5408025,
     "357910036eca2c54ec1d": 1796015455.5589685,
+    "357d728a2299d7c7ea87": 1796565348.1924005,
     "357facd93129f92d0b7c": 1795465248.1912153,
     "358207c1cc934bc4e101": 1796290543.6628735,
     "35874c432b3d18d38e23": 1796289051.3240638,
@@ -7078,7 +7170,6 @@
     "3f17abe02bafe26277bd": 1795857648.007314,
     "3f1877d2ee43af7a9d15": 1795412141.3006978,
     "3f2650e74d335fe8b60c": 1795521344.5196097,
-    "3f2820ceae16cd4c2ec4": 1795354545.6996636,
     "3f28551328b46796267f": 1795800056.902427,
     "3f417d32c6e3ccd689ea": 1796544652.741588,
     "3f4492c45a88345ce24d": 1795467346.690501,
@@ -7809,6 +7900,7 @@
     "53286397426a50743e5f": 1796045749.731027,
     "532dfb94cc26fbf540c9": 1795773346.8622594,
     "53377187f372be4a6bdc": 1795848946.2933435,
+    "533b9d719ea47a4b6c2b": 1796565348.1924071,
     "533e04494288fd9dc1bd": 1796129745.9503078,
     "533e3a96f5cdfeec9ad5": 1796563252.6407661,
     "533e7834dbdf2ac38f4a": 1796285457.8512044,
@@ -7913,7 +8005,6 @@
     "55d5109b3f19f0f90f32": 1795360250.2959225,
     "55df0c128e0fb571c265": 1795754140.742026,
     "55e008212568d3643f94": 1795856143.447125,
-    "55e0a34b30a55aeffd46": 1795354545.6996615,
     "55e1107dca11a0d37740": 1796129745.9503164,
     "55e23c0d18a2c48cb2e6": 1795521344.5195851,
     "55e2bde81321c5aab53c": 1796214947.8135083,
@@ -8099,6 +8190,7 @@
     "5b06e7eb7b5c5a1e2911": 1795890954.050245,
     "5b27d997e1f98accd341": 1796133347.959105,
     "5b42610f8379ed90da7d": 1796561740.2552528,
+    "5b5282db7102058e1200": 1796565348.192395,
     "5b53803e8e6cef3d02ff": 1796121348.0681286,
     "5b6209b942c1ef589e45": 1795608656.9424527,
     "5b66b96081f30215c4ee": 1796483462.1070216,
@@ -8609,7 +8701,6 @@
     "687f5342f19bced5c6f1": 1796272554.126534,
     "6884df0e1e37b0ee8723": 1795782942.1306915,
     "6886e251940506167e63": 1795680662.1216981,
-    "689373517a97c5a925a7": 1795354545.69966,
     "68946b145da743646563": 1796470546.3757997,
     "689668ce5b8dac32f920": 1796220670.8768618,
     "689f7f29ae412b8e814b": 1795507852.7910354,
@@ -9187,6 +9278,7 @@
     "76625d913845ad4d7a4e": 1795782942.1307075,
     "7663b6f372dea54efd2b": 1796410546.080441,
     "7664569161d68b8d790d": 1796227853.2174795,
+    "766d4de79f2b12c6dba5": 1796565348.1924028,
     "766e5f06a2caff1fca58": 1795890954.0502439,
     "76747656ef3bffc7b45c": 1795770651.7225306,
     "7679b85bea921f4360f8": 1796274653.634507,
@@ -9200,7 +9292,6 @@
     "76a0369bdab690c1ebb2": 1796531740.739809,
     "76a11d8fa236c8e80f10": 1795540850.1972384,
     "76a319f5a752e085e0a2": 1796466944.094591,
-    "76b1511a33d26e8e8ede": 1795354545.6996443,
     "76b70e95da807b8bf774": 1795516539.203986,
     "76bc596712dfe1362198": 1795408539.833136,
     "76be4aa3db8dabcda11e": 1795525856.1392272,
@@ -9902,6 +9993,7 @@
     "899fd18bc96223ca8a83": 1795557344.7439246,
     "89acd8f708c6a2459d84": 1796020544.6209807,
     "89b3db812c080b2b63ca": 1796211343.1500082,
+    "89b6523e91fa2c88f3ae": 1796565348.1924043,
     "89bc2d57fd593ba215fa": 1796064944.134029,
     "89bf1d4332d8450b0e78": 1795872051.6044815,
     "89c54ee98134429c81ab": 1796119856.267951,
@@ -10589,6 +10681,7 @@
     "9bd96644161ae04201f9": 1796552451.4681191,
     "9bda001498036cc015ee": 1796147743.1881287,
     "9bda9f3f886652a52a69": 1796272554.1264985,
+    "9bf6d7c543fd5fef3917": 1796565348.1924133,
     "9bfca1a81778c498e197": 1795456545.7984462,
     "9bfdc50b39119ce978c6": 1795605055.3040826,
     "9c0b04f6e28369a0d38a": 1795780556.7328815,
@@ -10739,6 +10832,7 @@
     "9fdb8159d6fc5dfb9817": 1796386248.9318523,
     "9fdfd6000d49cae74840": 1795510542.4828389,
     "9fe0f35b6d18cd8ecfa0": 1796281855.5356054,
+    "9ff06483f02b5f54a314": 1796565348.1924057,
     "9ff3622b5ba065793a1f": 1796454650.5702546,
     "9ff712e5ee39f3354944": 1795861264.2712402,
     "a0012797042234a4d391": 1795636546.8288825,
@@ -10788,6 +10882,7 @@
     "a1320bf4a7501d9c6472": 1796132159.710722,
     "a136a7b8dc95ec604a44": 1796101858.3081417,
     "a143bcdd6e9d44c49745": 1795692948.8661036,
+    "a14a025a1b960c0d7234": 1796565348.1923857,
     "a14d2f75ec86a9358e88": 1795456545.7984476,
     "a1558dc78007651157fd": 1796043341.4097283,
     "a16f8e2e56619c70dc2b": 1795679743.9013534,
@@ -10900,7 +10995,6 @@
     "a44975653558dcb3001b": 1796465449.9985807,
     "a452f766fe7a18f0e80b": 1795875653.3783,
     "a4594d59abb9ea620fea": 1796224256.1202176,
-    "a459c8ade94a5360fd92": 1795354545.6996503,
     "a4633a04957dbf7c3a21": 1795779357.9590456,
     "a4654673a6ef1df7170e": 1796542547.7080986,
     "a466d116fc0e5f399bbf": 1796189741.399453,
@@ -10980,6 +11074,7 @@
     "a686c01efdb1c6ee8e02": 1795530943.3736467,
     "a68dd99e87f65436864f": 1796483462.107034,
     "a693654dc8a4c078e9b8": 1796036149.3514135,
+    "a69616dd5ea773e6240c": 1796565348.192425,
     "a6984fe9b53e2fc1ebda": 1796373342.5827816,
     "a6a098269b17be8e40ac": 1795866942.8839662,
     "a6a4ebe2985368c63328": 1796133347.9591072,
@@ -11651,7 +11746,6 @@
     "b8c75e317ce90630a56c": 1796186141.4183445,
     "b8ced033d6374a8c7051": 1796222161.2332196,
     "b8d0a949b7ca1cbb1d93": 1796294148.6372995,
-    "b8d4554d51991fd5684c": 1795354545.6996672,
     "b8da06470fac2b0bbc9b": 1796128540.2632282,
     "b8ea23fc032d9e4e1733": 1795709448.4428957,
     "b8fb74734f1f43ea2022": 1795962954.1529095,
@@ -11784,6 +11878,7 @@
     "bcd66ee7fb4c84bd16e5": 1795367450.3129508,
     "bcd770416439db45a57a": 1795894548.9735005,
     "bce426df09780ab4d970": 1796229342.004751,
+    "bd0a464bd56c1407d2e3": 1796565348.1923993,
     "bd0cff3cf34968a729a3": 1795774252.2517495,
     "bd16a1b688702237824f": 1795768548.5848267,
     "bd2b39886534584a2ac1": 1795786543.0816493,
@@ -11903,6 +11998,7 @@
     "c02392b2ab5eb1a79c39": 1796037069.4598646,
     "c02edd92db5115432a07": 1795494944.920372,
     "c030c6aed778fcd76538": 1796045749.7309945,
+    "c0312d441dd3ced1097d": 1796565348.1923969,
     "c031be565cf7f0dba74e": 1796186141.4183564,
     "c0332dc2411ec7f61f00": 1795514144.6278267,
     "c03a5b0131c9ac99cbfb": 1796020544.620982,
@@ -11918,6 +12014,7 @@
     "c09dabd4b3b61db0ef1d": 1796404867.6094894,
     "c09fbe8647327a37e998": 1796054145.5629768,
     "c0a9e2841eb86d089227": 1796297751.636456,
+    "c0ab40bba836b9bbd6b1": 1796565348.192392,
     "c0ad9405eadec9e689e9": 1795957852.7525613,
     "c0aeab35f5e10d30e438": 1795687857.4856262,
     "c0afdb2479f3c5bdfa4b": 1796209850.658211,
@@ -12051,6 +12148,7 @@
     "c3e4404d7be7f5906706": 1795787743.6580024,
     "c3e5afcd2dc4c7f6b227": 1796158550.3676744,
     "c3e8f536f48f19569f02": 1795636546.8288624,
+    "c3eafc3166f80a54f9f7": 1796565348.1924224,
     "c3eed637b88c0816419e": 1795807255.4523146,
     "c3f76a00a799ca0d7365": 1796049349.8069355,
     "c4005f1d265d197fa6ac": 1796127052.8467698,
@@ -12141,6 +12239,7 @@
     "c61727b81408bf583b50": 1796320543.4431884,
     "c62298be12c06cc1a243": 1796152865.6528,
     "c625db7d79145dde7286": 1795673447.5707433,
+    "c62880ba194425bd97cf": 1796565348.1924152,
     "c62962148cf4a87ac5c9": 1795365345.2387323,
     "c63069004a15e19bda66": 1795439456.2642412,
     "c63217c3219a11fed68d": 1795627252.5623856,
@@ -12205,6 +12304,7 @@
     "c7da8bee70e392fd3d57": 1796322049.0647635,
     "c7db262cae5cdc67b1d5": 1795632948.956763,
     "c7e0d4408c117315d419": 1795866942.883955,
+    "c7e60f795a5569c9f5dd": 1796565348.1924207,
     "c7f0c10087175eb661f3": 1796239257.5150077,
     "c7f639a9684f902f752e": 1796499343.6895092,
     "c7fd3466ab1ebdc62c20": 1795709448.4428644,
@@ -13798,6 +13898,7 @@
     "f4da01f9dffa26b14b8b": 1796487049.2887757,
     "f4da1e60b6a261c01b56": 1796118947.5902352,
     "f4dd94886794235150bf": 1795532141.8446736,
+    "f4e27ce2a82a3d58ab90": 1796565348.1924233,
     "f4e423977a02247c0a8c": 1796294148.6372595,
     "f4e9968a84bb3870f112": 1795770651.7225292,
     "f4eafb0c7a280ecdcd38": 1795460142.5059724,
@@ -14129,6 +14230,7 @@
     "fe27fb24f7c91fd390b3": 1795779357.9590392,
     "fe2cd08e3555f34c501b": 1795448144.2412534,
     "fe2eaa6ec994dcf24256": 1796392548.8569956,
+    "fe3748358d50507655af": 1796565348.192398,
     "fe39f0dffc429bba876c": 1795769742.6519222,
     "fe3de3cee6a5272948bf": 1795551648.8133516,
     "fe4dca518f3b6ae565c0": 1796381748.8796356,
@@ -14202,66 +14304,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796563252.6407344
+      "ts": 1796565348.1923602
     }
   },
   "sport_recent": [
-    {
-      "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmJnRG5rU0VGNVhYc3BIZ2JHTFNXRVQ3TWhlMzFYeHhlOVpYN2FyQTEwOHp0UVBmYWJhdWFDNzQtemo0YjlkTlpkOUhnaDhYQk1XNzdsMkxabVB4RlpLekEydkJUc2I3YllvWEtwMzBGc2YxSFZ5b3M2cW1TMVh2Q0lKOV8wLWpkTHl5ZU05UzkxTVRxUW5HaA?oc=5",
-      "p": "ONLINE: Slovensko - Švédsko dnes, MS vo florbale 2026 LIVE (skupina B) Sportnet",
-      "s": "SPORTNET",
-      "t": "ONLINE: Slovensko - Švédsko dnes, MS vo florbale 2026 LIVE (skupina B)",
-      "ts": 1796477753.6347072,
-      "u": "c195969223482e04607c"
-    },
     {
       "l": "https://sport.aktuality.sk/futbal/clanok/haaland-real-madrid-neville-prestup-2026112710391207342",
       "p": "Bývalý obranca Manchestru United Gary Neville (51) je presvedčený, že Erling Haaland napriek zmluve platnej až do roku 2034 v blízkej budúcnosti opustí Manchester City a zamieri do Realu Madrid.",
@@ -16005,6 +16099,78 @@
       "t": "Bežkyňa Karlssonová suverénne triumfovala v skiatlone v Trondheime",
       "ts": 1796563252.6408045,
       "u": "fab790fb3aa767cf427f"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/handball-extraliga-tatran-presov-hlasy-po-zapase-kritika-2026120613324852854",
+      "p": "Hádzanári Tatrana Prešov už síce skončili svoje účinkovanie v Európskej lige EHF, ale v domácej ligovej súťaži sú naďalej suverénni.",
+      "s": "Šport.sk",
+      "t": "Handball extraliga: Nespokojnosť napriek víťazstvu. Tréner Tatrana Prešov otvorene: Chýbali emócie",
+      "ts": 1796565348.1924121,
+      "u": "1f7e6a620aab67eb1047"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/strelectvo-sp-zuzana-rehak-stefecekova-ziskala-striebro-2026120613253732094",
+      "p": "Slovenská strelkyňa Zuzana Rehák-Štefečeková získala striebro v trape vo finále Svetového pohára v Ríme. V nedeľu zaznamenala 26 bodov a nad jej sily bola len Austrálčanka Penny Smithová (28).",
+      "s": "Šport.sk",
+      "t": "Slovenský úspech v Ríme! Rehák-Štefečeková vybojovala striebro vo finále Svetového pohára",
+      "ts": 1796565348.1924145,
+      "u": "9bf6d7c543fd5fef3917"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-spisska-nova-ves-liptovsky-mikulas-tipsport-liga-live-2026120612153871682",
+      "p": "Spišská Nová Ves ťahá trojzápasovú sériu prehier. Liptovský Mikuláš nebodoval v posledných dvoch prípadoch. Kto sa dnes naladí na víťaznú nôtu?",
+      "s": "Šport.sk",
+      "t": "ONLINE HK Spišská Nová Ves - HK 32 Liptovský Mikuláš / Tipsport liga",
+      "ts": 1796565348.1924167,
+      "u": "c62880ba194425bd97cf"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-presov-banska-bystrica-tipsport-liga-live-2026120612160758627",
+      "p": "Prešov nedokázal získať tri body z jedného stretnutia ani v 25. kole slovenskej extraligy. Naposledy nestačil na rozbehnutú Žilinu. Na ľade súpera prehral 1:5. Banská Bystrica zmenila trénera a premiéra nového kouča Mikea Pellegrimsa bola úspešná. Banskobystričania doma zdolali Spišskú Novú Ves 2:1 ",
+      "s": "Šport.sk",
+      "t": "ONLINE HC Prešov - HC '05 Banská Bystrica / Tipsport liga",
+      "ts": 1796565348.1924183,
+      "u": "2d3c7b33778cc7746502"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/beh-na-lyziach-vysledky-dnes-frida-karlssonova-2026120613053040624",
+      "p": "Švédska bežkyňa na lyžiach Frida Karlssonová triumfovala v nedeľnom skiatlone na 20 km v pretekoch Svetového pohára v nórskom Trondheime. V cieli mala výrazný náskok 33,4 s pred ďalšou Švédkou Ebbou Anderssonovou a 34,5 pred Nórkou Heidi Wengovou, ktorá obsadila 3. priečku.",
+      "s": "Šport.sk",
+      "t": "Beh na lyžiach: Totálna švédska nadvláda. Karlssonová deklasovala konkurenciu v Trondheime",
+      "ts": 1796565348.1924195,
+      "u": "024a7f789a39719ac34e"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmVMd0ExVG8wOXNyR1JPaTFHeHEweHVkaHpUNXducHR1Q2V4Z01nTnZ6U3Q1RkpVeXpqTWpkQlhPNFhkUUdMamNjWV9vcmZ0TGl4ZlBtbElBM0FUT3ZjMDdiWlBIZ1JqRUhDQ0c3VjZmRVBkbEpFWnQ2dVlCQW1tSS1mU0wzWG9KZUl3aHdOdl9NX1ZJd21kaEVXWlJ5cnhwQzhkY2ZWZjVWWnZkdnc?oc=5",
+      "p": "Spravodlivá remíza? Aj som protestoval u rozhodcu, vravel hráč Trnavy Sportnet",
+      "s": "SPORTNET",
+      "t": "Spravodlivá remíza? Aj som protestoval u rozhodcu, vravel hráč Trnavy",
+      "ts": 1796565348.1924217,
+      "u": "c7e60f795a5569c9f5dd"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/uspech-strelkyna-rehak-stefecekov/1013231-clanok.html",
+      "p": "Rehák-Štefečeková vo finále minula celkovo štyrikrát, pred záverečným rozstrelom strácala tri body, v hre ich bolo v tom čase ešte päť.",
+      "s": "TERAZ.SK",
+      "t": "ÚSPECH: Strelkyňa Rehák-Štefečeková v Ríme získala striebro v trape",
+      "ts": 1796565348.1924229,
+      "u": "c3eafc3166f80a54f9f7"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/turin-v-zavere-vyrovnal-a-remizoval-s/1013235-clanok.html",
+      "p": "Turín nezvíťazil šiestykrát za sebou a je trinásty.",
+      "s": "TERAZ.SK",
+      "t": "Turín v závere vyrovnal a remizoval s Janovom 2:2",
+      "ts": 1796565348.1924238,
+      "u": "f4e27ce2a82a3d58ab90"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/francuzky-sa-stali-vitazkami-uvodnej/1013232-clanok.html",
+      "p": "Francúzky udávali tón pretekov, keď výborne strieľali i bežali.",
+      "s": "TERAZ.SK",
+      "t": "Francúzky sa stali víťazkami úvodnej štafety sezóny, Slovenky 17.",
+      "ts": 1796565348.1924255,
+      "u": "a69616dd5ea773e6240c"
     }
   ],
   "sport_source_status": {
@@ -16012,25 +16178,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796563252.640758
+      "ts": 1796565348.1923776
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796563252.6407611
+      "ts": 1796565348.192381
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796563252.6407633
+      "ts": 1796565348.1923835
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796563252.6407623
+      "ts": 1796565348.192382
     }
   }
 }
