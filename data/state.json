@@ -91,27 +91,43 @@
     {
       "headline": "Streetartový umelec Banksy odhalil v Londýne poctu hercovi Michaelovi Caineovi",
       "ts": 1796678518.1195867
+    },
+    {
+      "headline": "Trump hrozí stiahnutím vojakov z Európy",
+      "ts": 1796682055.678186
+    },
+    {
+      "headline": "Rutte hovorí o obrovských stratách ruskej armády",
+      "ts": 1796682055.678186
+    },
+    {
+      "headline": "Útek väzenkyne v Belgicku pomocou dcéry",
+      "ts": 1796682055.678186
+    },
+    {
+      "headline": "Slovenské súdy čelia kritike za pomalé správne spory",
+      "ts": 1796682055.678186
+    },
+    {
+      "headline": "Polícia skontrolovala mládež v rámci akcie ADaM",
+      "ts": 1796682055.678186
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash",
+    "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Trump hrozí stiahnutím vojakov z Európy a Ázie pre rozpočtový spor v Kongrese",
+        "headline": "Trump hrozí stiahnutím vojakov z Európy",
         "links": [
           [
             "Pravda",
             "https://www.pravda.sk/spravy/svet/clanok/2093361-trump-hrozi-stiahnutim-vojakov-z-europy-rozpoctovy-spor-v-usa-moze-tvrdo-zasiahnut-nato-aj-ukrajinu?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ],
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/7lB0RVM/trump-hrozi-stiahnutim-americkych-jednotiek-z-azie-a-europy-ak-kongres-neodsuhlasi-rozpocet/"
           ]
         ],
-        "perex": "Prezident USA Donald Trump vystupňoval tlak na Kongres a do vnútropolitického sporu o financovanie federálnej vlády zatiahol aj bezpečnosť Európy. Ak sa zákonodarcovia nedohodnú, hrozí stiahnutím amerických vojakov z Európy aj Ázie a obmedzením pomoci Ukrajine."
+        "perex": "Prezident USA Donald Trump vystupňoval tlak na Kongres a do vnútropolitického sporu o financovanie vlády zatiahol aj bezpečnosť Európy. Ak sa zákonodarcovia do piatka nedohodnú, Washington môže obmedziť pomoc Ukrajine."
       },
       {
-        "headline": "Generálny tajomník NATO Rutte odhaduje celkové straty Ruska na 1,5 milióna vojakov",
+        "headline": "Rutte hovorí o obrovských stratách ruskej armády",
         "links": [
           [
             "Pravda",
@@ -122,55 +138,51 @@
             "https://www.aktuality.sk/clanok/Chl7LEL/nato-odmieta-ruske-poziadavky-na-stiahnutie-vojenskych-jednotiek-z-vychodnej-europy/"
           ]
         ],
-        "perex": "Generálny tajomník NATO Mark Rutte vyhlásil, že vo vojne na Ukrajine padlo približne 700-tisíc ruských vojakov a celkové straty dosiahli 1,5 milióna. Zároveň zdôraznil, že Aliancia odmieta požiadavky Moskvy na stiahnutie svojich jednotiek z východnej Európy."
+        "perex": "Generálny tajomník NATO Mark Rutte vyhlásil, že vo vojne na Ukrajine padlo už približne 700-tisíc ruských vojakov a celkové straty dosiahli 1,5 milióna. Aliancia zároveň odmieta ruské požiadavky na stiahnutie jednotiek z východnej Európy."
       },
       {
-        "headline": "Zámer odstrašiť dropy z chráneného územia vyvolal pobúrenie ochranárov",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/bratislava/c/je-to-medzinarodna-hanba-hovoria-ochranari-o-odstraseni-dropov-z-chraneneho-uzemia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Ochranári označujú odstrašenie dropov z chráneného územia na Slovensku za medzinárodnú hanbu. Zatiaľ nie je možné presne určiť rozsah škôd spôsobených týmto výtržníctvom."
-      },
-      {
-        "headline": "Predseda NR SR Richard Raši v Londýne zdôraznil podporu spravodlivého mieru",
+        "headline": "Útek väzenkyne v Belgicku pomocou dcéry",
         "links": [
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2093369-rasi-prehovoril-o-buducnosti-ukrajiny-pripomenul-okupaciu-aj-hranicu-za-ktoru-slovensko-nechce-ustupit?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ],
+            "https://www.pravda.sk/spravy/svet/clanok/2093263-utek-z-vazenia-ako-z-filmu-odsudena-vrahyna-prekabatila-dozorcov-pomohla-jej-len-15-rocna-dcera?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Žena odsúdená na 30 rokov väzenia za vraždu úspešne utiekla z belgickej väznice. Pomohol jej jednoduchý trik, počas návštevy si vymenila oblečenie so svojou 15-ročnou dcérou."
+      },
+      {
+        "headline": "Slovenské súdy čelia kritike za pomalé správne spory",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/domace/clanok/2093393-slovenske-sudy-pod-lupou-kym-niektore-spory-trvaju-viac-ako-dva-roky-ine-sa-vyriesia-za-par-tyzdnov?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Nová európska správa ukázala paradox slovenského súdnictva. Kým trestné veci idú rýchlo, správne súdne prípady sa na súdoch prvej inštancie vybavujú v priemere 826 dní."
+      },
+      {
+        "headline": "Polícia skontrolovala mládež v rámci akcie ADaM",
+        "links": [
           [
             "Teraz.sk",
-            "https://www.teraz.sk/slovensko/rasirespektovanie-medzinarodneho-pr/1013577-clanok.html"
-          ]
-        ],
-        "perex": "Predseda Národnej rady SR Richard Raši vystúpil na summite Medzinárodnej krymskej platformy v Londýne. Zdôraznil význam rešpektovania medzinárodného práva a podporu spravodlivého mieru na Ukrajine založeného na princípoch Charty OSN."
-      },
-      {
-        "headline": "Streetartový umelec Banksy odhalil v Londýne poctu hercovi Michaelovi Caineovi",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/banksyho-nove-dielo-je-poctou-zosnulemu-hercovi-michaelovi-caineovi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.teraz.sk/slovensko/pocas-akcie-adam-nafukalo-120-mladistv/1013536-clanok.html"
           ],
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2093375-banksy-vzdal-poctu-zosnulemu-michaelovi-cainovi-na-portret-vyuzil-aj-bezpecnostne-kamery?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/domace/clanok/2093315-policajna-razia-odhalila-alarmujuce-pripady-len-13-rocne-dieta-nafukalo-tinedzer-mal-2-38-promile?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Britský pouličný umelec Banksy vytvoril v centre Londýna nové dielo, ktorým vzdal hold nedávno zosnulému hercovi Michaelovi Caineovi. Na minimalistický portrét využil aj bezpečnostné kamery."
+        "perex": "Počas preventívno-bezpečnostnej akcie zameranej na alkohol a drogy u mládeže odhalila polícia na Slovensku viacero alarmujúcich prípadov. Nafúkalo až 120 mladistvých, pričom niektoré deti mali v dychu vyše dve promile."
       }
     ],
-    "ts": 1796678518.1195786
+    "ts": 1796682055.6781764
   },
   "meta": {
-    "last_collection_ts": 1796680558.0603158,
+    "last_collection_ts": 1796682045.4686947,
     "last_feed_error_ts": 1796502981.8428495,
     "last_llm_error_ts": 1796680741.3060455,
-    "last_run_ts": 1796680558.661055,
-    "last_synthesis_ts": 1796678518.1195743
+    "last_run_ts": 1796682045.679404,
+    "last_synthesis_ts": 1796682055.6781726
   },
   "recent": [
     {
@@ -5203,6 +5215,51 @@
       "t": "VIDEO: „Ste zlodej!“ Francúzsky miliardár dostal na súde facku, hrozí mu desať rokov väzenia",
       "ts": 1796680558.6605442,
       "u": "a05ce4777e9cb228b1eb"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2093393-slovenske-sudy-pod-lupou-kym-niektore-spory-trvaju-viac-ako-dva-roky-ine-sa-vyriesia-za-par-tyzdnov?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Správne súdne prípady na Slovensku sa na súdoch prvej inštancie vybavujú v priemere 826 dní. Ide o výrazne dlhší čas, než je medián krajín Rady Európy (319 dní). Rýchlo sa však na Slovensku vybavujú trestné veci, predovšetkým na súdoch druhej inštancie. Vyplýva to z údajov Európskej komisie pre efek",
+      "pub": 1796681159,
+      "s": "Pravda",
+      "t": "Viac peňazí, veľa sudcov, no aj roky čakania. Európska správa odhalila paradox slovenského súdnictva",
+      "ts": 1796682045.678987,
+      "u": "40490acf7cf83d52a3cf"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWlJcHk4N2ZKS01hd3JTVy1IdzNwOVVoalUyODVncFJNU0M3elE0eFJrV0lzMW8wcjVtQ0Q2cURvU1djVWwweTZrcUpFYWxIeF9uSmtTOHpMVWhOX3lRaUJwSUlyYXp1VE9uQ09seVJCWkxJRFRnWVJiYWVWcDh2ZkNaeWl3VjlQOFkxMHlRTm1mOTlNWlktaV9xV2JSRFZYUTZ4d3R2dDJ2LS12WlJfZVVmS3FMZzNQZFRKZTdNTXQ4T0k?oc=5",
+      "p": "Vianočné nákupy vám môžu ušetriť čas aj peniaze, ak viete, čo zadať umelej inteligencii tnlive.sk",
+      "pub": 1796619856,
+      "s": "TN Live",
+      "t": "Vianočné nákupy vám môžu ušetriť čas aj peniaze, ak viete, čo zadať umelej inteligencii",
+      "ts": 1796682045.6789896,
+      "u": "75391da0d7289ed07657"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yWGxNU1RrQ1pYdTlCS1JxWk1ZX3pBV3piVGtKWTZENngyQUhOMXJMVU1xUkUwYmI3bV9ISy1rNUQxQmJneG1yWTR2Q1VZOE1TVGpOa1JR?oc=5",
+      "p": "Polícia: Najnovšie správy tnlive.sk",
+      "pub": 1780261495,
+      "s": "TN Live",
+      "t": "Polícia: Najnovšie správy",
+      "ts": 1796682045.678991,
+      "u": "921f0013dd33fa5cc8cd"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2ZnV21zdW9GSjJWU1J6NWFJX0xfVkdkWjRwVWNqcFNQb0lUQnd5X1NZMFRKV09lOVVaVGgtcmxGTWtQbkQ1eldPYU5vc1owMzlyak1LdjFncnAwQ0ZPQmZIekZrMHdEZG55WXkwem50QnZZUmhkMk83QTBJenh4OVpmSng4YTVMRnBoOTY3aUQzbHViTmxlR25yUnhTTm1YR29pMTJXdFBDb2ZsS2NyNUZMeHdMM0F2SkE?oc=5",
+      "p": "VIDEO: Colorado natiahlo víťaznú sériu. Brankár „lavín“ zahviezdil pri debute v NHL tnlive.sk",
+      "pub": 1796679060,
+      "s": "TN Live",
+      "t": "VIDEO: Colorado natiahlo víťaznú sériu. Brankár „lavín“ zahviezdil pri debute v NHL",
+      "ts": 1796682045.6789923,
+      "u": "f3307e908c6acde1f885"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXVJUnVmQS1PNnRVNUI1UVNpaDdpOUp3UlAtNzNMeGxaRDd2SnVERUljTVBtRHZpOVlTUjJkcEEtOXRQbjFva2VBZWdZLTIxS2p3MjNoMmRqYTNsWHF3R0RoTlRKWVVFeURuemRjdEdwbzNsNGt6Z1lsU29uNGhha1ZpMnBJdldZUmRMRUw1TjQyUkJ0MzhCS3hvT3BfV2piZ0pCQXVDUEhJTm5xZXc?oc=5",
+      "p": "Cagliari s Obertom neuspelo v Toskánsku tnlive.sk",
+      "pub": 1796680500,
+      "s": "TN Live",
+      "t": "Cagliari s Obertom neuspelo v Toskánsku",
+      "ts": 1796682045.6789947,
+      "u": "bc18647280530285d426"
     }
   ],
   "recent_alerts": [
@@ -7721,7 +7778,6 @@
     "0d1809458e0960f71404": 1796151347.0262864,
     "0d1ea4605f3025c11df8": 1795983056.9208517,
     "0d30a67e9d7eec3d0936": 1796072145.6439292,
-    "0d3939b17e70770c54c3": 1795472451.7194097,
     "0d3b69e2706fdea237c1": 1795926956.1287694,
     "0d3bfbe59d9f2b107db1": 1796456152.4927082,
     "0d47477daa7a2972122d": 1795533061.6631296,
@@ -8113,6 +8169,7 @@
     "183b2b236302b119e019": 1796075752.0013845,
     "1840b83016cbb726ec5a": 1795677055.805473,
     "18410a33fe317e48a5d1": 1795757739.2988844,
+    "184b2061e976972bdda3": 1796682045.6790004,
     "184b43667fd3acb06085": 1796472650.5373893,
     "185361d2df96fba2685c": 1796189741.3994668,
     "18536a1fc996303e9d45": 1796061340.4302142,
@@ -8770,7 +8827,6 @@
     "2a5895b8d392fad1f13a": 1795596941.6810355,
     "2a612bd45d6c528bc98a": 1796649060.0231564,
     "2a662f7c2fe7f24eac5e": 1796193347.015329,
-    "2a6fd32eb64632d19610": 1795472451.7194128,
     "2a7473e8f4166231d703": 1796051459.6859343,
     "2a76f1bb60b2a46521d7": 1796230545.316258,
     "2a812312b5fd6a8d94aa": 1795769742.6519318,
@@ -8956,6 +9012,7 @@
     "2edca678bbb5cf898183": 1795532141.8446875,
     "2ede4c58db6d1316d666": 1795700147.6155891,
     "2ee961a4238f636674f4": 1796212546.7906911,
+    "2eec00e06ab9f0a1812b": 1796682045.6789954,
     "2eef952660d1f9642a4f": 1796196941.370577,
     "2ef67045d079270b7e27": 1795774252.2517772,
     "2efb285e1f391a2ad731": 1796020544.6209831,
@@ -9568,6 +9625,7 @@
     "4027b05c4338c3eba5d1": 1795690545.8920155,
     "402c3464c32ff90d8988": 1796224256.1202226,
     "4030c7a558bd8ca2caf8": 1795926956.1287558,
+    "40490acf7cf83d52a3cf": 1796682045.6789832,
     "4052a6e2157a5ac8d8ca": 1796659856.2756426,
     "40592024ed06bebef5d0": 1795530943.3736618,
     "405ccf3d80e1b2e71969": 1796212546.7906988,
@@ -9776,6 +9834,7 @@
     "4595214a9d73e9b8e93d": 1796643345.2773175,
     "459834d42975bb903a6a": 1795548055.472374,
     "459c3491e926bee16776": 1796147743.1881208,
+    "45a8d0526fd059f2d313": 1796682045.6789987,
     "45ac369531c4df623437": 1795514144.6278183,
     "45afb7ca628548ea5027": 1795689356.369372,
     "45b6d7fa711e5b47d47a": 1795500649.5557506,
@@ -9959,6 +10018,7 @@
     "4a5be91e1bf1acad36f0": 1796671464.2220428,
     "4a5d28f6e2a44a7af935": 1796618147.827177,
     "4a5edf1da4eb39a97644": 1796313350.3557606,
+    "4a61f5e02d9a04507324": 1796682045.6790059,
     "4a82b451778de25a0b7f": 1795884942.4956496,
     "4a85df86c9932bfc90d6": 1796103348.7150028,
     "4a899fd56f5d25979c87": 1795527349.2448099,
@@ -10208,7 +10268,6 @@
     "50f40abbbf80130e0330": 1795780556.732884,
     "50ff17cc4b3d7c238c17": 1796276146.7391188,
     "510c98806b3177bb37a0": 1796133347.9591181,
-    "510e8064615abcb74429": 1795472451.7194266,
     "5114e3dca5cbc809182f": 1796310656.1526659,
     "511512be601c36081c3f": 1796299853.3534281,
     "511bdf51c75cfc689922": 1795695054.4707406,
@@ -10732,7 +10791,6 @@
     "5f6ea1a397a946de1036": 1796581257.5409586,
     "5f73fd239ee084ed182d": 1796308567.0698836,
     "5f79e90c31c63d8cca25": 1795717254.9105854,
-    "5f7d7c16f91893ce4074": 1795472451.7194228,
     "5f7f1cea0477058a2992": 1795724456.2990487,
     "5f816b048747fb765f64": 1795790151.1953475,
     "5f9107d463b3c9981949": 1795985740.7103682,
@@ -11592,6 +11650,7 @@
     "752aa5c3a79c2dc7446d": 1796044253.4631236,
     "75326f16b17d711b78ba": 1796297751.636461,
     "753813f6b360356bd5f5": 1796200561.474558,
+    "75391da0d7289ed07657": 1796682045.6789885,
     "754386bd01a2ade00947": 1796062850.9502165,
     "7544f97e7a72171a816c": 1796043341.4097388,
     "754a3e279538d45d4608": 1796201750.0630245,
@@ -12701,6 +12760,7 @@
     "9218b26ef87a65747878": 1796274653.6344993,
     "921bd5ee0f3771b63220": 1796422847.260596,
     "921d3a4315e80130bdc2": 1796375473.3504772,
+    "921f0013dd33fa5cc8cd": 1796682045.6789906,
     "922218aee2378d37f91b": 1795704950.360699,
     "92226d146c3c55e9d00c": 1796535342.4186668,
     "922284ad8aae293546bf": 1795606544.4984167,
@@ -12726,7 +12786,6 @@
     "92b4def3e0e54c3ff6ac": 1795704950.360682,
     "92b87cda8fda3c16c3e7": 1795605055.3040986,
     "92cc24261c27e62fb5ad": 1795634456.0405486,
-    "92cf0cb607f0d25ba6e3": 1795472451.7194252,
     "92dc7a056aa0b35c8f68": 1795975849.2539406,
     "92e73ae0f9e157c573f9": 1795553746.2875774,
     "92ebdb19b9d053730e37": 1795497052.3591785,
@@ -13875,7 +13934,6 @@
     "b135cb016ef481d978d3": 1796061340.4302208,
     "b14549e77a711bb55958": 1795680662.1216831,
     "b148de93f864923842fe": 1796497850.3374898,
-    "b16a95ce4f5f63a8d431": 1795472451.7194026,
     "b16c4cb3158a1aad852c": 1796126147.3937109,
     "b16c632bfb1d622dbfbb": 1796669749.9255328,
     "b1766d7d9c2d503318b6": 1795759850.6802082,
@@ -14239,6 +14297,7 @@
     "bc09677f460b1f545e2d": 1795509354.0157084,
     "bc0c1759b623997b777e": 1796477753.6346972,
     "bc152600117fa9021f65": 1796027747.6711667,
+    "bc18647280530285d426": 1796682045.6789932,
     "bc3dfa00a57248e1f0db": 1796544652.7415822,
     "bc4551f4de3e8c327e0a": 1796533847.1571298,
     "bc4f651bf61833dc0fe3": 1796639746.7949352,
@@ -15485,7 +15544,6 @@
     "dec54e91176f56e68cf9": 1795689356.3693728,
     "decdc974530cc2aea555": 1796111747.0030468,
     "ded63d719efa733d3782": 1796406946.0764391,
-    "dedb8cc163dd9309ae62": 1795472451.7194214,
     "def832a4131bccf03b5c": 1796671464.22205,
     "df13ba727e02ef938f6a": 1795764946.307128,
     "df1a8f7b9372bd8a2dc3": 1795705847.7849042,
@@ -16253,6 +16311,7 @@
     "f321d92a75fca8fd1711": 1796378143.9724255,
     "f322be85f16389836713": 1796283344.6696324,
     "f322e7ccf50746484a9f": 1796206249.9651382,
+    "f3307e908c6acde1f885": 1796682045.6789916,
     "f3324b7eb2a480c47adf": 1796022653.1193168,
     "f3333accfb00f9491f81": 1796213462.6343684,
     "f33cb89cc6676c87e539": 1796195450.1070178,
@@ -16683,7 +16742,6 @@
     "fef1ca9523f808392952": 1796490649.2541804,
     "fef6876e0602630315b6": 1795777857.4949014,
     "fefaa66777af883ef89f": 1795795852.9470468,
-    "ff012bb7b8482e132ee8": 1795472451.7194197,
     "ff0166d47d5ee2fdbc53": 1796193347.0152967,
     "ff041a53a0b7535bcd87": 1795779357.9590826,
     "ff1077cce006db091f80": 1796632541.1830754,
@@ -16722,55 +16780,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796680558.6605022
+      "ts": 1796682045.6789582
     }
   },
   "sport_recent": [
@@ -18357,6 +18415,38 @@
       "t": "DAC sa baví futbalom, Slovan má hlavy v smútku. Rozdiel na čele je opäť dvojciferný",
       "ts": 1796680558.6605532,
       "u": "de75791126eeaf0f2efe"
+    },
+    {
+      "l": "https://sport.aktuality.sk/mma/clanok/to-o-com-sa-doteraz-len-spekulovalo-je-oficialne-potvrdene-byvaly-sampion-oktagonu-ma-potvrdeny-zapas-v-inej-organizacii-2026120720464937599",
+      "p": "O tomto zápase sme vás už pred časom informovali v súvislosti so špekuláciami, ktoré sa objavili na scéne bojových športov. Teraz je však všetko oficiálne potvrdené. Balkánska organizácia FNC oznámila atraktívny súboj dvoch bojovníkov, ktorých dobre poznajú aj fanúšikovia Oktagonu. Ion Surdu sa stre",
+      "s": "Šport.sk",
+      "t": "To o čom sa doteraz len špekulovalo, je oficiálne potvrdené! Bývalý šampión Oktagonu má potvrdený zápas v inej organizácii",
+      "ts": 1796682045.6789978,
+      "u": "2eec00e06ab9f0a1812b"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-vancouver-washington-martin-fehervary-nhl-live-2026120721460747595",
+      "p": "Washington Capitals s Martinom Fehérvárym sa dnes v noci predstaví na ľade Rogers Areny proti domácemu Vancouvru Canucks. Podarí sa slovenskému obrancovi zapísať sa do kanadského bodovania?",
+      "s": "Šport.sk",
+      "t": "ONLINE Vancouver Canucks - Washington Capitals (Martin Fehérváry) / NHL",
+      "ts": 1796682045.6789997,
+      "u": "45a8d0526fd059f2d313"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-tampa-bay-columbus-erik-cernak-nhl-live-2026120721465247831",
+      "p": "Tampa Bay Lightning opäť bez chorého Erika Černáka sa dnes v noci predstaví na domácom ľade Benchmark International Areny proti Columbusu Blue Jackets.",
+      "s": "Šport.sk",
+      "t": "ONLINE Tampa Bay Lightning - Columbus Blue Jackets / NHL",
+      "ts": 1796682045.6790013,
+      "u": "184b2061e976972bdda3"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdnVBZVQ0ZnNuazZzSlNzTGFxVEs0QkdXdW1rV0JSYUtXUWc5X2RuTmt1UGV1RXF4RlM1RW9yOE1sQmV2WGtqdjRTbHZkRFYwS0thLUFlMFM0aFNRcFhJMWNuMEFUWkJiSVBYRXR5SG9sNS1nc0ZjSzhReHVjWm1FTUhkeFBxOHg4V3Z3LV9iLVZ2Q3BtRW5MRVpzX1dZZTlRaGc?oc=5",
+      "p": "Slováci začnú kvalifikáciu o ME na pôde súpera, v októbri privítajú najväčšieho favorita Sportnet",
+      "s": "SPORTNET",
+      "t": "Slováci začnú kvalifikáciu o ME na pôde súpera, v októbri privítajú najväčšieho favorita",
+      "ts": 1796682045.6790068,
+      "u": "4a61f5e02d9a04507324"
     }
   ],
   "sport_source_status": {
@@ -18364,25 +18454,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796680558.6605225
+      "ts": 1796682045.6789756
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796680558.660525
+      "ts": 1796682045.678978
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796680558.660528
+      "ts": 1796682045.6789804
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796680558.6605265
+      "ts": 1796682045.6789792
     }
   }
 }
