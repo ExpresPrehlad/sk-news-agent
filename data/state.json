@@ -166,10 +166,10 @@
     "ts": 1796678518.1195786
   },
   "meta": {
-    "last_collection_ts": 1796678458.2452693,
+    "last_collection_ts": 1796680558.0603158,
     "last_feed_error_ts": 1796502981.8428495,
-    "last_llm_error_ts": 1796658488.2902248,
-    "last_run_ts": 1796678459.5970743,
+    "last_llm_error_ts": 1796680741.3060455,
+    "last_run_ts": 1796680558.661055,
     "last_synthesis_ts": 1796678518.1195743
   },
   "recent": [
@@ -5176,30 +5176,36 @@
       "t": "Nemecké a ruské osobnosti varujú pred vojnou. Vyzývajú na obnovenie dialógu",
       "ts": 1796678459.5965714,
       "u": "fed2f5d0d79b6103a101"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/ranny-brifing-bombic-je-definitivne-vinny-kova-ik-nic-ine-ako-oslobodenie-neocakava?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Prečítajte alebo vypočujte si najdôležitejšie správy.",
+      "pub": 1796677615,
+      "s": "SME",
+      "t": "Ranný brífing: Bombic je definitívne vinný, Kovařík nič iné ako oslobodenie neočakáva",
+      "ts": 1796680558.6605368,
+      "u": "53411e9fdcc5103c3d2c"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2093389-kallasova-sa-ostro-pustila-do-trumpovho-zata-podlahol-ruskym-narativom-europa-podla-nej-nie-je-s-moskvou-v-mieri?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Vladimira Putina označil za veľmajstra politiky, ktorý túži po mieri, a jeho rozhodnutie nepoužiť jadrové zbrane považuje za prejav zdržanlivosti. Vyjadrenia amerického mierového vyslanca a zaťa prezidenta Donalda Trumpa Jareda Kushnera vyvolali ostrú reakciu šéfky európskej diplomacie Kaje Kallasov",
+      "pub": 1796680500,
+      "s": "Pravda",
+      "t": "Kallasová sa ostro pustila do Trumpovho zaťa: Podľahol ruským naratívom. Európa podľa nej nie je s Moskvou v mieri",
+      "ts": 1796680558.660542,
+      "u": "6488c0f1282607489a78"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2093383-video-ste-zlodej-francuzsky-miliardar-dostal-na-sude-facku-hrozi-mu-desat-rokov-vazenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Francúzskeho miliardára Vincenta Bollorého dnes pri príchode na súd udrel do tváre postarší muž. Sedemdesiatštyriročný Bolloré čelí v Paríži obžalobe z údajného podplácania prezidenta Toga v rokoch 2009 až 2011 výmenou za prístavné zákazky, informoval spravodajca agentúry AFP.",
+      "pub": 1796678400,
+      "s": "Pravda",
+      "t": "VIDEO: „Ste zlodej!“ Francúzsky miliardár dostal na súde facku, hrozí mu desať rokov väzenia",
+      "ts": 1796680558.6605442,
+      "u": "a05ce4777e9cb228b1eb"
     }
   ],
   "recent_alerts": [
-    {
-      "links": [
-        "https://www.noviny.sk/krimi/1294278-tragicka-nehoda-uhersky-brod-cesko-uzavreta-cesta-slovensko"
-      ],
-      "model": "gemini/gemini-3.5-flash-lite",
-      "reason": "Tragická nehoda a uzavretie hlavného ťahu na Slovensko pri Uherskom Brode predstavujú dopravné obmedzenie pre cestujúcich.",
-      "signals": {
-        "direct_slovak_relevance": true,
-        "event_type": "accident",
-        "geography": "slovakia",
-        "hazardous_materials": false,
-        "mass_casualty": false,
-        "ongoing_danger": true,
-        "public_impact": true,
-        "public_transport": false,
-        "strategic_infrastructure": false,
-        "terrorism": false
-      },
-      "title": "Cestu na Slovensko uzavreli po tragickej nehode. Polícia hľadá svedkov",
-      "ts": 1796075753.7055123
-    },
     {
       "links": [
         "https://www.pravda.sk/spravy/svet/clanok/2088881-zrutena-budova-poziare-a-zraneni-civilisti-ruske-utoky-zasiahli-tri-ukrajinske-mesta?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
@@ -7928,7 +7934,6 @@
     "1308f72b4efe98bb82f5": 1795497052.3591847,
     "1310e37a1f107a81fc1e": 1795673447.570782,
     "13113ead56f17686465b": 1796291742.840631,
-    "1315fa423dbf8505f8df": 1795470943.02085,
     "131bffec548d95ae9269": 1795856143.4471302,
     "131d6daf0a8a651dffbf": 1796285457.8512106,
     "13247d0216cb0b46a8f5": 1796576119.680766,
@@ -8238,11 +8243,9 @@
     "1bf7826e670a2a3055e4": 1795937746.64067,
     "1bf842da34acef3f173c": 1796650551.6199913,
     "1bf8925005ac2665141b": 1796070050.3824463,
-    "1bf9f908f042d6ad78d8": 1795470943.0208483,
     "1c00ecdcd104eadafe9a": 1796118947.5902283,
     "1c10aaea6cdd6970becc": 1796373342.5827754,
     "1c19b6870496c7daa32d": 1796308567.0698934,
-    "1c1b5ccbd003f48ffaa1": 1795470943.0208378,
     "1c1bf246ca0ae53f946a": 1796276146.7391262,
     "1c221f7b054221cb4794": 1796678459.5965512,
     "1c2716cd5b30c7b55b0e": 1796370956.2254658,
@@ -10286,6 +10289,7 @@
     "533e3a96f5cdfeec9ad5": 1796563252.6407661,
     "533e7834dbdf2ac38f4a": 1796285457.8512044,
     "533f113ce1b9eacfcac0": 1796364656.8599696,
+    "53411e9fdcc5103c3d2c": 1796680558.660531,
     "53440cb24c146dc9a7b8": 1796045749.7310102,
     "53489479b0d1d0c7a4e5": 1796034947.6893177,
     "537399413d7bec95c640": 1795618546.2558455,
@@ -10933,6 +10937,7 @@
     "647ce5a6cd165673ccbc": 1795546544.8479743,
     "6480ab2f9597f3464abc": 1796531740.7398021,
     "6486b230882faab1a802": 1796327746.1671681,
+    "6488c0f1282607489a78": 1796680558.6605387,
     "6494d065dab0340ce1df": 1796533847.1571407,
     "6498b59307e573b38e19": 1796544652.7415662,
     "6499d4291410eaf62c68": 1795948539.7068684,
@@ -11275,7 +11280,6 @@
     "6d5b77968c4da6eeaca3": 1796152865.652787,
     "6d5e2b0d3991d4b522aa": 1795532141.8446894,
     "6d5e2d1e6955c519d74a": 1795708547.5741131,
-    "6d63b388bce856c57ee7": 1795470943.0208445,
     "6d74c69f05623d4e5826": 1795950648.9619508,
     "6d75317e6fda50763a7f": 1795619456.2009792,
     "6d764053d20bbe5af739": 1796056559.012111,
@@ -12630,7 +12634,6 @@
     "905cc62b8de588fbab91": 1795707340.765005,
     "905f1938928a018dd01f": 1795592153.0909574,
     "90621ed3c28a4aaabbeb": 1796290543.6628652,
-    "906418b247d20dbbce91": 1795470943.0208423,
     "906cd92d876884f8cbb1": 1796038558.0627282,
     "907193a25625276fbe52": 1795776942.9401748,
     "90741dd9dde3caef8638": 1796116244.9040806,
@@ -13229,6 +13232,7 @@
     "a042c7f91137d34c60e5": 1796036149.3513904,
     "a0457365b79e6ff844af": 1796027747.6711593,
     "a049b22873d48dfab6c7": 1795761340.577198,
+    "a05ce4777e9cb228b1eb": 1796680558.660543,
     "a06b89a771693316281b": 1796140559.5374272,
     "a06d686396f31ee517b8": 1795667748.0291975,
     "a0763a9189e3115c7cad": 1795800056.9024415,
@@ -14071,6 +14075,7 @@
     "b73c79f368fa8fc06a11": 1796445345.888526,
     "b73df444b2131c4d4e86": 1795548055.4723604,
     "b73df74a0b67649b787a": 1795629344.5379417,
+    "b73e13dad7f551b9761a": 1796680558.6605496,
     "b743737b7f5dd8b15aaa": 1795965056.5843709,
     "b74bbe620bb69755aebc": 1795779357.959048,
     "b74d4bc58a1db3a00e0c": 1796566852.3907077,
@@ -15377,6 +15382,7 @@
     "dbb9348e105b09ccdf64": 1795494944.9203782,
     "dbcdcde588c6d4a342cb": 1795594249.227908,
     "dbdbf97c75df9af47a9f": 1795593354.3282917,
+    "dbed9c902483372fec7f": 1796680558.6605458,
     "dbf1f48edb78b2012181": 1796199058.7879665,
     "dbf8a50606a7b6c82b89": 1795517739.642448,
     "dc038bfe2e4cc97453cd": 1796410546.0804281,
@@ -15471,6 +15477,7 @@
     "de5f7502d6f9de76d713": 1796013342.3517072,
     "de5f8cc851f0a5145e37": 1796209850.6582224,
     "de65af1fcbdb2a2fc9c6": 1796550939.9289424,
+    "de75791126eeaf0f2efe": 1796680558.660552,
     "de82c4172734bafb00f9": 1796548855.4414566,
     "de8f0a5d0a3f2190e897": 1796034947.6893122,
     "dea7ff2ee91456d398ff": 1796391344.8062634,
@@ -15567,7 +15574,6 @@
     "e1ad5dd63852ce172821": 1795792257.0438848,
     "e1ad88626408d537a95f": 1796646946.7571197,
     "e1ae56573743549a95dc": 1795708547.5741444,
-    "e1bfc0715124fc11727d": 1795470943.0208461,
     "e1ca53fd0f4508feef2b": 1796499343.6895115,
     "e1cb74be47ed3610e513": 1796586940.852761,
     "e1d17886c1ae8d4a1a5f": 1795550146.1687064,
@@ -16716,55 +16722,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796678459.5965245
+      "ts": 1796680558.6605022
     }
   },
   "sport_recent": [
@@ -18327,6 +18333,30 @@
       "t": "VIDEO: Slafkovského gól neplatil. Montreal skolaboval v tretej tretine, rozhodlo 39 sekúnd",
       "ts": 1796678459.596581,
       "u": "1c33ccaa89004b82716c"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/serie-a-vysledky-dnes-pondelok-adam-obert-2026120721235152787",
+      "p": "Futbalisti Cagliari v zostave so slovenským obrancom Adamom Obertom prehrali v pondelkovom stretnutí 14. kola talianskej Serie A na pôde Fiorentiny 1:3. Domácich nasmeroval za trojbodovým ziskom Mateo Pellegrino, ktorý na konci prvého polčasu dvoma gólmi v priebehu piatich minút otočil skóre, triumf",
+      "s": "Šport.sk",
+      "t": "Sľubný úvod nestačil. Cagliari aj s Obertom podľahlo Fiorentine a prehralo tretíkrát za sebou",
+      "ts": 1796680558.6605487,
+      "u": "dbed9c902483372fec7f"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/new-york-islanders-colorado-avalanche-12-vysledok-nhl-2026120721144308817",
+      "p": "Hokejisti Colorada Avalanche vyhrali v pondelok na ľade New Yorku Islanders 2:1 po samostatných nájazdoch a víťaznú sériu v NHL natiahli už na osem zápasov. O triumfe hostí rozhodol vo štvrtej sérii rozstrelu Cale Makar, ktorý predtým asistoval pri góle Nazema Kadriho. Ten skóroval vo všetkých štyro",
+      "s": "Šport.sk",
+      "t": "Colorado natiahlo víťaznú šnúru na osem zápasov. O dráme rozhodol v nájazdoch hviezdny Makar",
+      "ts": 1796680558.660551,
+      "u": "b73e13dad7f551b9761a"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmpuVFJ5czd3WVNNdTZpZTNWdTVzNjk1M3JaRmVuaFlzTXdDUzRpT1EzcDJEVmt1WW52aElNNnZLS2UtSzNRRHNCYnppOFJXNm91clBoekQ0Ry1XeXpSaTFwMldpSDZFZGZDbVB6Wk83Nl9XVGg0T0k4UEs0UGRDbmVKWEdMdmphZmc?oc=5",
+      "p": "DAC sa baví futbalom, Slovan má hlavy v smútku. Rozdiel na čele je opäť dvojciferný Sportnet",
+      "s": "SPORTNET",
+      "t": "DAC sa baví futbalom, Slovan má hlavy v smútku. Rozdiel na čele je opäť dvojciferný",
+      "ts": 1796680558.6605532,
+      "u": "de75791126eeaf0f2efe"
     }
   ],
   "sport_source_status": {
@@ -18334,25 +18364,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796678459.596543
+      "ts": 1796680558.6605225
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796678459.5965457
+      "ts": 1796680558.660525
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796678459.5965486
+      "ts": 1796680558.660528
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796678459.5965471
+      "ts": 1796680558.6605265
     }
   }
 }
