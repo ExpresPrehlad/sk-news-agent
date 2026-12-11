@@ -1,30 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Masívne ruské útoky zasiahli Kyjev, o život prišli dvaja ľudia",
-      "ts": 1796974551.4611049
-    },
-    {
-      "headline": "Severná Kórea označila svoj jadrový program za nezvratný",
-      "ts": 1796974551.4611049
-    },
-    {
-      "headline": "Hlasovanie o novom šéfovi OSN odložili pre nezhody",
-      "ts": 1796974551.4611049
-    },
-    {
-      "headline": "Počet prípadov eboly v Kongu presiahol 13-tisíc nakazených",
-      "ts": 1796974551.4611049
-    },
-    {
-      "headline": "Grape festival sa prebojoval medzi desať najlepších v Európe",
-      "ts": 1796974551.4611049
-    },
-    {
-      "headline": "Európska komisia bez výhrad odobrila slovenský rozpočet",
-      "ts": 1796974551.4611049
-    },
-    {
       "headline": "Masívne vojenské plány v Kaliningrade",
       "ts": 1796975751.4849522
     },
@@ -131,281 +107,100 @@
     {
       "headline": "Slovenská vedkyňa získala prestížny ERC grant",
       "ts": 1796987461.6442575
+    },
+    {
+      "headline": "Robert Fico vyzval generálneho prokurátora Maroša Žilinku na odstúpenie",
+      "ts": 1796988954.9021218
+    },
+    {
+      "headline": "Slovensko získalo od EK miliónovú pomoc pre firmy",
+      "ts": 1796988954.9021218
+    },
+    {
+      "headline": "V centre Kyjeva otriasol výbuch auta, hlásia štyri obete",
+      "ts": 1796988954.9021218
+    },
+    {
+      "headline": "Nemecko rokuje o posilnení východného krídla NATO",
+      "ts": 1796988954.9021218
+    },
+    {
+      "headline": "Slovensko čaká výrazná snehová nádielka",
+      "ts": 1796988954.9021218
     }
   ],
   "last_digest": {
     "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Únik taveného skla v Katarínskej Hute",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/LS1TGEr/masivny-unik-taveneho-skla-v-katarinskej-hute-desat-ton-zalialo-halu-hasici-bojuju-s-rizikom-explozie/"
-          ],
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXBjQ09SR2JRQ3ZVSU5yTFktVUN3N2k0YTRlVndnR0pPMHBTS1ZrYS1qWjlKVGZ6bDRXV01BN3RPcWo2cXlHTnJCNkV4NzRlMGFsbncwcXZTS0RfOUczYmhQVTg5dFFHcDlCNnNDbWI0NXpzcWZwenY3dVYxSVA3ckZDTHFKQ3BhUnVtUnExeXJpSnhmY1RrekItQnpuSjM1a0hhbDMzYWI5NzJtaGdrcnZ1aWlsOEI3OTNPb3phc21pQWZZMUhpdg?oc=5"
-          ]
-        ],
-        "perex": "V sklárňach v Katarínskej Hute došlo k mimoriadnemu úniku desiatich ton taveného skla, ktoré zalialo halu. Hasiči na mieste zasahujú a bojujú s rizikom explózie bez použitia vody."
-      },
-      {
-        "headline": "Zomrel americký spevák Don McLean",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/x3QIFOw/zomrel-americky-spevak-don-mclean/"
-          ],
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOExKS1JCQXZxd05rVDVrUUxyWWwzcGY1QjNVWG9HWTYwZU5ZYVNsMXM4X2pQYVFLMUJqRDFFMFp3LWZEN2JZSzdhN1RsS3U5M2xsS0dYQ1I3WkFYYWJpdTE3NmVYb2xjcG9HbzlQY2RTc2JrQWhXcU81M2c4TTJ3dmZlUzdvbFd1b1hfQmVhZlVKVWN1OUF1YjNQRTcyMHVkS01NdWxzejE5QUxKQkVHcFlXZ01fSDByZVZTV0xxV0I2SXU3eG1id3E3Y1A3bW1GUXBpQXhkeWFMaVB0?oc=5"
-          ]
-        ],
-        "perex": "Vo veku 81 rokov zomrel americký spevák Don McLean. Svetoznámy autor kultovej skladby American Pie opustil hudobnú scénu."
-      },
-      {
-        "headline": "Zmier medzi Slovenskom a Belgickom v prípade Chovanca",
-        "links": [
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/blanar-zmier-s-belgickom-v-pripade-ch/1014599-clanok.html"
-          ],
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1U1dUZUZ3ZWNXV0Z3gwSzl1OUJaT0huNlp3RmtGZTVmNUtWc0ZXNkZPUDEydFpkcVI1Y2lucWV2Rkh5Ym9PeE1YN1Z0VEFIbE5uWElhWFJ3WUd6aXlKQWJzMjdIeExsQU5OQ09wSzVhYTVIYzd0aXItaW13cVdwWVR3Y29uQ0xucTY2THN5QjZtaklXY0Y2c1RDd0JnbURndk9ZWDF6a2xvSl9xMnRYQmdFbEQwVG5OTHlMRHdhSUNCakRySXkyalBRbw?oc=5"
-          ]
-        ],
-        "perex": "Ministerstvo vnútra a diplomacia potvrdili uzavretie zmieru medzi Slovenskom a Belgickom v prípade smrti Jozefa Chovanca. Rodina sa po rokoch dočká odškodného."
-      },
-      {
-        "headline": "Snemovňa USA prijala rezolúciu o Iráne",
+        "headline": "Robert Fico vyzval generálneho prokurátora Maroša Žilinku na odstúpenie",
         "links": [
           [
             "SME",
-            "https://www.sme.sk/svet/c/snemovna-reprezentantov-usa-prijala-rezoluciu-vyzyvajucu-na-ukoncenie-vojny-v-irane?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.sme.sk/domov/c/premier-fico-vyzval-generalneho-prokuratora-marosa-zilinku-na-odstupenie?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/Apa5Rjy/kongres-proti-trumpovej-vojne-v-irane-snemovna-schvalila-rezoluciu-a-ziada-stiahnutie-americkych-vojakov/"
+            "https://www.aktuality.sk/clanok/P4yPs6N/robert-fico-vyzval-generalneho-prokuratora-marosa-zilinku-na-odstupenie/"
           ]
         ],
-        "perex": "Snemovňa reprezentantov USA schválila rezolúciu vyzývajúcu na ukončenie vojny v Iráne. Uznesenie žiada stiahnutie amerických jednotiek z bojov."
+        "perex": "Premiér Robert Fico vyzval generálneho prokurátora Maroša Žilinku, aby okamžite odstúpil zo svojej funkcie. Reagoval tak na jeho kritiku postupu vlády a parlamentu pri novelizácii Trestného zákona."
       },
       {
-        "headline": "Slovenská vedkyňa získala prestížny ERC grant",
+        "headline": "Slovensko získalo od EK miliónovú pomoc pre firmy",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/qeBb0Rr/slovensko-ziskalo-od-ek-zelenu-na-statnu-pomoc-energeticky-narocnym-firmam-v-hodnote-381-milionov-eur/"
+          ]
+        ],
+        "perex": "Slovensko získalo od Európskej komisie zelenú na schému v hodnote 381 miliónov eur. Podpora je určená pre firmy s vysokou spotrebou elektriny s cieľom zmierniť ceny a predísť úteku výroby."
+      },
+      {
+        "headline": "V centre Kyjeva otriasol výbuch auta, hlásia štyri obete",
         "links": [
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2095713-slovensko-stale-caka-na-nobelovu-cenu-tato-vedkyna-moze-patrit-k-novej-generacii-svetovej-vedy?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/svet/clanok/2096093-centrom-kyjeva-otriasol-vybuch-auta-hlasia-styroch-mrtvych?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ],
           [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRGlDU2lxRnY3TW9GNUpuNlZwT09tZmJ0SFlEeGluSzluLWdqaVkzNVhQbGxqaDM4REd4MW1BZy0tUE5sTElrX0wzTDdnY004ZUhDdDE4NUg3Ql9LVTFKY1RtWm1ZSFRLY2lrUUVZQnp3Z1lpVENENktHLXR0OGwxTWIzVlNJUU1md0Rxb2VocEJhT1BubVp2Ujl3cmNwQ2JFZHR6bllKSEdZbE03OUxpV2x1amRVWUNKUzhCbVJCN0ZmWmZkTjlTa0JyaXR6QkpycnZnMVJPM0I?oc=5"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/ZnRFFyL/vybuch-auta-v-centre-kyjeva-si-vyziadal-styri-obete-urady-vylucili-spojitost-s-ostrelovanim/"
           ]
         ],
-        "perex": "Slovensko na Nobelovu cenu stále čaká, no medzi novú generáciu svetovej vedy môže patriť vedkyňa SAV Viktória Čabanová. Získala prestížny ERC grant vo výške 2,5 milióna eur."
+        "perex": "Pri výbuchu osobného automobilu v centre Kyjeva zahynuli štyria ľudia a ďalší utrpel zranenia. Úrady a primátor metropoly potvrdili, že incident nesúvisí s ruským ostreľovaním."
+      },
+      {
+        "headline": "Nemecko rokuje o posilnení východného krídla NATO",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2096023-nemecko-chysta-posilnenie-vychodneho-kridla-nato-za-rokovacim-stolom-su-dvaja-spojenci-profitovat-by-mohla-aj-ukrajina?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Nemecko vedie rokovania s Poľskom a Rumunskom o umiestnení protiraketových radarov na ich území. Cieľom iniciatívy je posilniť protivzdušnú a protiraketovú obranu spojencov."
+      },
+      {
+        "headline": "Slovensko čaká výrazná snehová nádielka",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/domace/clanok/2096113-slovensko-caka-dalsia-poriadna-snehova-nadielka-niektore-regiony-zasype-az-pol-metra-snehu?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Po prechode studeného frontu sa začne od severu ochladzovať a do viacerých regiónov dorazia ďalšie vlny sneženia. Meteorológovia upozorňujú, že niektoré oblasti môže zasypať až pol metra snehu."
       }
     ],
-    "ts": 1796987461.6442482
+    "ts": 1796988954.902112
   },
   "meta": {
-    "last_collection_ts": 1796987453.1080456,
+    "last_collection_ts": 1796988948.704058,
     "last_feed_error_ts": 1796970945.6613612,
     "last_llm_error_ts": 1796973261.441941,
-    "last_run_ts": 1796987453.5052664,
-    "last_synthesis_ts": 1796987461.6442432
+    "last_run_ts": 1796988949.3915634,
+    "last_synthesis_ts": 1796988954.902108
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/kultura/c/ani-kornaj-ani-moravcik-rada-fpu-riaditela-nezvolila-fond-caka-nova-volba?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Kornaja zbavili poverenia.",
-      "pub": 1796902366,
-      "s": "SME",
-      "t": "Ani Kornaj, ani Moravčík. Rada FPU riaditeľa nezvolila, fond čaká nová voľba",
-      "ts": 1796902543.5651398,
-      "u": "c8e0104a622634e210c6"
-    },
-    {
-      "l": "https://www.sme.sk/domov/c/sas-trva-na-zruseni-trestneho-cinu-popierania-povojnoveho-usporiadania?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Vláda pristupuje ako k občanom druhej kategórie aj k slovenským občanom maďarskej národnosti, tvrdí Dostál.",
-      "pub": 1796902193,
-      "s": "SME",
-      "t": "SaS trvá na zrušení trestného činu popierania povojnového usporiadania",
-      "ts": 1796902543.5651445,
-      "u": "bc83b2a4bc08c50158ef"
-    },
-    {
-      "l": "https://www.sme.sk/closer/c/knihy-vianoce-2026-darceky-pre-otcov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Od historickej literatúry faktu cez triler až po sci-fi.",
-      "pub": 1796901578,
-      "s": "SME",
-      "t": "Nevieš, čo darovať otcovi na Vianoce? Tipy na knihy, ktoré ho pod stromčekom potešia",
-      "ts": 1796902543.5651462,
-      "u": "ba99f977df85f5d5b975"
-    },
-    {
-      "l": "https://www.sme.sk/index/c/danovnici-poukazali-rodicom-a-neziskovym-organizaciam-takmer-195-milionov-eur?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Finančná správa spracovala viac ako 1,2 milióna vyhlásení daňovníkov.",
-      "pub": 1796901127,
-      "s": "SME",
-      "t": "Daňovníci poukázali rodičom a neziskovým organizáciám takmer 195 miliónov eur",
-      "ts": 1796902543.5651476,
-      "u": "327c90314f2a0863e16e"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/4Z1dwvp/rada-fondu-na-podporu-umenia-nezvolila-vo-stvrtok-noveho-riaditela/",
-      "p": "Správu budeme aktualizovať.",
-      "pub": 1796902033,
-      "s": "Aktuality",
-      "t": "Rada Fondu na podporu umenia nezvolila vo štvrtok nového riaditeľa",
-      "ts": 1796902543.5651488,
-      "u": "dfa8d13aeede3bb2fdbd"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/W5RNvG7/kokain-marihuana-zbrane-aj-hotovost-stvorici-muzov-zadrzanej-v-trnave-a-okrese-nove-zamky-hrozi-az-dozivotie/",
-      "p": "Policajti počas rozsiahlej akcie v Trnave a v okrese Nové Zámky zadržali štyroch mužov podozrivých z drogovej trestnej činnosti. Pri domových prehliadkach zaistili mimoriadne veľké množstvo kokaínu a marihuany, zbrane, vozidlá aj hotovosť",
-      "pub": 1796901831,
-      "s": "Aktuality",
-      "t": "Kokaín, marihuana, zbrane aj hotovosť: Štvorici mužov zadržanej v Trnave a okrese Nové Zámky hrozí až doživotie",
-      "ts": 1796902543.5651507,
-      "u": "46b9ea03bad84a49b6df"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/XUbXXbP/falosna-policajtka-a-bankar-pripravili-zenu-v-kosiciach-o-viac-ako-300-tisic-eur/",
-      "p": "Podvodníci presvedčili ženu v Košiciach, aby osobne navštívila bankové pobočky a previedla vyše 300-tisíc eur. Prípad už vyšetruje košická kriminálna polícia ako zločin podvodu, pričom ľuďom odporúča podobné telefonáty okamžite ukončiť.",
-      "pub": 1796901405,
-      "s": "Aktuality",
-      "t": "Falošná policajtka a bankár pripravili ženu v Košiciach o viac ako 300-tisíc eur",
-      "ts": 1796902543.5651522,
-      "u": "c66105764a8935af6e8f"
-    },
-    {
-      "l": "https://dennikn.sk/5902253/chceme-odtialto-prec-ake-je-spat-v-drevenej-chatrci-ked-netesni-piecka-a-kazdu-chvilu-vas-moze-zavalit-kopec/",
-      "p": "Na Levočské vrchy padla ďalšia tma a v obci Kolačkov sa zase nepohli ani o milimeter. Od noci, keď do tmy vyšľahli plamene a v nich zhoreli tri deti a štrnásť obydlí, ubehlo jedenásť dní. Opäť tu do ticha noci praskajú ohne. Sú dva a držia sa bezpečne v ohniskách. Jeden blčí pri ceste pred začiatkom",
-      "pub": 1796902361,
-      "s": "Denník N",
-      "t": "Chceme odtiaľto preč. Aké je spať v drevenej chatrči, keď netesní piecka a každú chvíľu vás môže zavaliť kopec",
-      "ts": 1796902543.5651546,
-      "u": "9be33d05c63ab6501140"
-    },
-    {
-      "l": "https://dennikn.sk/5902537/putinov-stret-s-realitou-na-fronte-postupujeme-rusi-a-ukrajinci-su-geneticky-jeden-narod/",
-      "p": "„Kedy sa skončí vojna?“ Takú otázku by podľa prieskumu Levadovho centra položil Vladimirovi Putinovi každý štvrtý Rus. Posledné štyri roky ich nič nezaujíma viac. Niektorí z opýtaných by sa podľa sociologického prieskumu rovno spýtali: Kedy prestanú naši muži umierať? A niektorí priamo žiadajú, aby ",
-      "pub": 1796901940,
-      "s": "Denník N",
-      "t": "Putinov stret s realitou: na fronte postupujeme. Rusi a Ukrajinci sú geneticky jeden národ",
-      "ts": 1796902543.5651634,
-      "u": "1ae8f67d4e69c0fbfe81"
-    },
-    {
-      "l": "https://dennikn.sk/5902444/vlada-tlaci-na-prezidenta-aby-im-asistoval-pri-ich-hre-s-trestnym-zakonom-varuje-pred-skodami-ktore-by-sama-sposobila/",
-      "p": "Mimoriadne rokovanie vlády, zvolané nečakane na štvrtkové ráno, prinieslo rozuzlenie vládnej predstavy o riešení problému s trestným činom prijímania nenáležitej výhody, pre ktoré sa zaužívalo označenie prikrmovanie. Koalícia s pomocou nezaradeného poslanca Jána Ferenčáka, ktorý je za tento čin tres",
-      "pub": 1796901226,
-      "s": "Denník N",
-      "t": "Vláda tlačí na prezidenta, aby jej asistoval pri hre s Trestným zákonom. Varuje pred škodami, ktoré by sama spôsobila",
-      "ts": 1796902543.565165,
-      "u": "d749bbf30a9ea040a6f9"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2095361-fond-na-podporu-umenia-zostava-bez-sefa-ani-jeden-z-kandidatov-radu-nepresvedcil?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Rada Fondu na podporu umenia (FPU) nezvolila vo štvrtok riaditeľa FPU.",
-      "pub": 1796902320,
-      "s": "Pravda",
-      "t": "Fond na podporu umenia zostáva bez šéfa, ani jeden z kandidátov radu nepresvedčil",
-      "ts": 1796902543.565166,
-      "u": "2f7b932d62b29b2d4ce0"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2095355-absolutny-nonsens-sas-kritizuje-vladnu-upravu-prikrmovania-ziada-zverejnit-stanovisko-eurokomisie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Opozičná SaS kritizuje vládou schválený návrh úpravy trestného činu takzvaného prikrmovania.",
-      "pub": 1796901873,
-      "s": "Pravda",
-      "t": "„Absolútny nonsens.“ SaS kritizuje vládnu úpravu „prikrmovania“, žiada zverejniť stanovisko eurokomisie",
-      "ts": 1796902543.565168,
-      "u": "e1cef61d8375ced97639"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/prezident-vymenoval-janu-hatalovu-za-po/1014408-clanok.html",
-      "p": "Hlava štátu zdôraznila význam NSS SR pri ochrane práv a slobôd občanov, predovšetkým vo vzťahu k orgánom verejnej moci.",
-      "pub": 1796901660,
-      "s": "Teraz.sk",
-      "t": "Prezident vymenoval Janu Hatalovú za podpredsedníčku NSS SR",
-      "ts": 1796902543.565169,
-      "u": "c1d544609ee8f9eed902"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/rada-fondu-na-podporu-umenia-nezvolila-v/1014410-clanok.html",
-      "p": "Voľba sa uskutočnila po ich verejnom vypočutí.",
-      "pub": 1796901600,
-      "s": "Teraz.sk",
-      "t": "Rada Fondu na podporu umenia nezvolila vo štvrtok riaditeľa FPU",
-      "ts": 1796902543.5651708,
-      "u": "191a4773e16620bc3304"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/sas-kritizuje-navrh-upravy-prikrmovani/1014406-clanok.html",
-      "p": "Vláda vo štvrtok na mimoriadnom rokovaní schválila návrh opätovne zaviesť trestný čin prijatia a poskytnutia nenáležitej výhody, no v užšie vymedzenej podobe, ako ho poznal Trestný zákon doteraz.",
-      "pub": 1796901180,
-      "s": "Teraz.sk",
-      "t": "SaS kritizuje návrh úpravy prikrmovania, žiada zverejniť stanovisko EK",
-      "ts": 1796902543.5651724,
-      "u": "9e627f1bb2c7e0734959"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/ferencak-nezucastnim-sa-na-hlasova/1014402-clanok.html",
-      "p": "Vláda vo štvrtok na mimoriadnom rokovaní odobrila návrh opätovne zaviesť trestný čin prijatia a poskytnutia nenáležitej výhody, no v užšie vymedzenej podobe.",
-      "pub": 1796900640,
-      "s": "Teraz.sk",
-      "t": "Ferenčák: Nezúčastním sa na hlasovaní o trestnom čine prikrmovania",
-      "ts": 1796902543.5651731,
-      "u": "ef05b58ddadaa02acecc"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/sas-trva-na-zruseni-trestneho-cinu/1014399-clanok.html",
-      "p": "Na tlačovej konferencii sa zúčastnili aj zástupcovia mimoparlamentnej strany Maďarské fórum, ktorá so SaS spolupracuje. Predseda Maďarského fóra Zsolt Simon trestný čin kritizoval.",
-      "pub": 1796900280,
-      "s": "Teraz.sk",
-      "t": "SaS trvá na zrušení trestného činu popierania povojnového usporiadania",
-      "ts": 1796902543.5651746,
-      "u": "4e1960f84c855e02729f"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR294bWlPM2tUVW9hZnlWcGN1SEV0US02a1o5Tjl0QXpBbjNNblVEMXZLM3RvZ0IyWEdPWGUxOE1SRXBLTWdjVkVWdTRudHV4MGZTWWlqMmRhN0g5WGdoRFRLeTJCU0VhWDZLVHpsZi1Ya29ZeDE4Q2Npcm91YkgxVEJocHdTb3VIMjBqS1BCeTNIa29qek5aU05hTVJmd3ZH?oc=5",
-      "p": "Vážna nehoda na Kysuciach. Ochromila dopravu na hlavnom ťahu tnlive.sk",
-      "pub": 1796900760,
-      "s": "TN Live",
-      "t": "Vážna nehoda na Kysuciach. Ochromila dopravu na hlavnom ťahu",
-      "ts": 1796902543.5651765,
-      "u": "5b35b8e5b7da2ab04a55"
-    },
-    {
-      "l": "https://www.noviny.sk/krimi/1297584-trnava-protidrogova-akcia-kokain-styria-obvineni-dozivotie",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Veľký zásah v Trnave: Polícia zaistila dve kilá kokaínu, štyrom mužom hrozí doživotie",
-      "ts": 1796902543.5651784,
-      "u": "6b24de911f0cc75346f8"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1298911-rusko-utok-estonsko-nato-vojenska-simulacia-narva-straty-2029",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Čo by sa stalo, keby Rusko napadlo Estónsko? Výsledky simulácie znepokojili",
-      "ts": 1796902543.5651798,
-      "u": "81bdd719348b97c129de"
-    },
-    {
-      "l": "https://www.noviny.sk/krimi/1298895-zena-v-kosiciach-naletela-falosnej-policajtke-a-bankarovi-prisla-o-vyse-300-tisic-eur",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Žena v Košiciach naletela falošnej policajtke a bankárovi. Prišla o vyše 300-tisíc eur",
-      "ts": 1796902543.5651813,
-      "u": "692dd0a95a15c4aa4d8c"
-    },
     {
       "l": "https://www.sme.sk/index/c/fico-chce-mat-z-elektrarni-masinu-na-peniaze-stat-vsak-na-odkup-akcii-nema-ani-rezervu-tvrdi-galek?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Cena za 17-percentný podiel môže byť v miliardách eur.",
@@ -5760,6 +5555,186 @@
       "t": "Stihne darček Vianoce? Tieto dátumy si zakrúžkujte",
       "ts": 1796987453.504672,
       "u": "941aaba7e224ec9cc15b"
+    },
+    {
+      "l": "https://www.sme.sk/kultura/c/vikendovy-vyber-preco-vianocne-hity-nestarnu-a-ovladaju-hitparady?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Pravidelná dávka víkendového čítania.",
+      "pub": 1796988829,
+      "s": "SME",
+      "t": "Víkendový výber: Prečo vianočné hity nestarnú a ovládajú hitparády",
+      "ts": 1796988949.3909907,
+      "u": "a74a050c303bf3f8b653"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/premier-fico-vyzval-generalneho-prokuratora-marosa-zilinku-na-odstupenie?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Fico označil jeho kritiku v súvislosti s novelou Trestného zákona za politicky motivovanú.",
+      "pub": 1796988623,
+      "s": "SME",
+      "t": "Premiér Fico vyzval generálneho prokurátora Maroša Žilinku na odstúpenie",
+      "ts": 1796988949.3909938,
+      "u": "631d0b1c48fe94951b78"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/demokraticky-kongresman-obvinil-sefa-fbi-z-utajenia-kybernetickeho-utoku?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Hackeri mali v novembri preniknúť do databázy kriminálnych informácií a získať aj citlivé dokumenty.",
+      "pub": 1796988460,
+      "s": "SME",
+      "t": "Demokratický kongresman obvinil šéfa FBI z utajenia kybernetického útoku",
+      "ts": 1796988949.390996,
+      "u": "ce5f1eaa3d5edb9186fe"
+    },
+    {
+      "l": "https://www.sme.sk/closer/c/sme-advent-zranene-medviedata-vevericky-ci-kuny-potrebuju-pomoc-ludi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Fungujú najmä vďaka darom.",
+      "pub": 1796988431,
+      "s": "SME",
+      "t": "SME Advent: Zranené medvieďatá, veveričky či kuny potrebujú pomoc ľudí",
+      "ts": 1796988949.390997,
+      "u": "4511d5c93e0508fe4746"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/P4yPs6N/robert-fico-vyzval-generalneho-prokuratora-marosa-zilinku-na-odstupenie/",
+      "p": "Robert Fico stupňuje tlak na generálneho prokurátora Maroša Žilinku a žiada jeho koniec vo funkcii. Obviňuje ho z ochrany bývalých špeciálnych prokurátorov.",
+      "pub": 1796988821,
+      "s": "Aktuality",
+      "t": "Robert Fico vyzval generálneho prokurátora Maroša Žilinku na odstúpenie",
+      "ts": 1796988949.3909984,
+      "u": "c130d8ca4f77b7d96ee1"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/FEiowAt/su-prechadzky-v-mrazoch-prospesne-pre-kosti-lekarka-z-ortopedie-to-vysvetluje/",
+      "p": "Chôdza po snehu zapája viac svalov a lepšie stabilizuje kĺby, no nízke teploty zároveň zvyšujú riziko stuhnutosti lýtok a stehien. Lekárka ortopédie vysvetľuje, ako z nej vyťažiť maximum pre zdravie kostí bez zbytočných zranení.",
+      "pub": 1796988614,
+      "s": "Aktuality",
+      "t": "Sú prechádzky v mrazoch prospešné pre kosti? Lekárka z ortopédie to vysvetľuje",
+      "ts": 1796988949.3909996,
+      "u": "16966fd5335ea71f5158"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/7deRDvW/bestia-takto-preniesol-reziser-peter-bebjak-na-platna-kin-kultovu-danovku/",
+      "p": "Je október 1990, len rok po Nežnej revolúcii, a mestom sa namiesto nádeje a optimizmu šíri strach. Obetí brutálnych vrážd pribúda, ale dôkazy, ktoré by políciu priviedli na stopu vraha, chýbajú. Necelé dva mesiace pred uvedením do kín producenti predstavili trailer k jednej z najznámejších kníh Domi",
+      "pub": 1796988594,
+      "s": "Aktuality",
+      "t": "BEŠTIA: Takto preniesol režisér Peter Bebjak na plátna kín kultovú dánovku",
+      "ts": 1796988949.391002,
+      "u": "fd2a3c7cde66ac5a8a4a"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/qeBb0Rr/slovensko-ziskalo-od-ek-zelenu-na-statnu-pomoc-energeticky-narocnym-firmam-v-hodnote-381-milionov-eur/",
+      "p": "Slovensko získa od EK zelenú na schému 381 miliónov eur pre firmy so vysokou spotrebou elektriny. Podpora má zmierniť ceny a predísť úteku výroby mimo EÚ.",
+      "pub": 1796988460,
+      "s": "Aktuality",
+      "t": "Slovensko získalo od EK zelenú na štátnu pomoc energeticky náročným firmám v hodnote 381 miliónov eur",
+      "ts": 1796988949.3910031,
+      "u": "0748d8c8e25afbe2db03"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/ZnRFFyL/vybuch-auta-v-centre-kyjeva-si-vyziadal-styri-obete-urady-vylucili-spojitost-s-ostrelovanim/",
+      "p": "V metropole Kyjev pri výbuchu auta zomreli najmenej štyria ľudia. Incident podľa starostu Klička nesúvisí s ostreľovaním a na mieste zasahujú zložky.",
+      "pub": 1796988321,
+      "s": "Aktuality",
+      "t": "Výbuch auta v centre Kyjeva si vyžiadal štyri obete, úrady vylúčili spojitosť s ostreľovaním",
+      "ts": 1796988949.3910046,
+      "u": "ace22e7b87553782cf95"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/tQXZw6e/policajti-obvinili-lekara-z-dunajskej-stredy-pre-prijimanie-uplatkov-akciu-nazvali-nepoucitelny/",
+      "p": "Lekár z Dunajskej Stredy mal podľa policajných zistení opakovane žiadať peniaze za recepty, PN aj prednostné termíny vyšetrení.",
+      "pub": 1796988017,
+      "s": "Aktuality",
+      "t": "Policajti obvinili lekára z Dunajskej Stredy pre prijímanie úplatkov. Akciu nazvali Nepoučiteľný",
+      "ts": 1796988949.3910058,
+      "u": "a11ce23de4de73633dc8"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/sqIcPuy/ked-sa-film-stane-modnou-muzou-hviezdy-duny-si-uzivaju-premierove-turne/",
+      "p": "Už pri predchádzajúcej Dune sa Zendaya v legendárnej robotickej kreácii Thierryho Muglera postarala o jeden z najdiskutovanejších módnych momentov roka 2024. Vizuálny svet režiséra Denisa Villeneuva fascinuje módnych návrhárov aj tentoraz. Hviezdne obsadenie filmu Duna: Časť tretia má za sebou sveto",
+      "pub": 1796987627,
+      "s": "Aktuality",
+      "t": "Keď sa film stane módnou múzou. Hviezdy Duny si užívajú premiérové turné",
+      "ts": 1796988949.391008,
+      "u": "721d360b735f21a677eb"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/190fnlc/zrazka-osobneho-auta-s-kamionom-pri-oscadnici-zastavila-dopravu-hasici-zasahovali-s-hydraulickym-naradim-a-cistili-vozovku/",
+      "p": "Zrážka osobného auta s kamiónom na ceste I/11A pri Oščadnici skončila zranením vodiča. Hasiči použili hydrauliku a premávka sa na čas úplne zastavila.",
+      "pub": 1796987527,
+      "s": "Aktuality",
+      "t": "Zrážka osobného auta s kamiónom pri Oščadnici zastavila dopravu. Hasiči zasahovali s hydraulickým náradím a čistili vozovku",
+      "ts": 1796988949.3910093,
+      "u": "316bc4e50d420c3609fd"
+    },
+    {
+      "l": "https://dennikn.sk/5904930/trumpov-svet-693-den-hodiny-vysluchov-ci-zmluva-so-saudskou-arabiou-co-chyba-vo-zverejnenych-epsteinovych-spisoch/",
+      "p": "Informácie v tomto texte zhŕňajú udalosti zo štvrtka 10. decembra. Z Epsteinových spisov chýbajú dva milióny dokumentov. Sú medzi nimi aj zhrnutia rozhovorov FBI s Epsteinovým osobným bankárom, dokumenty o prezidentovi Trumpovi Epsteinove spisy nie sú kompletné. Novinári denníka New York Times analy",
+      "pub": 1796988558,
+      "s": "Denník N",
+      "t": "Trumpov svet (693. deň): Hodiny výsluchov či zmluva so Saudskou Arábiou. Čo chýba vo zverejnených Epsteinových spisoch",
+      "ts": 1796988949.3910105,
+      "u": "1a87fe6c7b93fea662fd"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/inzercia/clanok/2096203-stihne-darcek-vianoce-tieto-datumy-si-zakruzkujte?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Vianoce sú o necelé dva týždne a doručovatelia zažívajú najrušnejšie obdobie roka.",
+      "pub": 1796988724,
+      "s": "Pravda",
+      "t": "Stihne darček Vianoce? Tieto dátumy si zakrúžkujte",
+      "ts": 1796988949.3910124,
+      "u": "25aa0859e8de0dc3bd55"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2096205-podvratne-ruske-operacie-na-severe-europy-norsko-povolava-do-boja-specialnu-jednotku?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Nórska vnútroštátna spravodajská služba (PST) vytvára špecializovanú jednotku na boj proti hrozbe sabotáží. K tomuto kroku pristupuje po pokusoch Ruska naverbovať nórskych občanov na vykonávanie podvratných činov, oznámila v piatok tajná služba.",
+      "pub": 1796988600,
+      "s": "Pravda",
+      "t": "Podvratné ruské operácie na severe Európy. Nórsko povoláva do boja špeciálnu jednotku",
+      "ts": 1796988949.3910136,
+      "u": "f64e9ec8511387be3f5f"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2096197-premier-vyzval-generalneho-prokuratora-marosa-zilinku-na-okamzite-odstupenie-z-funkcie-tu-je-dovod?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Predseda vlády SR Robert Fico (Smer-SD) vyzval generálneho prokurátora Maroša Žilinku, aby okamžite odstúpil zo svojej funkcie. Jeho kritiku postupu vlády a Národnej rady (NR) SR pri novelizácii Trestného zákona označil za politicky motivovanú a neprijateľnú. Premiér tak reagoval na Žilinkove výhrad",
+      "pub": 1796988388,
+      "s": "Pravda",
+      "t": "Premiér vyzval generálneho prokurátora Maroša Žilinku na okamžité odstúpenie z funkcie. Tu je dôvod",
+      "ts": 1796988949.3910155,
+      "u": "b0e36f41e505bbbd6340"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/kultura/clanok/2096185-zacinajuci-detektiv-musi-odhalit-brutalneho-serioveho-vraha-vysiel-trailer-na-novy-film-petra-bebjaka?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Po teaseri na novú kriminálku Beštia tvorcovia predstavili už aj plnohodnotný dvojminútový trailer.",
+      "pub": 1796988188,
+      "s": "Pravda",
+      "t": "Začínajúci detektív musí odhaliť brutálneho sériového vraha. Vyšiel trailer na nový film Petra Bebjaka",
+      "ts": 1796988949.3910167,
+      "u": "ef03407a2929912b1bca"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVZDbm5Na2o5amxZRnZpVHBnWnlmdFkwX2c3YmtQN3lxMlZlVjRnc1c5MkU2dzRvNmJaLXdTLXlyNW5mc2FlV1VXZ1FITTNScDh5RHVONjJ4bWotbWVIOFVjeERXdlhZNGU2U19vYVRZaS1VbUg1TDNDTzdIYzFKQ3JpY01xMV9FTkJQaFVldUw4eU1SMERQZUlLVmU0N3dtaVN3U2Y2blFOYURKUndsRHlTR0VnYXRW?oc=5",
+      "p": "Slováci vstúpili do domáceho turnaja vysokým triumfom. Országh má jasné ambície tnlive.sk",
+      "pub": 1796987700,
+      "s": "TN Live",
+      "t": "Slováci vstúpili do domáceho turnaja vysokým triumfom. Országh má jasné ambície",
+      "ts": 1796988949.3910177,
+      "u": "af7cc52f1af552a50ce8"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFNVNlBocElHR2xuT1FicVhBdV9HTjUwY1ZWbUNSREFpejZmbEpOUkk3RUVsZVRDemRvWFRVUGtpLXVBbU9nR3pJV3p0bkZQWTE5VmJUM0ZqOUI3VDdnaDFQZkJOQzh0dDBYbmR6b3g3VFgzN0NQb2ZTN2NqOUdDekFKcDhDLU5CT2xCUHM5V0tieDZKMzI2U3ZzOVlWSS1mY3piMlU1MXVLaVhFei0zQURBSmRtZklZR1hFRjJTdk1rQko3aDBVM2o3R3dCZVdBc3JMX0JUbw?oc=5",
+      "p": "VIDEO: Dvanásť sekúnd trápneho ticha. Zdá sa, že Putin v priamom prenose zabudol slová ruskej hymny tnlive.sk",
+      "pub": 1796986200,
+      "s": "TN Live",
+      "t": "VIDEO: Dvanásť sekúnd trápneho ticha. Zdá sa, že Putin v priamom prenose zabudol slová ruskej hymny",
+      "ts": 1796988949.3910189,
+      "u": "c0e39ff07f696a54d14a"
+    },
+    {
+      "l": "https://www.noviny.sk/zahranicie/1299422-putin-ruska-hymna-zabudol-slova-zive-vysielanie-televizie",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Putin chcel citovať ruskú hymnu, no zostal ticho. Televízie pasáž údajne vystrihli",
+      "ts": 1796988949.39102,
+      "u": "0bc550819e288283e5de"
     }
   ],
   "recent_alerts": [
@@ -8096,6 +8071,27 @@
       },
       "title": "Masívny únik taveného skla v Katarínskej Hute. Desať ton zalialo halu, hasiči bojujú s rizikom explózie",
       "ts": 1796987456.1739678
+    },
+    {
+      "links": [
+        "https://www.aktuality.sk/clanok/qeBb0Rr/slovensko-ziskalo-od-ek-zelenu-na-statnu-pomoc-energeticky-narocnym-firmam-v-hodnote-381-milionov-eur/"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Slovensko získalo významnú štátnu pomoc vo výške 381 miliónov eur pre energeticky náročné firmy.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "economy",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": false,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Slovensko získalo od EK zelenú na štátnu pomoc energeticky náročným firmám v hodnote 381 miliónov eur",
+      "ts": 1796988951.163018
     }
   ],
   "seen": {
@@ -8367,6 +8363,7 @@
     "072d5dc4bc2b4a432be5": 1796487049.2887747,
     "07342e35d454297ad7cf": 1796047851.81051,
     "0737d1f87b388945416a": 1796123455.6267366,
+    "0748d8c8e25afbe2db03": 1796988949.3910022,
     "0749aad6a17847289f12": 1796558139.871766,
     "07559ca2784371e0ee30": 1796324142.8746073,
     "0760a397d656c390b37c": 1796068540.8724904,
@@ -8551,6 +8548,7 @@
     "0bb669b3c49bea46926c": 1796735451.250581,
     "0bb78b7879f32546f6e9": 1796640954.9752378,
     "0bbae55aa52711ae3f0d": 1796469046.5723464,
+    "0bc550819e288283e5de": 1796988949.3910196,
     "0bc55ed2dc1efab28f6f": 1795893051.0229053,
     "0bcd2d45d60ec7a703d4": 1795926956.1287222,
     "0bd1055124a591341a7c": 1796476251.5297556,
@@ -8949,6 +8947,7 @@
     "168a3e96d363208ef2a9": 1796618147.827172,
     "168b54b0232eb43cf8fe": 1796358945.0025244,
     "168f50cd225ce2a3d6c8": 1796558139.8717856,
+    "16966fd5335ea71f5158": 1796988949.3909988,
     "16a7ee71a1748d8af7bf": 1796051459.6859431,
     "16ab2a265f2e439a2ccb": 1796576119.6807892,
     "16ac4780499a45427a15": 1795807255.4523432,
@@ -9097,6 +9096,7 @@
     "1a6d8e6c819643f4dfba": 1796623852.3980267,
     "1a86ca438b840c255ebe": 1795896653.677272,
     "1a8792858bcba7197caa": 1796193347.0153072,
+    "1a87fe6c7b93fea662fd": 1796988949.39101,
     "1a9092f0f756ce42d364": 1795857648.0073264,
     "1a90e5ca8bf99a6f9526": 1796891750.5412254,
     "1aa0a878b3c3ed382e07": 1796315749.4672549,
@@ -9510,6 +9510,7 @@
     "25932d35cc274ed92071": 1796768464.0600376,
     "259ccb745f35bde1bc59": 1796373342.582793,
     "259f9c6b55a8e50dd8f0": 1796117746.291574,
+    "25aa0859e8de0dc3bd55": 1796988949.3910112,
     "25abfec83410d304582d": 1796034947.689335,
     "25adf1801567679cafcf": 1796654144.8090913,
     "25ae0865063758e41d63": 1796193347.0153098,
@@ -9790,6 +9791,7 @@
     "2d549e8a1c83251dcc3b": 1796358945.0025032,
     "2d57394a7c00794980b4": 1796127052.8467832,
     "2d68d46ec1f77675c2e4": 1795985740.7103598,
+    "2d6a6ded34bdbc77959b": 1796988949.3910258,
     "2d6dc2a8cde6cb4a3231": 1796800253.661642,
     "2d76f3e7ee0793f4e4b2": 1795962954.1528947,
     "2d7b8f10ad04b6c5bbdd": 1796361052.3927495,
@@ -9935,6 +9937,7 @@
     "31623f8dd02b77bc19cd": 1795803614.6598334,
     "31639ef61d0b1eec2e23": 1796889355.7934144,
     "316b942f83b809ee93e4": 1796923264.1604238,
+    "316bc4e50d420c3609fd": 1796988949.3910086,
     "316db1e1e37920310802": 1796364656.8599439,
     "316dce0f4f94a1587ffb": 1795973740.8310745,
     "3170f09ce0f169b687f3": 1796415651.2309463,
@@ -10682,6 +10685,7 @@
     "450579a2cd8db5cad05f": 1796671464.2220507,
     "450598a70daa56f8acc7": 1796400655.8461258,
     "450ba0dbbb04b7fd725a": 1796147743.1881034,
+    "4511d5c93e0508fe4746": 1796988949.3909965,
     "4518f092b0daa48dccc5": 1795881339.3908136,
     "451a4d7357d9206ecb0c": 1796748951.138164,
     "451ecee951fbf371231c": 1796963747.0057452,
@@ -10749,6 +10753,7 @@
     "46ce63d635932101bc4c": 1796531740.7397625,
     "46dd7bbc3f7e96dccdb0": 1796291742.8406067,
     "46fba1988f3f4109c901": 1796110542.6192505,
+    "46ffb6d4fe76f5611e05": 1796988949.3910236,
     "47036f081c6bed794084": 1795939849.0784297,
     "47039557f273111f9d82": 1796105453.8970337,
     "470cd5d3a6fd141f194b": 1795786543.08164,
@@ -11440,6 +11445,7 @@
     "593dcd8875a4f9ec7b71": 1796201750.063017,
     "5940e014214b111020b8": 1796936148.4604173,
     "594388d8ca2d469fcf3a": 1796823357.7003434,
+    "594511b5670330aaf4b8": 1796988949.391021,
     "594e0218e2529e1dcc34": 1795965056.5843542,
     "595080ac2348eb7b866a": 1796820950.3089905,
     "59588c857dc4bf264e95": 1796112658.5471907,
@@ -11797,6 +11803,7 @@
     "6305ddabce9419a2c732": 1796402143.2933557,
     "631955e97e0a156a6d5c": 1795975849.2539363,
     "6319fdb2bdb5b8902855": 1796394944.466024,
+    "631d0b1c48fe94951b78": 1796988949.3909922,
     "6330a981e257b72afa53": 1796586940.8527575,
     "6331926dc42cc8e614a9": 1796284540.1805744,
     "6332c1f4d87c931fa7f0": 1796039759.3603055,
@@ -12298,6 +12305,7 @@
     "6fe55c00088cee3d3b42": 1796820950.308987,
     "6fec75d4bc2dcd539b07": 1796105453.8970504,
     "6ff2a3e1b9740bf412f0": 1796144148.6456857,
+    "6ff8349e03e7daaff9b6": 1796988949.3910286,
     "6ffcf65743cb23c368c1": 1795970145.312271,
     "7000df8db65b11e9b5b1": 1796312150.0571291,
     "7002e14366d2fd348174": 1796276146.739129,
@@ -12380,6 +12388,7 @@
     "7209a144acc32689bab4": 1796808942.5164828,
     "7215f573a9af79922762": 1796814658.3789952,
     "72179f24e84da4dda790": 1796645465.1139953,
+    "721d360b735f21a677eb": 1796988949.3910065,
     "7220e42df5d6d157f8ab": 1796733343.8790858,
     "7222b688d5f3d501ca0b": 1796119856.2679524,
     "722cc75a41403d01dd99": 1796630139.53759,
@@ -14190,6 +14199,7 @@
     "a115916b6a5341d220b8": 1795797348.562447,
     "a115f1bcb1436cfe8e54": 1796826949.6704764,
     "a11bf139f241d3bfc64c": 1796099768.0529113,
+    "a11ce23de4de73633dc8": 1796988949.391005,
     "a11d790ff3c2c8622ac4": 1796916947.8885126,
     "a123b5d15c42ad29418a": 1796547349.0369487,
     "a128e99e245ad237bbd8": 1796288152.2678223,
@@ -14418,6 +14428,7 @@
     "a740bd5df04b0fe69c5c": 1796126147.393726,
     "a74411e3d072ea728fd2": 1795786543.081631,
     "a7488d8d5ab6b2346d7f": 1796623852.3980162,
+    "a74a050c303bf3f8b653": 1796988949.390987,
     "a74baf18851e88d41042": 1796310656.1526966,
     "a74e39d6f074857c031e": 1796384147.7947483,
     "a757a268feb10c55ad8e": 1795875653.3783026,
@@ -14631,6 +14642,7 @@
     "acd3841de43d3b42d3d6": 1796544652.7415674,
     "acd68c7adc0e27eb5ad4": 1796618147.8271596,
     "acd73bb9be829773bcaa": 1796052948.498667,
+    "ace22e7b87553782cf95": 1796988949.3910036,
     "ace265bc0ee3b6c1ebe3": 1795890954.05022,
     "aceb51e774e1cb3743cd": 1795980946.44591,
     "acee18f1daadf9429526": 1796139351.3815324,
@@ -14739,6 +14751,7 @@
     "af56ef2ff4b833ef6768": 1795852545.7759564,
     "af5744c2f561750a615b": 1795846852.1742654,
     "af7643319e5881beb901": 1796759745.9571004,
+    "af7cc52f1af552a50ce8": 1796988949.3910172,
     "af876576ae5874ea6f98": 1795985740.7103496,
     "af88c15d5a645cae9aca": 1796750451.9739563,
     "af8a7f60c201a4d6acb4": 1796891750.5412118,
@@ -14790,6 +14803,7 @@
     "b0b6a696bd97fc59fdec": 1796109046.7667208,
     "b0c58e5010578bb4d1bc": 1795977341.104542,
     "b0d40053177af2248c4e": 1796910942.2387424,
+    "b0e36f41e505bbbd6340": 1796988949.3910143,
     "b0e90208b6af008432a7": 1796394944.466016,
     "b0f1970f0f5abf41a504": 1796298941.8887389,
     "b0ff9e8d560b5a53fcf8": 1796316947.0686164,
@@ -15186,6 +15200,7 @@
     "bc250438ab2444690f41": 1796910942.2387326,
     "bc28b21dc24a2e37fde0": 1796817343.9839718,
     "bc360c2d1498d263d072": 1796963747.0057366,
+    "bc3633e5e1e9b9e8fe6c": 1796988949.391027,
     "bc3dfa00a57248e1f0db": 1796544652.7415822,
     "bc4551f4de3e8c327e0a": 1796533847.1571298,
     "bc4f651bf61833dc0fe3": 1796639746.7949352,
@@ -15367,11 +15382,13 @@
     "c0bed15b95098c363ac0": 1796499343.6895003,
     "c0c0d9e00219b4d9cde6": 1796315749.4672608,
     "c0c2bc1a69c27225a52a": 1796976655.2565532,
+    "c0c9a1053b42f55bce44": 1796988949.3910313,
     "c0cca44eb7374d9bf124": 1796963747.0057545,
     "c0cf9c89a1598a695f58": 1796937660.2158642,
     "c0d5097f519e47bbcc0e": 1796288152.267824,
     "c0d614b4203a6e6e7479": 1796029851.804092,
     "c0de7361e52873fd0df7": 1795866942.8839374,
+    "c0e39ff07f696a54d14a": 1796988949.3910184,
     "c0e3bace880eee75fe68": 1796639746.7949605,
     "c0e99ceb12ab125f435d": 1796461863.3207612,
     "c0ea8882b62366715af0": 1796897449.6701384,
@@ -15389,6 +15406,7 @@
     "c11f372b8fa1ec9c7e2b": 1796334954.9033015,
     "c124c3687a9278955552": 1796728251.0729887,
     "c1280c2f778622df9886": 1796381748.8796275,
+    "c130d8ca4f77b7d96ee1": 1796988949.3909974,
     "c1359f59b7413389f440": 1795968650.4035778,
     "c135bf7a2b0ed099399f": 1795868480.9437404,
     "c1375ff079b22d009f89": 1795950648.961946,
@@ -15534,6 +15552,7 @@
     "c4ebd9fd584b02bd1866": 1796191845.3259022,
     "c4ee9c2086f30a6f8925": 1796400655.8461123,
     "c4f8c57bda843b26e965": 1796199058.78796,
+    "c4fc9105e0e7580f16c2": 1796988949.39103,
     "c4ff1cbaac58a8fa7f2f": 1796019056.7115047,
     "c502a6d19107d1384e8f": 1796720146.2157862,
     "c507cd9e0616d47a3eeb": 1795861264.2712536,
@@ -15874,6 +15893,7 @@
     "ce54fc2718da0c47bbcb": 1795961450.016986,
     "ce558c61e5fd736db94d": 1796537446.1361873,
     "ce5e0ca4388549e9758f": 1796458251.8435075,
+    "ce5f1eaa3d5edb9186fe": 1796988949.3909948,
     "ce7548ba10e1ee28b250": 1795845378.084815,
     "ce754c76b129cf8226c0": 1796963747.0057273,
     "ce7c92239ef51ecd8c2e": 1796135745.4511461,
@@ -17085,6 +17105,7 @@
     "eef9d5becf176237fdd0": 1796817343.983955,
     "eefcd51a38d8e7e4933e": 1795780556.7328866,
     "ef00bd05072101764a5f": 1796045749.731015,
+    "ef03407a2929912b1bca": 1796988949.3910162,
     "ef0500dffa6dc3e50ee6": 1796049349.8069425,
     "ef05b58ddadaa02acecc": 1796902543.565173,
     "ef085c95a67f772f1df1": 1796061340.4302063,
@@ -17339,6 +17360,7 @@
     "f641fad8aab1da30256e": 1796497850.337479,
     "f644fc2e408128613a6a": 1796294148.6372545,
     "f64bd14219bab4c72ad1": 1796406946.0764556,
+    "f64e9ec8511387be3f5f": 1796988949.391013,
     "f651f9b93dbbd7a8c807": 1796649060.0231671,
     "f6686d459840f070fc1d": 1796470546.375824,
     "f672d1edbf58f5871256": 1796037069.4598699,
@@ -17591,6 +17613,7 @@
     "fd141644cd7ef896c808": 1796830546.6664312,
     "fd18fde4b1b698c4a657": 1796768464.0600345,
     "fd2970bc21dee50ff663": 1795802148.2644775,
+    "fd2a3c7cde66ac5a8a4a": 1796988949.391,
     "fd34340b549a8dee05de": 1796833274.4450216,
     "fd4113ca1ac5e7b97c51": 1796574053.4035974,
     "fd48580a221919144686": 1795894548.9735231,
@@ -17696,122 +17719,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1796987453.5046227
+      "ts": 1796988949.390961
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/mma/clanok/nepravdive-informacie-pitva-zosnuleho-bojovnika-z-turnaja-gromda-priniesla-nove-zistenia-2026121009583272750",
-      "p": "Svet bojových športov zasiahla minulý piatok tragická udalosť na turnaji organizácie GROMDA 27 v poľskom meste Pionki. Počas zápasu v boxe bez rukavíc proti Jordymu Fambounovi skolaboval 38-ročný Janusz Magdon, ktorého sa napriek snahe zdravotníkov nepodarilo zachrániť. V súvislosti s jeho úmrtím sa",
-      "s": "Šport.sk",
-      "t": "Nepravdivé informácie? Pitva zosnulého bojovníka z turnaja GROMDA priniesla nové zistenia",
-      "ts": 1796902543.5651858,
-      "u": "efce8874d4e2313cf575"
-    },
-    {
-      "l": "https://sport.aktuality.sk/hokej/clanok/denis-godla-odmietol-zvolen-ceska-extraliga-2026121011255651745",
-      "p": "Slovenský hokejový brankár Denis Godla napokon neposilní HKM Zvolen. S účastníkom Tipsport ligy bol dohodnutý na mesačnej zmluve, no napokon v poslednej chvíli kývol na ponuku z českej extraligy.",
-      "s": "Šport.sk",
-      "t": "Všetko bolo dohodnuté, ale Godla napokon odmietol Zvolen: Dostal som životnú šancu",
-      "ts": 1796902543.5651882,
-      "u": "ecac85783e8face35213"
-    },
-    {
-      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/online-biatlon-dnes-annecy-sprint-zeny-live-kuzminova-remenova-2026121011193998133",
-      "p": "Svetový pohár v biatlone dnes pokračuje vo francúzskom Annecy šprintom žien na 7,5 km aj so Slovenkami. Naše farby budú reprezentovať Anastasia Kuzminová, Sára Pacerová a sestry Mária a Zuzana Remeňové. Sledujte ONLINE prenos z pretekov na ŠPORT.sk!",
-      "s": "Šport.sk",
-      "t": "ONLINE Biatlon - Slovenky dnes bojujú v šprinte žien na 7,5 km v Annecy",
-      "ts": 1796902543.5651896,
-      "u": "b0ace2006df0b0629ed4"
-    },
-    {
-      "l": "https://sport.aktuality.sk/hokej/clanok/hudacek-skalicky-spisska-nova-ves-reprezentacia-2026121011113002578",
-      "p": "Spišská Nová Ves bude od štvrtka 10. do soboty 12. decembra dejiskom 23. ročníka tradičného predvianočného hokejového turnaja aktuálne s názvom Vianočný Kaufland Cup.",
-      "s": "Šport.sk",
-      "t": "Hudáček potrebuje na zápas v Spišskej Novej Vsi 50 vstupeniek. Špeciálne to bude aj pre Skalického",
-      "ts": 1796902543.5651913,
-      "u": "d741cffe2ec984a281a0"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVZlWHV3RklPekxibzNyeEZ0SmdoZl9BYmZoR0UzRVg0alVCejRMdWRPSHhtbDBkeWhJWEY5cWpzdmtrYzVjYjlxUUwtUWlnV2hIdzAwVmJscE9scGRqbHdSZVppbDlnang1ajk2YnJqSmlpMXJMWDVGeGd3S3N4Mm9GeGlMUWVwY3BmZ2ZoVlNtcmktMDRSc3ZEbDZmRF9Pb0NnMFFB?oc=5",
-      "p": "Chcem sa vrátiť domov, vraví Tatar. Odíde zo Švajčiarska už počas tejto sezóny? Sportnet",
-      "s": "SPORTNET",
-      "t": "Chcem sa vrátiť domov, vraví Tatar. Odíde zo Švajčiarska už počas tejto sezóny?",
-      "ts": 1796902543.5651927,
-      "u": "8360004dd5fbeacbf4f2"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQk45Yk5sVFpqTEd5emp2OER2Q2tGZ0RRME16NVFYSFAzakppc0lzd2ZkQjRmUFdod1JQUV96S1VvSjlKa0FlV3VPS1BkaFFseEpNeE4xenBkM1Y0bndzRHBYVlYzZ0FJdUJGbWFMM195YWs3MmhHSl8zZlZrTklOUGtpcVhKT2otRExVNDB2RWxGYXIyYlZXa3Q4ellzdVE?oc=5",
-      "p": "Diskusia: ONLINE: MFK Zemplín Michalovce - ŠK Slovan Bratislava dnes, Niké liga LIVE (17. kolo) Sportnet",
-      "s": "SPORTNET",
-      "t": "Diskusia: ONLINE: MFK Zemplín Michalovce - ŠK Slovan Bratislava dnes, Niké liga LIVE (17. kolo)",
-      "ts": 1796902543.5651941,
-      "u": "e8496b4f3bafff3d4131"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbl93WENJUzY4QWtWM3pFR0tFS2h1QWFEUndJVG81ZlYtTk1NS202V2x3dG9WZ052VEE3bUhqdzhWRzBBMVItN0d0UkUzQUxOSDJVNEtIVW1VYUNHQU1PcXpkX0lyM2k4Y29BRVdmaGZyb3pFRXkwVHBZYjZpR1dXc3BTVGMzUGo0MENkcU1YQXpFWXpIRklncVZDYzg0bEdUbGtNRmk4OXJ2clJ5c0dmRA?oc=5",
-      "p": "Spišská Nová Ves hostí vianočný hokejový sviatok. Kde sledovať zápas Slovensko - Nórsko? Sportnet",
-      "s": "SPORTNET",
-      "t": "Spišská Nová Ves hostí vianočný hokejový sviatok. Kde sledovať zápas Slovensko - Nórsko?",
-      "ts": 1796902543.5651956,
-      "u": "57039022449d41f45554"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/godla-napokon-neposilni-zvolen-bude-ch/1014407-clanok.html",
-      "p": "Držiteľ bronzu z juniorských MS v roku 2015 pôsobil v zahraničí vo Fínsku a Česku.",
-      "s": "TERAZ.SK",
-      "t": "Godla napokon neposilní Zvolen, bude chytať v Česku",
-      "ts": 1796902543.5651968,
-      "u": "33992e3008d73da4b6a5"
-    },
     {
       "l": "https://sport.aktuality.sk/futbal/clanok/chce-sa-stat-prezidentom-fifa-ale-poriadok-nema-ani-doma-francuz-vynecha-zreb-ms-zien-2026121011513609943",
       "p": "Jeden zo súperov Gianniho Infantina vo voľbách na post prezidenta Medzinárodnej futbalovej federácie (FIFA) Francúz Philippe Diallo sa nezúčastní na piatkovom žrebe MS žien v Brazílii.",
@@ -19259,6 +19218,62 @@
       "t": "Slovan môže prísť do Skalice, obhajca vo štvrťfinále v Podbrezovej",
       "ts": 1796987453.5046852,
       "u": "9a3c835805ce234fb6c2"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/spartak-trnava-dostal-pokutu-za-zapas-v-msk-zilina-2026121111014523818",
+      "p": "Emócie zo šlágra 17. kola Niké ligy medzi MŠK Žilina a FC Spartak Trnava (1:1) mali dohru aj za zeleným stolom. Disciplinárna komisia Slovenského futbalového zväzu (DK SFZ) vo svojej najnovšej úradnej správe potrestala oba kluby – kým „andelom“ siahla na financie, „šošoni“ vyviazli s upozornením.",
+      "s": "Šport.sk",
+      "t": "Disciplinárka sa pozrela na šláger v Žiline. Spartak dostal pokutu, upozornenie pre domácich",
+      "ts": 1796988949.391023,
+      "u": "594511b5670330aaf4b8"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/josi-v-historickej-statistike-prekonal-charu-pred-nim-su-uz-len-traja-hraci-2026121111271640513",
+      "p": "Švajčiarsky obranca Roman Josi z Nashvillu Predators strelil v nočnom zápase NHL dva góly a pomohol tímu k víťazstvu 5:1 na ľade Vancouveru Canucks.",
+      "s": "Šport.sk",
+      "t": "Josi v historickej štatistike prekonal Cháru. Pred ním sú už len traja hráči",
+      "ts": 1796988949.3910246,
+      "u": "46ffb6d4fe76f5611e05"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/online-biatlon-dnes-annecy-sprint-muzi-slovensko-live-2026121111252236452",
+      "p": "Svetový pohár v biatlone dnes pokračuje vo francúzskom Annecy šprintom mužov na 10 km aj so Slovákmi. Naše farby budú reprezentovať Šimon Adamov, Jakub Borguľa a Martin Maťko. Sledujte ONLINE prenos z pretekov na ŠPORT.sk!",
+      "s": "Šport.sk",
+      "t": "ONLINE Biatlon - Slováci dnes bojujú v šprinte mužov na 10 km v Annecy",
+      "ts": 1796988949.3910263,
+      "u": "2d6a6ded34bdbc77959b"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/juraj-slafkovsky-montreal-canadiens-kritika-anaheim-nhl-2026121110082707703",
+      "p": "Dve vedenia v záverečnej tretine nestačili. Canadiens si dnes v noci pripísali už deviatu prehru z posledných desiatich zápasov NHL, hoci dvadsaťdvaročný Košičan opäť potvrdil rastúcu formu.",
+      "s": "Šport.sk",
+      "t": "Juraj Slafkovský po ďalšom kolapse Montrealu nešetril ani seba: Kopí sa to a nie je to dobré",
+      "ts": 1796988949.391028,
+      "u": "bc3633e5e1e9b9e8fe6c"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHRk1OQUxMVEdBbllILWt5VERMMGFvYWQwb09uejJtMEs5eC1UcDRFT2dLcUdVMDB1MmxQUTl1bEFlY3oydWxpT3MzZG9QMHZHYnVRbXZEVlNEcUNhMl9hTmdveHE2RlQ5R01rOUY1OWRJNzhkREctRg?oc=5",
+      "p": "Double double a víťazný kôš v závere. Young potiahol Wizards k tesnej výhre Sportnet",
+      "s": "SPORTNET",
+      "t": "Double double a víťazný kôš v závere. Young potiahol Wizards k tesnej výhre",
+      "ts": 1796988949.3910296,
+      "u": "6ff8349e03e7daaff9b6"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnE2RllCREI0UTZJVzh4Mjc4UmpkZ2NKTjdETTJ5M0Q4U0NCN016UTdVV2NObmRDekV2NFhGODFSU3ZHYW9helRoajE4Ykxad29PaFJfX2o5aGpRYVlJbXhPRVg1dUFNd3NwNXdPRlVLRlJYUDFxLTNWcWV5QUNxWFhjRzREV2VlaHhwVmxHcVJGUEFkNkZtOTEzRnRPR1hTRWc5ZjRtRWRudU9xTlhjQ3N5OHBkakw3?oc=5",
+      "p": "Slovenský tínedžer potopil anglického boháča. Úkaz, ktorý dovtedy nedal gól Sportnet",
+      "s": "SPORTNET",
+      "t": "Slovenský tínedžer potopil anglického boháča. Úkaz, ktorý dovtedy nedal gól",
+      "ts": 1796988949.3910306,
+      "u": "c4fc9105e0e7580f16c2"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVZZN1BCVDFSdDdPVFN5ejJfeUtDNDFaN0xnbE9NcUk2SWRPbDZKajBYY1EzSElBQUdYN2l0YjV4RHRfRjFVa3lmcng0WVB6ZzNxNHBZM3J2S3ZMVHBfWk43YzN4cVRVMldsTkZVcGRxNTlaZVJyOFFMeFZtLWRtRTRFbDVxX3lsc3FzMGxHellMU284dGlvYXRDYUFUTVFNR2p4djlVejRqb1ZXX09xOHpLX2dIZzdTU2ZR?oc=5",
+      "p": "Diskusia: Slovenský tínedžer potopil anglického boháča. Úkaz, ktorý dovtedy nedal gól Sportnet",
+      "s": "SPORTNET",
+      "t": "Diskusia: Slovenský tínedžer potopil anglického boháča. Úkaz, ktorý dovtedy nedal gól",
+      "ts": 1796988949.3910317,
+      "u": "c0c9a1053b42f55bce44"
     }
   ],
   "sport_source_status": {
@@ -19266,25 +19281,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1796987453.504643
+      "ts": 1796988949.3909795
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1796987453.504646
+      "ts": 1796988949.3909822
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1796987453.5046492
+      "ts": 1796988949.3909848
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1796987453.5046482
+      "ts": 1796988949.3909833
     }
   }
 }
