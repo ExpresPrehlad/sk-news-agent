@@ -1,26 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Británia viní Rusko z kyberútoku na energetiku, Burnham chce Putina konfrontovať",
-      "ts": 1797235916.9649026
-    },
-    {
-      "headline": "Srbsko po výbuchu továrne na výbušniny zvoláva krízový štáb a nevylučuje sabotáž",
-      "ts": 1797235916.9649026
-    },
-    {
-      "headline": "Škriniar sa opäť presadil, Fenerbahce pomohol gólom k dôležitému víťazstvu",
-      "ts": 1797235916.9649026
-    },
-    {
-      "headline": "Zmeny v príspevkoch na bábätko: Rodičia dostanú viac peňazí, no suma nebude rovnaká",
-      "ts": 1797235916.9649026
-    },
-    {
-      "headline": "Fabrika Foxconn v Nitre prekonala hrozbu konca a získala nové zákazky",
-      "ts": 1797235916.9649026
-    },
-    {
       "headline": "Jozef Čentéš nevylučuje opätovnú kandidatúru na generálneho prokurátora",
       "ts": 1797237425.470807
     },
@@ -195,150 +175,104 @@
     {
       "headline": "Libanon sa blíži k obžalobám za výbuch v prístave",
       "ts": 1797249365.7149208
+    },
+    {
+      "headline": "Slovan vyhral nad Dunajskou Stredou 3:0",
+      "ts": 1797251755.2493198
+    },
+    {
+      "headline": "Vietnam v rekordnom čase schválil výstavbu Trump Tower",
+      "ts": 1797251755.2493198
+    },
+    {
+      "headline": "Irán hlási tri horiace tankery v Hormuzskom prielive",
+      "ts": 1797251755.2493198
+    },
+    {
+      "headline": "Celosvetový výpadok sociálnych sietí Meta",
+      "ts": 1797251755.2493198
+    },
+    {
+      "headline": "Slovensko zaznamenalo októbrový rekord v ubytovaní",
+      "ts": 1797251755.2493198
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.1-flash-lite",
+    "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Kybernetický útok zasiahol ministerstvo dopravy",
+        "headline": "Slovan vyhral nad Dunajskou Stredou 3:0",
+        "links": [
+          [
+            "Denník N",
+            "https://dennikn.sk/5909303/hlavnou-postavou-bol-weiss-hoci-nehral-slovan-zachranil-ligu-a-mozny-titul/"
+          ]
+        ],
+        "perex": "Hlavnou postavou zápasu bol Weiss, hoci tentoraz nehral. Slovan takýmto výsledkom zachránil ligu a možný titul."
+      },
+      {
+        "headline": "Vietnam v rekordnom čase schválil výstavbu Trump Tower",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/v-hanoji-postavia-trumpovu-vezu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/JwRU72m/vietnam-v-rekordnom-case-schvalil-vystavbu-86-podlazneho-mrakodrapu-trump-tower-v-hanoji-za-920-milionov-dolarov/"
+          ]
+        ],
+        "perex": "V Hanoji postavia Trumpovu vežu za 920 miliónov dolárov. Rozhodnutie prišlo po nezvyčajne rýchlom posúdení projektu za jediný týždeň."
+      },
+      {
+        "headline": "Irán hlási tri horiace tankery v Hormuzskom prielive",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2097507-iran-hlasi-tri-horiace-tankery-v-hormuzskom-prielive?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Tri tankery v pondelok narazili na námorné míny v Hormuzskom prielive a začali horieť. Tvrdí to podľa polooficiálnej agentúry Tasním iránska armáda."
+      },
+      {
+        "headline": "Celosvetový výpadok sociálnych sietí Meta",
         "links": [
           [
             "Noviny.sk",
-            "https://www.noviny.sk/slovensko/1300673-kyberneticky-utok-ministerstvo-dopravy-bezpecnostne-zlozky"
+            "https://www.noviny.sk/zahranicie/1300510-meta-vypadok-facebook-instagram-whatsapp-celosvetovy"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/index/c/platformy-mety-mali-vypadok-narusil-sluzby-pouzivatelov-po-celom-svete?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ]
         ],
-        "perex": "Ministerstvo dopravy čelí kybernetickému útoku, pri ktorom mu pomáhajú bezpečnostné zložky. Incident nadväzuje na sériu bezpečnostných hrozieb, ktoré v posledných dňoch zasiahli viaceré štátne inštitúcie."
+        "perex": "Platformy Facebook, Instagram a WhatsApp zasiahol masívny výpadok. Problémy hlásili používatelia po celom svete vrátane Slovenska."
       },
       {
-        "headline": "Bratislava vydala stanovisko k mrakodrapu One Eurovea",
+        "headline": "Slovensko zaznamenalo októbrový rekord v ubytovaní",
         "links": [
           [
             "SME",
-            "https://www.sme.sk/bratislava/c/hlavne-mesto-vydalo-zavazne-stanovisko-k-planovanemu-mrakodrapu-one-eurovea?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.sme.sk/index/c/hotely-a-penziony-ubytovali-zaznamenali-najuspesnejsi-oktober?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/regiony/clanok/2097831-bratislava-je-o-krok-blizsie-k-novemu-mrakodrapu-vyrast-ma-do-vysky-207-metrov-stare-mesto-je-proti?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/ekonomika/clanok/2097571-slovensko-lame-rekordy-cudzinci-k-nam-prichadzaju-coraz-castejsie-ktore-regiony-ich-lakaju-najviac?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Hlavné mesto vydalo záväzné stanovisko k plánovanej výstavbe 207-metrového mrakodrapu One Eurovea. Proti projektu, ktorý má vyrásť na rohu Pribinovej a Košickej ulice, sa však stavia mestská časť Staré Mesto."
-      },
-      {
-        "headline": "Únia trestá Irán za útoky na chladiace systémy",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/K7sjsEz/europska-unia-uvalila-sankcie-na-iran-za-utoky-na-chladiace-systemy-v-europskych-supermarketoch/"
-          ]
-        ],
-        "perex": "Európska únia uvalila sankcie na Irán v súvislosti s jesennými útokmi na chladiace systémy v supermarketoch. Incidenty zasiahli viacero krajín a spôsobili finančné škody aj narušenie prevádzky vodných elektrární."
-      },
-      {
-        "headline": "Francúzska vláda ustála hlasovanie o nedôvere",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/vUOf2Lj/francuzska-vlada-premiera-sebastiena-lecornua-ustala-dalsi-pokus-o-vyslovenie-nedovery/"
-          ]
-        ],
-        "perex": "Kabinet premiéra Sébastiena Lecornua úspešne prekonal ďalší pokus o vyslovenie nedôvery v parlamente. Vládu nepriamo podržalo Národné združenie, ktoré sa chce vyhnúť rozpočtovej kríze pred Vianocami."
-      },
-      {
-        "headline": "Zima pred Vianocami ustupuje, teploty stúpnu",
-        "links": [
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2097683-zima-pred-vianocami-kapituluje-teploty-vyskocia-az-na-13-stupnov-potom-moze-prist-dalsi-zvrat?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ]
-        ],
-        "perex": "Po sérii mrazivých dní a sneženia prichádza na Slovensko výrazný zlom v počasí. Od západu preniká teplejší vzduch, ktorý prinesie odmäk a teploty až do 13 stupňov Celzia."
-      },
-      {
-        "headline": "Zomrela prvá riaditeľka Národnej transfúznej služby",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/J0PUWwD/slovensko-prislo-o-vyznamnu-zenu-vo-veku-80-rokov-zomrela-prva-riaditelka-narodnej-transfuznej-sluzby-dagmar-holomanova/"
-          ]
-        ],
-        "perex": "Vo veku 80 rokov odišla Dagmar Holomáňová, zakladateľská osobnosť slovenskej hematológie a transfúziológie. Položila základy modernej transfúznej služby na Slovensku a významne prispela k rozvoju transplantačnej medicíny."
-      },
-      {
-        "headline": "Libanon sa blíži k obžalobám za výbuch v prístave",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/libanon-sa-blizi-k-obzalobe-v-pripade-vybuchu-v-bejrutskom-pristave?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Libanonské súdnictvo pokročilo vo vyšetrovaní ničivej explózie v bejrútskom prístave. Sudca predvolal na výsluch 30 osôb vrátane bývalého premiéra, čo naznačuje blížiacu sa vlnu obžalôb."
+        "perex": "Hotely a penzióny zaznamenali najúspešnejší október v histórii. Cudzi návštevníci prichádzajú v čoraz väčšom počte a ubytovalo sa takmer 586-tisíc hostí."
       }
     ],
-    "ts": 1797249365.7149107
+    "ts": 1797251755.2493064
   },
   "meta": {
-    "last_collection_ts": 1797250254.6541631,
+    "last_collection_ts": 1797251748.9402814,
     "last_feed_error_ts": 1797225068.796375,
     "last_llm_error_ts": 1797228709.6995711,
-    "last_run_ts": 1797250255.4920478,
-    "last_synthesis_ts": 1797249365.714904
+    "last_run_ts": 1797251750.0307117,
+    "last_synthesis_ts": 1797251755.2493
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/komentare/c/toto-uz-je-prilis-aj-na-pellegriniho?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Kým poslankyňba Kleinert štrikuje, premiérovi Ficovi úplne vyšíva.",
-      "pub": 1797163101,
-      "s": "SME",
-      "t": "Toto už je príliš aj na Pellegriniho",
-      "ts": 1797164452.9689965,
-      "u": "8de120072f7ad70d0edc"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVkycHpwMmtSRENKZDNrbWFWVDNsSDNHcWx4TzBFdFNpT2xjTjcyR2UwVkM2TW4wRmo1cXd5N0FLVzdUTzR0YzdXSXV1YlpxNVV4Tmp3NlV5UFRlSHJSTUtqdGJjeE50YW5JZi1SRC1SRFpTOHNxNzd0WDFVdUxwcUlHaXExX2RZNk45UWdDLXFrRlI4eWNwRUx2WEVkOE1NYmYzRlZUZw?oc=5",
-      "p": "Annecy sa dočkalo domácej víťazky. V hromadnom štarte sa darilo aj Češke Sportnet",
-      "pub": 1797162973,
-      "s": "SME (GNews)",
-      "t": "Annecy sa dočkalo domácej víťazky. V hromadnom štarte sa darilo aj Češke",
-      "ts": 1797164452.969001,
-      "u": "55dbad7113811aa95528"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/svet/clanok/2097149-patrali-po-nom-stovky-ludi-nasadili-drony-aj-slony-pribeh-tigra-ktory-usiel-z-indickej-zoo-ma-rozuzlenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Osem dní sa ukrýval v hustom lesnom poraste, vyhýbal sa pasciam a unikal pátracím tímom. Indické úrady preňho zatvorili školy, obmedzili dopravu a do rozsiahlej operácie nasadili stovky ľudí, elitné bezpečnostné jednotky, drony s termokamerami aj špeciálne vycvičené slony. Dvanásťročného tigra, ktor",
-      "pub": 1797163919,
-      "s": "Pravda",
-      "t": "Pátrali po ňom stovky ľudí, nasadili drony aj slony. Príbeh tigra, ktorý ušiel z indickej zoo, má rozuzlenie",
-      "ts": 1797164452.9690032,
-      "u": "e053eeb9a80aaa1fcf6c"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2097201-erik-tomas-hlas-vlada-13-dochodky?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Zachovanie trinástych dôchodkov a oslobodenie matiek troch detí od dane z príjmov. Strana Hlas chce týmito požiadavkami podmieniť svoju účasť v budúcej vláde. Minister práce, sociálnych vecí a rodiny Erik Tomáš (Hlas) to uviedol v nedeľnej relácii Politika 24 televízie JOJ 24. Potvrdil tiež zámer st",
-      "pub": 1797163539,
-      "s": "Pravda",
-      "t": "Tomáš predstavil ďalšiu podmienku Hlasu pre vstup do vlády. Vo voľbách očakáva dvojciferný výsledok",
-      "ts": 1797164452.969005,
-      "u": "c8b695772faa481f30b9"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/poslanci-budu-v-roku-2027-zasadat-najm/1015126-clanok.html",
-      "p": "Poslanci sa majú prvýkrát v roku 2027 zísť 26. januára.",
-      "pub": 1797163320,
-      "s": "Teraz.sk",
-      "t": "Poslanci budú v roku 2027 zasadať najmenej 64 dní, na jeseň budú voľby",
-      "ts": 1797164452.9690063,
-      "u": "27081de5ed7fdd4eb0e5"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS253UW4yQzgtcWFhUjVhcFFRS3pQRThDOXI1SFlkVU1yNE5XZDZ2b3pfTzB6dnpRZE5IblNYdlZhcnpzdENsVkFCMDBTYkZtR3FOQWlJMms5UXVUWkRTN21VTWVlV1NBOWxyMVJpM0JGaldLcHZVQUhFRkxXaHhMVU5nRnd6WlBoZGlIb1lva2pMaDlpWW5SWWdNZUxNVGpPMndSVFlKNmJrOWJHTE9rTg?oc=5",
-      "p": "Ďalší Slovák si odbil debut v NHL. Nadšený útočník hovoril o splnenom sne tnlive.sk",
-      "pub": 1797162600,
-      "s": "TN Live",
-      "t": "Ďalší Slovák si odbil debut v NHL. Nadšený útočník hovoril o splnenom sne",
-      "ts": 1797164452.9690082,
-      "u": "d1815d90201bdadfc473"
-    },
     {
       "l": "https://www.sme.sk/svet/c/zahranicni-novinari-vyzvali-noveho-izraelskeho-premiera-aby-ich-pustil-do-gazy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Izrael zákaz oficiálne odôvodňuje bezpečnostnými dôvodmi.",
@@ -4064,6 +3998,78 @@
       "t": "Chlapec (13) obvinený z vraždy kuchára útočil už predtým. Obeťou bolo dievča",
       "ts": 1797250255.4915454,
       "u": "ec285d689b688211a2ae"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/platformy-mety-mali-vypadok-narusil-sluzby-pouzivatelov-po-celom-svete?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "O problémoch informovali tisíce ľudí v Španielsku, Británii, Indii či Austrálii.",
+      "pub": 1797250947,
+      "s": "SME",
+      "t": "Platformy Mety mali výpadok. Narušil služby používateľov po celom svete",
+      "ts": 1797251750.0301752,
+      "u": "e6d841b961d578598476"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/up-ocp-konkurz-nbs-klienti?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "NBS jej udelila na jar rekordnú pokutu vo výške 250-tisíc eur.",
+      "pub": 1797250837,
+      "s": "SME",
+      "t": "Z peňazí klientov lepili vlastné straty aj kampaň. Obchodník s cennými papiermi smeruje do konkurzu",
+      "ts": 1797251750.0301795,
+      "u": "b621c4593e7a71e7cfc9"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/ozbrojenci-zastrelili-v-pakistane-dvoch-zdravotnikov-pocas-ockovania-proti-detskej-obrne?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Očkovaciu kampaň v regióne znemožnili protesty policajtov.",
+      "pub": 1797250304,
+      "s": "SME",
+      "t": "Ozbrojenci zastrelili v Pakistane dvoch zdravotníkov počas očkovania proti detskej obrne",
+      "ts": 1797251750.030182,
+      "u": "9bbb265276f73c357ad1"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/2kNlbed/tomas-drucker-predstavil-platovy-automat-v-skolstve-hovori-o-historickom-okamihu/",
+      "p": "Platový automat by mal začať platiť od roku 2028.",
+      "pub": 1797250542,
+      "s": "Aktuality",
+      "t": "Tomáš Drucker predstavil platový automat v školstve, hovorí o historickom okamihu",
+      "ts": 1797251750.030184,
+      "u": "9c7294f1abe678bd06e5"
+    },
+    {
+      "l": "https://dennikn.sk/5902896/bez-nich-by-iwodzimu-nikdy-nedobyli-ako-navahovia-svojou-sifrou-pomohli-americanom-vyhrat-vojnu/",
+      "p": "Píše Daniel E. Slotnik. Článok pôvodne vyšiel v denníku New York Times. Začiatkom decembra v Albuquerque zomrel 101-ročný Thomas H. Begay, jeden z dvoch posledných žijúcich amerických vojakov, ktorí počas druhej svetovej vojny komunikovali šifrovaným kódom Navajo. Ten vznikol tak, že pôvodní obyvate",
+      "pub": 1797251122,
+      "s": "Denník N",
+      "t": "Bez nich by Iwodžimu nikdy nedobyli. Ako Navahovia svojou šifrou pomohli Američanom vyhrať vojnu (čítanie z NY Times)",
+      "ts": 1797251750.0301864,
+      "u": "bbbd5391eb0cd7c2f3ca"
+    },
+    {
+      "l": "https://dennikn.sk/5910011/sportovy-newsfilter-odpisovat-dvorskeho-by-bolo-hlupe-no-trpezlivost-s-nim-nebude-taka-ako-s-nemcom/",
+      "p": "Dobrý deň, v najnovšom Športovom newsfiltri sa dočítate: o šanciach a trpezlivosti s Daliborom Dvorským; o tom, že problémom futbalového Slovana nie je kvalita; o paralele medzi Športovcom roka a slovenskou spoločnosťou. Víťazom týždňa je Maroš Jedlička, porazenou slovenská hokejová reprezentácia. Š",
+      "pub": 1797250236,
+      "s": "Denník N",
+      "t": "Športový newsfilter: Odpisovať Dvorského by bolo hlúpe, no trpezlivosť s ním nebude taká ako s Nemcom",
+      "ts": 1797251750.0301883,
+      "u": "ea20075e5b15787b95f3"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2097871-zomrela-dagmar-holomanova-80-stala-pri-zrode-sluzby-ktora-dodnes-zachranuje-zivoty-na-slovensku?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Vo veku 80 rokov zomrela 8. decembra Dagmar Holomáňová, prvá riaditeľka Národnej transfúznej služby (NTS) SR.",
+      "pub": 1797250252,
+      "s": "Pravda",
+      "t": "Zomrela Dagmar Holomáňová (†80). Stála pri zrode služby, ktorá dodnes zachraňuje životy na Slovensku",
+      "ts": 1797251750.0301898,
+      "u": "658819c6b5b91e0bc557"
+    },
+    {
+      "l": "https://www.noviny.sk/zahranicie/1300683-eu-iran-sankcie-kyberutoky-supermarkety-chladiace-zariadenia",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "EÚ uvalila sankcie na Irán. Hackeri útočili na európske supermarkety",
+      "ts": 1797251750.030192,
+      "u": "4b945fe65f9186750d79"
     }
   ],
   "recent_alerts": [
@@ -7248,7 +7254,6 @@
     "101f6a4521b8956d7d04": 1796211343.1500258,
     "10264692935c3ff82035": 1797086143.398753,
     "10270d55d28f33776b57": 1797153653.9583282,
-    "1028c63b9c03493b9c33": 1796042150.1955678,
     "102af2a6b3329a0aab17": 1796044253.4631472,
     "102e54c76dc90b439ebc": 1797222953.3254936,
     "10337ad91450687780eb": 1797234941.603051,
@@ -7474,7 +7479,6 @@
     "166b508050365f5d195b": 1796404867.6094925,
     "16781562f87a23225bef": 1796290543.6628892,
     "167ec5bf3308b19f2b4b": 1796220670.876868,
-    "1684200682f9d965abb7": 1796042150.1955566,
     "1685ca146e9faffadc59": 1796800253.661622,
     "168a3e96d363208ef2a9": 1796618147.827172,
     "168b54b0232eb43cf8fe": 1796358945.0025244,
@@ -7644,6 +7648,7 @@
     "1acdb14ad5fe8c583e53": 1796309753.1947026,
     "1acf2c932b2d7084ad77": 1797145852.3794186,
     "1adcb538517470f5d847": 1796466944.0945885,
+    "1ae2668cb4942d0309ca": 1797251750.0301936,
     "1ae7465e60d18b2a644e": 1797088250.7382843,
     "1ae8f67d4e69c0fbfe81": 1796902543.5651608,
     "1aece0d77af795fcfba2": 1796823357.700313,
@@ -8300,7 +8305,6 @@
     "2c28f6906bc81202b740": 1796662542.9517379,
     "2c2c64aaa7a1d527fe85": 1796061340.4302118,
     "2c3769ea7150a3e4a9d6": 1796051459.6859107,
-    "2c4219c3e517ffc3ce37": 1796042150.195558,
     "2c4685bab772ec5be62e": 1796126147.3937185,
     "2c4d2c239a3610752f2c": 1796925347.2309623,
     "2c4f2be05abd4ab0995c": 1796656251.0655844,
@@ -9001,7 +9005,6 @@
     "3f7b92ddf7aeb3a222f4": 1796151347.0262911,
     "3f7bcfb2a5eb4337ebec": 1796451055.3050122,
     "3f87d9150cc6021659dc": 1796736065.8679817,
-    "3f889c527cc7b24f1e57": 1796042150.1955647,
     "3f8d19ba569dd7bf57f4": 1796990144.2053661,
     "3f912006ab0be7e92b4a": 1796154947.173422,
     "3fa4ced8814b03daf8ef": 1796892950.0002651,
@@ -9226,6 +9229,7 @@
     "454ce3b1352e8c94beaa": 1796044253.4631214,
     "455626a8b6cc002d1666": 1796186141.4183576,
     "455c2c2a92eace3eec4e": 1796045749.7310164,
+    "4561298dc27f2c9a1dce": 1797251750.0302045,
     "45613d983f65b6e070f4": 1796742659.3386135,
     "4567cbb1f89a528203e7": 1796456152.4927154,
     "457a31dbe2a9cd4fdc9f": 1796292655.4276278,
@@ -9445,6 +9449,7 @@
     "4b84a9d6472d7fc52ec7": 1796844058.3630593,
     "4b8afca91395cb24cd31": 1796290543.6628637,
     "4b8de38b59cd63634e4f": 1797053742.5300312,
+    "4b945fe65f9186750d79": 1797251750.0301907,
     "4b97bc40171d6effe0c0": 1796985210.8804457,
     "4ba01053b8c6068e53ac": 1796678459.5965593,
     "4ba6fff69557c61c3dd2": 1796678459.5965655,
@@ -9496,7 +9501,6 @@
     "4cf36f7f0ad4227f3226": 1796398541.85173,
     "4d0455297d80aa56130c": 1796816149.7642148,
     "4d06bc26c97fbf6e2bbf": 1796295342.5487623,
-    "4d09ecf0a62eb8df1ae8": 1796042150.195581,
     "4d0aa2fc223111cc7d9a": 1797237349.0514348,
     "4d165d07bc1ca93df051": 1796678459.5965686,
     "4d1d44049b68a3cf8b4f": 1796147743.1881127,
@@ -9789,7 +9793,6 @@
     "542323c2d2fb8fa5194a": 1796883053.7339466,
     "5430de99cc36ff3f7408": 1796531740.7397845,
     "543a7409c298b00d495e": 1796541052.0195336,
-    "543b698c7b24ddd881ec": 1796042150.1955779,
     "543effbe38a8e7fd36df": 1797155748.5919414,
     "543fa5f8cab3058e1e22": 1797089744.754435,
     "54400df4b7aefb9db81d": 1796744148.835483,
@@ -10335,7 +10338,6 @@
     "626cbaf68edb11ecd88c": 1796836850.8064935,
     "626e9642dfe908e4e8d3": 1797077462.047188,
     "627508fc05ceb082af54": 1796823357.7003229,
-    "62793ad0f579667f7593": 1796042150.1955595,
     "6279762f2425ab83ab52": 1796586940.852765,
     "62807ab423bb40d2e957": 1796546137.9017103,
     "62844df618bbb25c571d": 1796327746.167153,
@@ -10403,7 +10405,6 @@
     "6412e972145b4ec9d086": 1797095448.6855702,
     "641eec4308bd86c65d55": 1796110542.6192827,
     "64218f75406ed51cf4f1": 1796618147.827212,
-    "64232c857731c86266e3": 1796042150.1955755,
     "642ade1fc628eb167362": 1797063054.0946617,
     "642c55c8c3641a4bbb66": 1796369743.7985406,
     "64331e32ceb20d618f2a": 1797143749.550181,
@@ -10457,6 +10458,7 @@
     "6582dce6498732aec486": 1796055062.9509897,
     "65846f6e0472fe00ea7b": 1796221384.6521251,
     "65847f37efc083829e5b": 1796936148.4604118,
+    "658819c6b5b91e0bc557": 1797251750.030189,
     "65896716098641964453": 1796659856.2756455,
     "658c7f29e1705f58c040": 1796748951.1381476,
     "659677f9139850b75528": 1796158550.3676813,
@@ -10567,7 +10569,6 @@
     "68665fb4086bb82851b2": 1796644548.349748,
     "6868d3e6664c898088d0": 1796541052.0195465,
     "686caa49ace08849177a": 1796218545.5903692,
-    "686db131e60898ba97da": 1796042150.1955416,
     "686f9b18151f57b86547": 1796554543.7041342,
     "687f5342f19bced5c6f1": 1796272554.126534,
     "6882bd2746f1fff55c9a": 1796731851.6051986,
@@ -11015,7 +11016,6 @@
     "73d7e164e2bbfe867ddd": 1796883053.7339218,
     "73e132e1ea6a46866238": 1796897449.6701603,
     "73eda8df97cf50ae7d72": 1796621738.5351179,
-    "73f45790af0d796ff1d0": 1796042150.19555,
     "73f6849cac012ddd973a": 1796657741.8502629,
     "73f702e36b67e8e1bfb8": 1796322049.0647469,
     "73fa7f95b969d2a8a311": 1797018949.3562596,
@@ -11105,7 +11105,6 @@
     "7624e2401ef8c4fab33a": 1796246456.5517771,
     "7628f23f9d19a789fc19": 1796241351.1529517,
     "76290d894b9403a5be3c": 1796638247.8457947,
-    "762a122f6d5afabcc353": 1796042150.1955721,
     "762add77ec2a4afdde2e": 1796650551.6200051,
     "762e037dd3acfb4ed13d": 1796853344.3380406,
     "762f9834bddc3b9f8bee": 1797182466.4884567,
@@ -11370,7 +11369,6 @@
     "7d0a7e7952c64c78ef35": 1796726144.330241,
     "7d0b4746ba707b89dca1": 1796189741.3994458,
     "7d0c202ef5556d65fa72": 1796302543.6380148,
-    "7d1d7686e178e80cef05": 1796042150.1955514,
     "7d2556478ffe462d289e": 1797168050.068155,
     "7d290942a9a8fac5f707": 1796586940.8527493,
     "7d346c5e4181e79a31ef": 1796463348.779936,
@@ -12342,7 +12340,6 @@
     "9661849cb0698ac8aa8b": 1797016870.862235,
     "96618a5d577984c5aae0": 1797168050.068135,
     "9661e82c295ba26cfbf8": 1796826949.6704452,
-    "966ce9b0e43069801363": 1796042150.195562,
     "96708242cd4dc081c375": 1797191742.1987243,
     "967a1ad32926dc050ab8": 1796364656.859951,
     "967cfbeca68524df0210": 1796893852.0513456,
@@ -12544,6 +12541,7 @@
     "9bb427b35c0d720f9fe8": 1796891750.5412083,
     "9bb4f92499c2ac612ab7": 1797108952.5639362,
     "9bbafb9df74bd6b896c0": 1796186141.4183621,
+    "9bbb265276f73c357ad1": 1797251750.0301805,
     "9bbd5c25cc0a137767fc": 1796963747.005753,
     "9bbf43c847598b72839c": 1796618147.8271787,
     "9bc6ed2b0720777390d6": 1796662542.9517465,
@@ -12566,11 +12564,11 @@
     "9c2d2f276c8dd2315c78": 1796391344.8062367,
     "9c33a64cd043e1eceadc": 1796501448.4338064,
     "9c383d709b7d24194583": 1796299853.3534412,
-    "9c463b7de656b2a997ed": 1796042150.1955743,
     "9c511edb7806a82f0e36": 1796895349.6049087,
     "9c5235e85c0902e4c721": 1796135745.451116,
     "9c5e57680e5858cc70a9": 1796558139.8717747,
     "9c6d08dc5b6762eac0f6": 1796891750.5411863,
+    "9c7294f1abe678bd06e5": 1797251750.0301828,
     "9c75d162d74f08e3b547": 1797089744.7544382,
     "9c79aaecdeafaeef7150": 1796646946.7570972,
     "9c9be01fa2e9038d9810": 1796043341.4097328,
@@ -12715,7 +12713,6 @@
     "9fffd94a07a49f74d5b6": 1797060949.7819505,
     "a0029f89ffeda563a83c": 1796939760.1162105,
     "a00779548fcd16feb2ba": 1797178853.7039325,
-    "a00ce402b0dbc6d8394a": 1796042150.1955695,
     "a014190d7f964f0d72e8": 1797175252.2970736,
     "a015dcb63b6441d87174": 1796720146.2157836,
     "a01a27cff9faf858dd0b": 1796992552.5959003,
@@ -12838,7 +12835,6 @@
     "a3b1e7cf19d1f7ba0682": 1796454650.570266,
     "a3b7fcd99805009aaa36": 1796151347.0263073,
     "a3c1a8cd886c013d457f": 1796980253.8715408,
-    "a3c3c08dc246f689e4f2": 1796042150.1955535,
     "a3c63fe81684cabc37c6": 1797152141.7340152,
     "a3c7f8c59ccd06d8beaa": 1796385344.2120545,
     "a3d8314ff4dcde325f1c": 1796483462.107025,
@@ -12874,7 +12870,6 @@
     "a473f646c3beddea2804": 1797106854.5986235,
     "a493af1f346ba80196a9": 1796638247.8457918,
     "a49f01dbf3244f7849d9": 1796892950.0002692,
-    "a4a5a70c8db200a3fcd8": 1796042150.1955664,
     "a4a717a096710cc16df2": 1796833274.445017,
     "a4a7804d1a9a85a56de9": 1796744148.8354895,
     "a4acbb6f0f18189f4856": 1796985210.8804674,
@@ -13522,6 +13517,7 @@
     "b60b9dd61b50d4fd5811": 1796645465.1139927,
     "b616d6bcc44ffae4c54f": 1796563252.6407733,
     "b61cf162e9e0af2b5d3a": 1797011743.146656,
+    "b621c4593e7a71e7cfc9": 1797251750.0301776,
     "b62cbc3a065255519f3c": 1796225761.8955085,
     "b62fc56d35ddf0b5825e": 1796729748.2053392,
     "b645520172553f6d7a65": 1796114142.9924502,
@@ -13641,7 +13637,6 @@
     "b92544628c0d0c17ad56": 1796384147.7947414,
     "b927d56ee1ec8ac547cc": 1796790949.3179188,
     "b92c2b34d4c676cf80fe": 1796833274.4450114,
-    "b93cf9eff38104ccd335": 1796042150.1955466,
     "b946efa977cf7637ba28": 1796295342.5487752,
     "b94ec27d18df9e28b420": 1797015347.9633844,
     "b94f9ca0bce7ce09b3b5": 1796272554.126543,
@@ -13737,6 +13732,7 @@
     "bbb0e9c5e0531ee99092": 1796412053.2558107,
     "bbb84cdb5de92a8010ab": 1796704544.5728443,
     "bbba5d4b184003e0d1f0": 1796494253.698983,
+    "bbbd5391eb0cd7c2f3ca": 1797251750.030185,
     "bbe1b06a88db080c6104": 1797155748.591951,
     "bbe7031760ab77e0a954": 1797244549.7706583,
     "bbe95260fc80e4830b21": 1796358945.0025084,
@@ -13942,6 +13938,7 @@
     "c0f5ea20b9afb5017737": 1796124955.8882873,
     "c0f8e94d61a87e80a207": 1796666146.283,
     "c0ff4a64774a237058bb": 1796741755.164112,
+    "c101a61d51918bce557e": 1797251750.0301964,
     "c101eb3595ca96a2b27d": 1797225068.796392,
     "c10be1773017e730dd73": 1796541052.0195277,
     "c10f7c559b5726a4dc79": 1796898951.4659824,
@@ -14135,7 +14132,6 @@
     "c5b1ac7df613d62fc900": 1796895349.6049337,
     "c5b4b974814e2f04424a": 1796618147.8271382,
     "c5c3529cff0bc5495edd": 1796276146.7391372,
-    "c5c4e2ee2434c7adc897": 1796042150.1955545,
     "c5d3031c357d3ab01fed": 1797228655.2580454,
     "c5e2b61974934f14e7b1": 1797168050.0681512,
     "c5e4023c5d77c924b14b": 1796322049.0647614,
@@ -14888,7 +14884,6 @@
     "da01673854547dd305ca": 1796738150.8022394,
     "da0784551696f7325e91": 1796742659.3386252,
     "da0fc2002be20ecacab7": 1796976655.2565367,
-    "da11cfb16d895d1fba0d": 1796042150.1955605,
     "da1f50ae8e2a44e6e25c": 1796248554.150193,
     "da2998ec8ef2d8ffcdcd": 1796050543.8638334,
     "da3986e192e5e7918b95": 1796387741.7407088,
@@ -15364,6 +15359,7 @@
     "e6cd43987f32ab65e8bc": 1797245747.9075844,
     "e6cdf366f7828f148ba8": 1796741755.1641314,
     "e6d7048eabf82f99dad3": 1796937660.2158685,
+    "e6d841b961d578598476": 1797251750.0301428,
     "e6db979c94d15d2a6568": 1796145651.7598112,
     "e6e58a6ba590547acf74": 1796590541.153368,
     "e6fe19828a9e274b655e": 1796404867.6094759,
@@ -15450,7 +15446,6 @@
     "e91d4ce3451e04963700": 1796704544.5728455,
     "e92271e80c6c64abb2de": 1796831740.5133893,
     "e9299c4789b52964eb83": 1796046944.9864457,
-    "e929ed49fe42cb038acc": 1796042150.1955795,
     "e92c2239279daa729d4a": 1796722547.3807738,
     "e931b43915122835c7f6": 1797152141.7340188,
     "e93aaa121569e334654c": 1796620252.9361508,
@@ -15484,7 +15479,9 @@
     "ea06dde28177293c50eb": 1796818252.1121736,
     "ea074cbe3ecc9412b7ab": 1796291742.8406124,
     "ea0a58f53fb0f7679362": 1796630139.5376043,
+    "ea0dc45a95545bd604c4": 1797251750.0301986,
     "ea0f81636c1be7478caf": 1796370956.2254584,
+    "ea20075e5b15787b95f3": 1797251750.030187,
     "ea2329b416bb72a726f7": 1797177354.4794028,
     "ea2cbc366dd869801ef9": 1796223349.1078656,
     "ea322506c8a25f7db4a8": 1796227853.2174745,
@@ -15805,6 +15802,7 @@
     "f240068d84f9a477b9c6": 1796669749.9255545,
     "f251a9323f6669d05375": 1796731851.6052082,
     "f25207ac4e779ee13acf": 1796322049.0647683,
+    "f256b6ff45e5364af622": 1797251750.0302,
     "f26b5d42038a376a4ec6": 1796121348.068142,
     "f26b7ee963d27eb9ebce": 1797140144.8665423,
     "f27027a9396638b1aa82": 1796075752.0013824,
@@ -16053,7 +16051,6 @@
     "f8eac0a1cc91d9575c22": 1797189651.688954,
     "f8ed8ef9dbb6767ffda4": 1796632541.1830802,
     "f8ee15f722fb594eef79": 1797155748.5919662,
-    "f8f4bb1eda2dec807e4e": 1796042150.1955636,
     "f901599a614473e5b17c": 1796978145.0874813,
     "f909ddc6416389c088da": 1796128540.2632616,
     "f90fe0c8fe304bf9b530": 1796723742.358716,
@@ -16109,7 +16106,6 @@
     "fa3c25c49fadcadc0577": 1796664050.3726623,
     "fa3d616053b5b735aa77": 1796235653.685296,
     "fa4128216583fc62922d": 1796302543.6380289,
-    "fa49035568daf5ce43d7": 1796042150.195577,
     "fa4c19fe69681802b4a1": 1796979346.9703846,
     "fa55379e0674677fd52d": 1796445345.888537,
     "fa577ad43969c5ab9ae8": 1797249349.6913402,
@@ -16265,7 +16261,6 @@
     "febfff95b38857ddcc01": 1796963747.0057065,
     "fec0b0bb3f1c44d32c32": 1796914550.665353,
     "fec26c54c7baf5e1825c": 1796111747.0030534,
-    "fecba98ef272f6e374ef": 1796042150.195582,
     "fed2f5d0d79b6103a101": 1796678459.5965707,
     "fee552bba23420247056": 1796297751.6364467,
     "feee4e2ffb7434c78c69": 1796805342.3851616,
@@ -16311,122 +16306,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1797250255.4915004
+      "ts": 1797251750.0301166
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/hokej/clanok/online-slovan-bratislava-zilina-tipsport-liga-live-2026121312151794514",
-      "p": "V dohrávke 18. kola hokejovej Tipsport ligy dnes hostí Slovan Bratislava Vlkov zo Žiliny. „Belasím“ sa momentálne darí, ťahajú sedemzápasovú víťaznú šnúru, v poslednom kole zvíťazili na ľade Zvolena 4:2. Žilinčania vyhrali päť duelov po sebe, no naposledy nestačili doma na Nitru a prehrali 1:3.",
-      "s": "Šport.sk",
-      "t": "ONLINE HC Slovan Bratislava - Vlci Žilina / Tipsport liga",
-      "ts": 1797164452.9690113,
-      "u": "38fb89800933852ebb7f"
-    },
-    {
-      "l": "https://sport.aktuality.sk/sport-extra/clanok/video-mane-stavia-v-rodnom-meste-imperium-za-desiatky-milionov-2026120913593044321",
-      "p": "Senegalský útočník Sadio Mané opäť dokazuje, že jeho srdce bije pre rodný kraj. V dedine Bambali rozbieha vlastný agropriemyselný kolos SM10 Agro za 20,5 milióna dolárov, ktorý má dať prácu tisíckam ľudí a zmeniť tvár celého regiónu Casamance.",
-      "s": "Šport.sk",
-      "t": "VIDEO Z trávnikov do sadov. Sadio Mané stavia v rodnej dedine impérium, prácu dá tisíckam ľudí",
-      "ts": 1797164452.969013,
-      "u": "199f885b59b6981c53f0"
-    },
-    {
-      "l": "https://sport.aktuality.sk/mma/clanok/doslova-ho-uspal-reakcie-bojovnikov-na-tvrde-ko-v-zapase-alex-pereira-vs-sergei-pavlovich-na-ufc-335-2026121305041949305",
-      "p": "Na UFC 335 v Las Vegas išli proti sebe v hlavnom predzápase v súboji ťažkej váhy bývalý šampión strednej a polťažkej váhy Alex Pereira a ruský knokautér Sergei Pavlovich. „Poatan“ sa po neúspešnom debute v ťažkej váhe proti Cirylovi Ganeovi snažil o prvú výhru v divízii a posun bližšie k titulu, zat",
-      "s": "Šport.sk",
-      "t": "Doslova ho uspal! Reakcie bojovníkov na tvrdé KO v zápase Alex Pereira vs Sergei Pavlovich na UFC 335",
-      "ts": 1797164452.969015,
-      "u": "f6ad6da7a5fbb74da7b7"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/online-arsenal-bournemouth-premier-league-live-2026121311562237384",
-      "p": "Líder Premier League Arsenal v posledných týždňoch stratil tempo, no proti Bournemouthu, ktorému sa minulý týždeň skončila sedemzápasová ligová séria bez prehry, sa chce vrátiť na víťaznú vlnu.",
-      "s": "Šport.sk",
-      "t": "ONLINE Arsenal FC - AFC Bournemouth / Premier League",
-      "ts": 1797164452.9690163,
-      "u": "fb31b303587ef1c9be8a"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/odlozeny-zapas-jablonec-bohemians-vyhrievany-travnik-2026121311263498096",
-      "p": "Nepriaznivé zimné počasie opäť zasiahlo do futbalového programu v strednej Európe. Nedeľňajší duel 18. kola českej Chance Ligy medzi FK Jablonec a Bohemians Praha 1905 sa pre extrémne sneženie neuskutoční.",
-      "s": "Šport.sk",
-      "t": "VIDEO Človek mieni, príroda mení. Na toto nepomôže ani vyhrievaný trávnik, duel v Česku museli odložiť",
-      "ts": 1797164452.9690173,
-      "u": "6353a3b9d72445fe46e1"
-    },
-    {
-      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/jeanmonnotova-vyhrala-preteky-s-hromadnym-startom-2026121311561726689",
-      "p": "Úvodné preteky s hromadným štartom žien v rámci Svetového pohára v biatlone vo francúzskom stredisku Annecy Le Grand-Bornand ovládla pred domácim publikom Lou Jeanmonnotová. Na stupňoch víťazov ju doplnili obhajkyňa vlaňajšieho triumfu Nórka Maren Kirkeeideová a Švajčiarka Amy Basergaová.",
-      "s": "Šport.sk",
-      "t": "Domáca kráľovná v Annecy. Jeanmonnotová suverénne ovládla preteky s hromadným štartom",
-      "ts": 1797164452.9690185,
-      "u": "6c754d1d036fce7b854b"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFQySmZ5UlROWUtoemktbWV2aXNMWEtnS1FOOXFWZmI3VmpXVlA3QVZLTVlDZ3pQRUZDaDIxYTBJRmpUSFNJZE0weDZoeTI3YjVmbDl6ZFJuUXZGQjR6S04yUFZVSDMxaUU4czJtc1oxUlVlNjlkanhhbXNrWEIwUG5DcmdGeWtjaFVLWER0cEk4dw?oc=5",
-      "p": "VIDEO: Líder z Philadelphie vysoko prehral. Giannis potiahol Miami proti Knicks Sportnet",
-      "s": "SPORTNET",
-      "t": "VIDEO: Líder z Philadelphie vysoko prehral. Giannis potiahol Miami proti Knicks",
-      "ts": 1797164452.9690194,
-      "u": "0933d97134206d1acf68"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/francuzka-jeanmonnotova-triumfovala-v/1015128-clanok.html",
-      "p": "Dobré podmienky na štarte sa pretavili do toho, že väčšina biatlonistiek bola na úvodnej položke bezchybná a do boja o víťazstvo mohla prehovoriť veľká skupinka.",
-      "s": "TERAZ.SK",
-      "t": "Francúzka Jeanmonnotová triumfovala v pretekoch s hromadným štartom",
-      "ts": 1797164452.9690216,
-      "u": "796e23188208db5d0fa6"
-    },
     {
       "l": "https://sport.aktuality.sk/futbal/clanok/tatran-presov-preco-sa-s-predajom-neponahlaju-frantisek-olha-rozhovor-2026121311112798731",
       "p": "Okolo futbalového Tatrana Prešov sa v poslednom období znova vyrojilo viacero otázok a polemiky. Staronový šéf klubu reaguje. Tvrdí, že ponuka každého zo záujemcov je iná. Rýchly predaj klubu už podľa neho skúsili a k ničomu to neviedlo.",
@@ -17714,6 +17645,46 @@
       "t": "Liberec je prvý premožiteľ Slavie v sezóne, Fodrek: Zlaté tri body",
       "ts": 1797250255.4915533,
       "u": "ecf5bb24f69fa34a2799"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/francuzsky-klub-siahol-po-hrdinovi-majstrovstiev-sveta-vyfukol-flek-aj-znamemu-talianovi-2026121412315925710",
+      "p": "Futbalový tréner Walid Regragui, ktorý doviedol marockú reprezentáciu do semifinále majstrovstiev sveta v roku 2022, sa v pondelok stal novým kormidelníkom francúzskeho Stade Rennes. Päťdesiatjedenročný Maročan nahradil Francka Haiseho, ktorého vedenie klubu odvolalo koncom novembra.",
+      "s": "Šport.sk",
+      "t": "Francúzsky klub siahol po hrdinovi majstrovstiev sveta, vyfúkol flek aj známemu Talianovi",
+      "ts": 1797251750.0301957,
+      "u": "1ae2668cb4942d0309ca"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/manchester-city-odvolacie-konanie-financne-pravidla-2026121412242996189",
+      "p": "Anglický futbalový klub Manchester City začal v Londýne odvolacie konanie proti verdiktu nezávislej komisie, ktorá tento tím uznala za vinný zo závažných porušení finančných pravidiel Premier League.",
+      "s": "Šport.sk",
+      "t": "Manchester City bojuje o záchranu svojej budúcnosti. V Londýne sa začalo kľúčové odvolacie konanie",
+      "ts": 1797251750.0301976,
+      "u": "c101a61d51918bce557e"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1A0c0l5R2ZicHF4S1JQeWFjeG50QmNFMlNwNXZ2Q09mM2JDdDluaTZZZEhneFlzQ1hTODFKaGdhaUYtYjg5aEdydThSNDljQXByOC1FaWFqVGEzU0dVZU1xUlM1T3djWlF5cndHQXplTTU3MW1neU9zM20ya3gtN2tYb3ZsVEs4TlJLazVBa2JOMVk5LU9lM3hUTVZXcm1LelVF?oc=5",
+      "p": "Zlomená kosť a strach Shiffrinovej. Preteky na slávnej zjazdovke kosili favoritky Sportnet",
+      "s": "SPORTNET",
+      "t": "Zlomená kosť a strach Shiffrinovej. Preteky na slávnej zjazdovke kosili favoritky",
+      "ts": 1797251750.0301993,
+      "u": "ea0dc45a95545bd604c4"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWl3Qk9kVXZ6QjdRREF1WE1rTnVtVTFid0pSTExlbkl5TTJoS2FZVnZXNGlxMllrUHZoR3NGZTVsWWFxSDEzd2t3dmRtc0IxUlotVG5FOFFPV3lXY2MxczJVd3VpeU83dDFaRi11bzgyM2w4VFVOSU56NXdnTzh0VUcwa3I2V0xHT09uQXVTYjRwQTBqelE?oc=5",
+      "p": "Diskusia: Pre zranenie vynechal celú sezónu. Slovák ani po druhej tretine neveril, že hrá v NHL Sportnet",
+      "s": "SPORTNET",
+      "t": "Diskusia: Pre zranenie vynechal celú sezónu. Slovák ani po druhej tretine neveril, že hrá v NHL",
+      "ts": 1797251750.0302014,
+      "u": "f256b6ff45e5364af622"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/futbal-byvaly-trener-maroka-regragui/1015328-clanok.html",
+      "p": "Pre Regraguiho pôjde o prvé trénerské pôsobenie v európskom klubovom futbale.",
+      "s": "TERAZ.SK",
+      "t": "Bývalý tréner Maroka Regragui povedie Rennes",
+      "ts": 1797251750.0302052,
+      "u": "4561298dc27f2c9a1dce"
     }
   ],
   "sport_source_status": {
@@ -17721,25 +17692,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1797250255.491518
+      "ts": 1797251750.0301354
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1797250255.4915204
+      "ts": 1797251750.0301378
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1797250255.491523
+      "ts": 1797251750.0301402
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1797250255.491522
+      "ts": 1797251750.0301392
     }
   }
 }
