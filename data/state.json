@@ -250,10 +250,10 @@
     "ts": 1797418575.1759658
   },
   "meta": {
-    "last_collection_ts": 1797418543.9210286,
+    "last_collection_ts": 1797419455.075619,
     "last_feed_error_ts": 1797348987.624746,
     "last_llm_error_ts": 1797346629.3498523,
-    "last_run_ts": 1797418544.6040514,
+    "last_run_ts": 1797419455.3930454,
     "last_synthesis_ts": 1797418575.1759613
   },
   "recent": [
@@ -5233,6 +5233,51 @@
       "t": "Pellegrini prijal Žilinku v paláci: Prezidentovi tlmočil výhrady, funkcie sa nevzdá",
       "ts": 1797418544.6036584,
       "u": "e608773339ea2afcafb4"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/g8K5GHD/mozem-uradnikom-kupit-velky-stan-reaguje-samuel-migal-na-kritiku-platieb-za-luxusny-hotel/",
+      "p": "Úradníci MIRRI minuli v butikovom hoteli a reštaurácii tento rok cez 50-tisíc eur. Migaľ tam mal následne svoj volebný štáb.",
+      "pub": 1797419174,
+      "s": "Aktuality",
+      "t": "Môžem úradníkom kúpiť veľký stan, reaguje Samuel Migaľ na kritiku platieb za luxusný hotel",
+      "ts": 1797419455.3926113,
+      "u": "b66280c25e05d4051817"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/7kpVSlN/hladke-ako-nohy-babatka-odstrante-efekt-skrupiny-na-patach/",
+      "p": "Pocit napnutej pokožky, tvrdá zrohovatená koža a nepríjemné zachytávanie päty o posteľnú bielizeň sú jasným signálom, že chodidlá potrebujú regeneráciu.",
+      "pub": 1797418815,
+      "s": "Aktuality",
+      "t": "Hladké ako nohy bábätka: Odstráňte efekt „škrupiny“ na pätách",
+      "ts": 1797419455.3926144,
+      "u": "531f3c28f3fa28220434"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/HbHXyxn/pit-treba-menej-a-ked-tak-kvalitne-znamy-barman-vysvetluje-preco-chut-drinku-nedrzi-cukor-a-co-robime-pri-miesani-doma-zle/",
+      "p": "Slováci menia spôsob, akým chodia do barov. Namiesto veľkého množstva lacného alkoholu čoraz častejšie vyhľadávajú zážitok, dobré suroviny a nealkoholické kokteily, ktoré už dávno nie sú len pre šoférov.",
+      "pub": 1797418800,
+      "s": "Aktuality",
+      "t": "Piť treba menej, a keď tak kvalitne. Známy barman vysvetľuje, prečo chuť drinku nedrží cukor a čo robíme pri miešaní doma zle",
+      "ts": 1797419455.392616,
+      "u": "37d63f24449020baae0c"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2099365-kena-hroch-maso-antrax-jedlo-umrtie-obete?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Na pobreží Kene zomrelo najmenej päť ľudí vrátane 12-ročného dievčaťa po tom, čo zjedli mäso z uhynutého hrocha nakazeného antraxom, infekčným ochorením postihujúcim zvieratá. Ďalších 23 osôb bolo hospitalizovaných, napísala dnes agentúra AFP s odkazom na tamojších predstaviteľov okresu Kilifi.",
+      "pub": 1797419321,
+      "s": "Pravda",
+      "t": "Mäso z hrocha sa im stalo osudným. Zviera bolo nakazené antraxom, zomrelo päť osôb",
+      "ts": 1797419455.392617,
+      "u": "2ca68dbd73eb515e25b7"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2099381-finsko-reaguje-na-hrozbu-z-ruska-na-hraniciach-buduje-protidronovy-stit-za-miliony-eur?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Fínska pohraničná stráž v stredu oznámila, že na svojej východnej hranici s Ruskom a pozdĺž pobrežia nasadí systém na ochranu pred dronmi. Reaguje tak na zvýšený výskyt dronov v regióne v súvislosti s vojnou medzi Ruskom a Ukrajinou. TASR o tom informuje podľa správy agentúry AFP.",
+      "pub": 1797419236,
+      "s": "Pravda",
+      "t": "Fínsko reaguje na hrozbu z Ruska: Na hraniciach buduje protidronový štít za milióny eur",
+      "ts": 1797419455.3926182,
+      "u": "3bf96f4602cb35d79004"
     }
   ],
   "recent_alerts": [
@@ -7740,6 +7785,27 @@
       },
       "title": "Premiér Robert Fico nečakane zrušil rokovanie vlády",
       "ts": 1797414958.57974
+    },
+    {
+      "links": [
+        "https://www.pravda.sk/spravy/svet/clanok/2099381-finsko-reaguje-na-hrozbu-z-ruska-na-hraniciach-buduje-protidronovy-stit-za-miliony-eur?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Fínsko buduje na hraniciach s Ruskom protidronov½ štít ako reakciu na bezpečnostnú hrozbu v regióne.",
+      "signals": {
+        "direct_slovak_relevance": false,
+        "event_type": "security",
+        "geography": "europe",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": true,
+        "terrorism": false
+      },
+      "title": "Fínsko reaguje na hrozbu z Ruska: Na hraniciach buduje protidronov½ štít za milióny eur",
+      "ts": 1797419458.2552857
     }
   ],
   "seen": {
@@ -8332,7 +8398,6 @@
     "0feebb9a06130829e989": 1796381748.8796191,
     "0ff37fd14f505b8d025a": 1796666146.2830086,
     "0ff52eb7e44f6dba05af": 1796374546.6026764,
-    "10008663d695ad70b022": 1796209850.658207,
     "100e815d689227e9c05a": 1797323749.7244925,
     "1014cf136e5b1cc3614a": 1796445345.8885167,
     "101c8bdc7ed2b6656ba5": 1797170159.8949718,
@@ -8377,7 +8442,6 @@
     "11274fa4c53406bc44b6": 1796851252.6338944,
     "112e0ce97fa8daa8b074": 1796531740.7397716,
     "113249a71a602efb0908": 1796715344.1767795,
-    "113914aa31489fac8f5c": 1796209850.658196,
     "113d217b952fa336c558": 1796324142.8746123,
     "113fd401e2018ca07ac0": 1796992552.5959022,
     "1141b451a7b355489071": 1796978145.0874941,
@@ -8401,7 +8465,6 @@
     "11a41f7e20d859db5048": 1796939760.1161857,
     "11a753ae40ce664876f3": 1796414141.8893914,
     "11a7db332d441ec0ebec": 1796414141.8893945,
-    "11b19badbff0019738c7": 1796209850.6581984,
     "11bc14a41e01cce47b5c": 1796318453.7191486,
     "11c48161fa28620d39fe": 1796846151.6654897,
     "11c7cf69102bf7411292": 1797345354.1326036,
@@ -8544,7 +8607,6 @@
     "1587d4ec7c155c98d67e": 1796415651.2309442,
     "158bea4ab94005018776": 1796918150.8063428,
     "15a2c8e75b0a9235b3b2": 1796853344.3380527,
-    "15a82e44c9d8a8ad5959": 1796209850.658186,
     "15ac5f16fc82919a7cad": 1796210460.0659592,
     "15b1aaecd1a4d1a9cf45": 1796627447.484766,
     "15d239b25cb188392aba": 1796469046.5723433,
@@ -9001,7 +9063,6 @@
     "21ed11185427d9fe4ee0": 1796664050.3726716,
     "22082eccdae10a1d430f": 1796232050.7346342,
     "2208f15337e8a4c02ad1": 1796278248.9864676,
-    "220c17706ff2badcbf86": 1796209850.6581945,
     "2212b74a644689c294c9": 1796654144.8090804,
     "22157cf8242a1dedbffc": 1797239467.7259564,
     "221b85126fa2cc3a68f3": 1796576119.680788,
@@ -9402,6 +9463,7 @@
     "2c8d3cf7b8637570c48d": 1797397873.1681452,
     "2c95858611d98787b85e": 1796535342.4186764,
     "2ca492a61be21fd17fee": 1796531740.7397943,
+    "2ca68dbd73eb515e25b7": 1797419455.3926165,
     "2cae894930b3c9dc859c": 1797263749.6336713,
     "2cc55c01f498dabb3cc0": 1796284540.1805794,
     "2cc91ebb98b9b75bf4ea": 1796985210.880449,
@@ -9854,6 +9916,7 @@
     "37d34760ad7cabaea49e": 1796915457.8695815,
     "37d521cc77685f02ba16": 1797153653.9583304,
     "37d5ad776a997aa1bf54": 1797070264.723742,
+    "37d63f24449020baae0c": 1797419455.3926148,
     "37d830b56804aee73c31": 1796373342.5827785,
     "37d998ae43938d0f08d3": 1796812544.838711,
     "37dcc08def886fa48854": 1796738150.802241,
@@ -9901,7 +9964,6 @@
     "3933129b1a25ee2df79a": 1796730947.6193106,
     "394354d921f81c807010": 1796584855.8324773,
     "394d6719b93d3a8b3850": 1796308567.0699189,
-    "395e67d9fc7ff2250257": 1796209850.6581917,
     "396ab9b6a529f7953b60": 1796381748.8796291,
     "397526a12452ce976f6f": 1796312150.0571132,
     "398058f9afd2a19f9db9": 1796805342.3851535,
@@ -9991,6 +10053,7 @@
     "3bd80586fb2d4da91328": 1796715344.1767757,
     "3bee38bb2363ac5108e4": 1796558139.87177,
     "3bf4492b10d93253dd01": 1797355254.3441446,
+    "3bf96f4602cb35d79004": 1797419455.3926175,
     "3bffb9ca872f41d8e76e": 1797341754.0310884,
     "3c0f712ab2128e7f3f3c": 1796736944.380036,
     "3c1dc63030a80dd1e44c": 1796985210.8804626,
@@ -10131,7 +10194,6 @@
     "3fac3d1eef79b022b5ad": 1796637342.9774318,
     "3fba7ae733cf62008ecd": 1796501448.4337876,
     "3fbbb01482d187b25b79": 1796969456.6168187,
-    "3fc140ed303500028a2b": 1796209850.6582162,
     "3fc9eea47fa5f1ee4639": 1796581257.5409288,
     "3fcc5870476e61496ade": 1796834142.3496351,
     "3fccf7362beffbc8b3e0": 1797000949.7748797,
@@ -10175,7 +10237,6 @@
     "410ea82a40cf744a69e9": 1796324142.8745837,
     "412387e3734ea2f926f4": 1797136542.109533,
     "412d6f9900010b1b654f": 1796309753.1946986,
-    "41322d38b568145a4561": 1796209850.6582088,
     "413273148a91d71a62e2": 1796218545.5903602,
     "4137e34530f162baa07b": 1796981750.3551025,
     "4139e799fd399daa2300": 1796548855.4414704,
@@ -10854,7 +10915,6 @@
     "5284e4d0869aa516b065": 1796387741.7407424,
     "529f19dc2fa1f7cd0a70": 1796281855.5356135,
     "529ff3ab3a902fc84ae5": 1796303456.6423512,
-    "52aca73dd2e450a22251": 1796209850.6581793,
     "52b6be237c0696646a13": 1796886648.433058,
     "52b9a798bbb4cdbf1a4f": 1797330954.5361035,
     "52bafeb0375fe0913b7b": 1797321350.2421136,
@@ -10874,6 +10934,7 @@
     "5311d69211846a4d24ce": 1797155748.59198,
     "53167faaf7798d7d512d": 1797364548.557158,
     "531cfcfbed15a0f9568f": 1797184556.181165,
+    "531f3c28f3fa28220434": 1797419455.3926127,
     "531f676b98e185f769b5": 1796458251.8435059,
     "532492b9f78029cdb352": 1796746262.5207407,
     "532c9b5f44e2dccf2550": 1796888147.839061,
@@ -11141,7 +11202,6 @@
     "59bac9998583d996e4ac": 1797089744.754424,
     "59bca507fa5d7e6e4c81": 1796666146.2830136,
     "59bd0cff52f699bc2619": 1796490649.2541504,
-    "59bffd792630f322e14e": 1796209850.6582203,
     "59c6f6274eaa4aeab229": 1797136542.1095145,
     "59cb79ca96bf2cc5990d": 1797266144.9046612,
     "59ce03a1251e53a43fea": 1796276146.7391322,
@@ -11674,7 +11734,6 @@
     "67f021aafe65b592d559": 1796741755.1641438,
     "67f455ef3ad30afcb5f2": 1796422847.2605844,
     "67f7f42f784ff1c8f54d": 1797322258.846897,
-    "67f836eadc5247506bdb": 1796209850.6581929,
     "67fd195e071757bcd636": 1796373342.5827832,
     "6801b3544aeedec7302a": 1797316553.225947,
     "6804b91fc221b3059658": 1796910942.238745,
@@ -12104,7 +12163,6 @@
     "72b99da8d99c190ea206": 1796488544.1694918,
     "72be0cc7fefde97f5157": 1796888147.8390715,
     "72c60ed84cd04d358ab4": 1796452539.2819908,
-    "72c86a76db9f0ed3b4a2": 1796209850.6582246,
     "72d049de10d4f1fd21f6": 1797406555.6692255,
     "72d0572311e0c243141b": 1797052256.5476534,
     "72e26907c339909d1739": 1797373253.913066,
@@ -12566,7 +12624,6 @@
     "7efb867eafa0c55b2a6c": 1796296249.1464107,
     "7f01dd29cde478654fbb": 1797412251.3949358,
     "7f120af13fb1b9197a0c": 1796379051.6131234,
-    "7f169bb9a179c032e1a7": 1796209850.65819,
     "7f2273f8ce80586894b7": 1797320141.9686868,
     "7f2327d4af2dc6ac9688": 1796643345.2773135,
     "7f2780f478ce9efbb6f3": 1797245747.9075766,
@@ -12969,7 +13026,6 @@
     "89e15065da55b3b675c4": 1797348987.6247818,
     "89e5f63326094eebe538": 1797315050.397575,
     "89f5f7360204456b07d1": 1797237349.0514138,
-    "89f8c9a6cee6189c1eaf": 1796209850.6582053,
     "89fb8822b24f9a9c8aba": 1796310656.1526797,
     "8a02814ef91afbb7b137": 1796746262.5207613,
     "8a05a2d10d4c85c42d8e": 1796923264.1604204,
@@ -14185,7 +14241,6 @@
     "a9dc5b245ede1cee4d02": 1796397064.7751806,
     "a9e264f62d8116a1d134": 1796380540.8525958,
     "a9f0f09084fc7aaa37a0": 1796847657.373007,
-    "a9f73008415a385e1fb6": 1796209850.658214,
     "aa0a786bfcbb19c17ae5": 1796805342.3851507,
     "aa0e20eefbcb47bd01a8": 1796552451.4681227,
     "aa1efcbf93e7f2e3b547": 1796750451.9739308,
@@ -14612,10 +14667,8 @@
     "b57a7fb6f706bc3d4e0e": 1796384147.7947783,
     "b57c6a9fdcb10603ac9c": 1797088250.738273,
     "b57e666565884ec70e02": 1796398541.8517125,
-    "b588bfc3e79e8107e208": 1796209850.6582034,
     "b58e48a9d1145537edb5": 1797316553.22596,
     "b59311abe0034ceca410": 1797260145.6339045,
-    "b59a20baa2cdc655ad16": 1796209850.658213,
     "b59f06e17d1f324e455b": 1796936148.4604063,
     "b5a315f0ec10135ef59b": 1797088250.7382984,
     "b5a618db8833c4cf3fcf": 1796730947.6193378,
@@ -14643,6 +14696,7 @@
     "b637b0996b6329da87e8": 1797339343.6633222,
     "b6518bdd5ac7aff83e7b": 1796969456.6168146,
     "b6606378e5529bf77e05": 1797178853.7039518,
+    "b66280c25e05d4051817": 1797419455.3926063,
     "b666a2c109616829543e": 1796586940.8527665,
     "b678163b5062da8773a5": 1797226542.1069655,
     "b67847c2db1229d81c34": 1796662542.9517407,
@@ -14782,6 +14836,7 @@
     "b9e09733d80d0fea1337": 1796664050.3726828,
     "b9e64b9c0dfd8e27fa80": 1796764857.8928819,
     "b9eb3db1cf860e056f47": 1797011743.1466656,
+    "b9ebc8c333e82730ac29": 1797419455.392623,
     "b9f05c1746dc26aa609a": 1796566852.3907015,
     "b9f3cba9971b0222b2c0": 1797180950.4423501,
     "ba188744f39af39b7365": 1796666146.2830122,
@@ -15038,7 +15093,6 @@
     "c0a43804e2754fea81de": 1796805342.3851578,
     "c0a9e2841eb86d089227": 1796297751.636456,
     "c0ab40bba836b9bbd6b1": 1796565348.192392,
-    "c0afdb2479f3c5bdfa4b": 1796209850.658211,
     "c0b028796f9d14e326b9": 1797050148.4545126,
     "c0b4abd5fedaa4e2eddc": 1796967343.562002,
     "c0bed15b95098c363ac0": 1796499343.6895003,
@@ -15781,7 +15835,6 @@
     "d3c102e44eac10ec6f99": 1796707249.254261,
     "d3c15493707c078fc013": 1797415857.0924153,
     "d3c36c6d2c93f117b8cb": 1797321350.2421339,
-    "d3c9b7680cbd95a9b84a": 1796209850.6582003,
     "d3d30ec93a5332aea3d3": 1796920562.6263828,
     "d3d8bdc54346b15159aa": 1796821861.2490942,
     "d3d905c1419612997445": 1797093348.852004,
@@ -16190,7 +16243,6 @@
     "de4454cc6c86482980fd": 1796272554.126548,
     "de4c46a0177f679dcb72": 1797395746.425077,
     "de591dfd261f73f2cfe2": 1797283255.7038426,
-    "de5f8cc851f0a5145e37": 1796209850.6582224,
     "de65af1fcbdb2a2fc9c6": 1796550939.9289424,
     "de6cee8cce49a0b9ed8f": 1796739062.758258,
     "de6f9073b03c6ae30939": 1796790949.3178887,
@@ -16260,7 +16312,6 @@
     "e05b06a2d7fab489e69e": 1796891750.5412374,
     "e067f69421661cf22316": 1796926851.0847423,
     "e071721834e5e0c8049f": 1797108952.5639005,
-    "e07bee5cbdf220b533fa": 1796209850.658188,
     "e09438c5648fd374c418": 1796814658.3789804,
     "e09af84ca9849a721c68": 1796930453.5796814,
     "e0ab0e8546a13f4df030": 1797071745.3259506,
@@ -17216,6 +17267,7 @@
     "fa0660c40098a782d45b": 1796754060.666799,
     "fa12334a54558013c6aa": 1796581257.5409334,
     "fa26bb747904447bb3f8": 1797353750.0823834,
+    "fa2707320fe9a8b49d82": 1797419455.3926196,
     "fa27b6711555466b85eb": 1796991073.3968863,
     "fa2c21ef615b697860ad": 1796235653.6852794,
     "fa2de4b2c7b91023e3fc": 1796384147.7947571,
@@ -17436,55 +17488,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1797418544.603614
+      "ts": 1797419455.3925815
     }
   },
   "sport_recent": [
@@ -18999,6 +19051,22 @@
       "t": "Konfrenčná liga: Pred záverečným kolom zostáva niekoľko otáznikov",
       "ts": 1797418544.6036656,
       "u": "db95303d0d275f3518ed"
+    },
+    {
+      "l": "https://sport.aktuality.sk/sport-extra/clanok/szoboszlai-partnerka-tv2-ospravedlnenie-skandal-2026121515225572817",
+      "p": "Maďarská televízia TV2 sa dostala pod paľbu kritiky po odvysielaní reportáže o Borke Buzsikovej, partnerke futbalistu Dominika Szoboszlaia. Piatková relácia Aktív sa venovala jej vzhľadu po tehotenstve a rýchlemu návratu k postave spred pôrodu. Tvorcovia pritom naznačovali, že za jej premenou môžu b",
+      "s": "Šport.sk",
+      "t": "FOTO Reportáž o Szoboszlaiovej partnerke nezostala bez odozvy. Maďarská televízia sa musela ospravedlniť",
+      "ts": 1797419455.3926218,
+      "u": "fa2707320fe9a8b49d82"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/arsenal-si-poistil-na-pat-rokov-sluzb/1015929-clanok.html",
+      "p": "Timber nasledoval kroky Bukaya Saku, Gabriela, Williama Salibu, Mylesa Lewisa-Skellyho, ktorí tiež súhlasili s novými dlhodobými kontraktmi.",
+      "s": "TERAZ.SK",
+      "t": "Arsenal si poistil na päť rokov služby obrancu Timbera",
+      "ts": 1797419455.3926244,
+      "u": "b9ebc8c333e82730ac29"
     }
   ],
   "sport_source_status": {
@@ -19006,25 +19074,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1797418544.6036334
+      "ts": 1797419455.3925989
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1797418544.603636
+      "ts": 1797419455.3926013
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1797418544.6036382
+      "ts": 1797419455.3926039
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1797418544.603637
+      "ts": 1797419455.3926024
     }
   }
 }
