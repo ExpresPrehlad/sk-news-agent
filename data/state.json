@@ -1,30 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Hackeri zaútočili na Fio banku, klientom ukradli pol milióna eur",
-      "ts": 1797944168.9147844
-    },
-    {
-      "headline": "Nemecký kancelár odmietol vznik pracovnej skupiny pre možný zákaz AfD",
-      "ts": 1797944168.9147844
-    },
-    {
-      "headline": "V Prešove sa za ranného rachotu zrútil prístrešok nad prevádzkami",
-      "ts": 1797944168.9147844
-    },
-    {
-      "headline": "Slovensko zasiahla hmla a výstrahy pred povodňami z topiaceho sa snehu",
-      "ts": 1797944168.9147844
-    },
-    {
-      "headline": "Polícia pred sviatkami posilní dohľad na železnici a varuje vodičov",
-      "ts": 1797944168.9147844
-    },
-    {
-      "headline": "Donald Trump podpísal výnos o stopercentnom cle na dovoz antracitu",
-      "ts": 1797944168.9147844
-    },
-    {
       "headline": "Vlna kybernetických útokov zasiahla Slovensko",
       "ts": 1797947772.7419937
     },
@@ -103,237 +79,126 @@
     {
       "headline": "Slovensku v treťom štvrťroku ubudli obyvatelia vinou migrácie",
       "ts": 1797957369.4240594
+    },
+    {
+      "headline": "Kybernetický útok ochromil známy rezort v Šamoríne, x-bionic sphere je zatvorený",
+      "ts": 1797958569.2385142
+    },
+    {
+      "headline": "Obchod Muziker hlási kybernetický incident a únik údajov zákazníkov",
+      "ts": 1797958569.2385142
+    },
+    {
+      "headline": "Polícia zasahovala v Zlatých Klasoch, starostu mali odviesť v putách",
+      "ts": 1797958569.2385142
+    },
+    {
+      "headline": "V horiacom aute pri Medzilaborciach našli bezvládne telo",
+      "ts": 1797958569.2385142
+    },
+    {
+      "headline": "V obci Kolačkov hrozí zosuv pôdy, štát chystá pre obyvateľov dočasné ubytovanie",
+      "ts": 1797958569.2385142
+    },
+    {
+      "headline": "Zelenskyj sa pred prímerím zhováral s Trumpom, EÚ poslala na Ukrajinu miliardy",
+      "ts": 1797958569.2385142
     }
   ],
   "last_digest": {
     "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Tarabove nákupy obálok za stovky eur vyvolali vlnu kritiky",
+        "headline": "Kybernetický útok ochromil známy rezort v Šamoríne, x-bionic sphere je zatvorený",
         "links": [
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/slovensko/1304507-samorin-x-bionic-sphere-kyberneticky-utok-zatvoreny-rezort"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/index/c/rezort-x-bionic-sphere-uzatvoril-po-kyberutoku-vsetky-prevadzky-a-sluzby?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Kybernetický útok zasiahol známy rezort x-bionic sphere v Šamoríne. Z dôvodu incidentu sú všetky jeho prevádzky a služby do odvolania zatvorené."
+      },
+      {
+        "headline": "Obchod Muziker hlási kybernetický incident a únik údajov zákazníkov",
+        "links": [
+          [
+            "TN Live",
+            "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFRDT3NCQWFLS3FoelV2OWYtVTNWUkhIZGtjS09uZVJzVU5jX1JoWHZGZ0wxaFlpXzNOb0s4T0NZYnpFeUVhYkNBMUJKckZ2R3JhbWdIeXBNNEtCRzRzT2YtbVJyY0RyODFxMGc0R3VPN1k4dkdVSk1CWTl6ajBSMTFmaUQwdw?oc=5"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/index/c/obchod-muziker-sa-stal-tercom-kybernetickeho-incidentu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Známy e-shop Muziker sa stal terčom kybernetického incidentu, pri ktorom neznáma osoba získala prístup k časti údajov zákazníkov. Spoločnosť o situácii informovala úrad na ochranu údajov, banky aj platobné spoločnosti."
+      },
+      {
+        "headline": "Polícia zasahovala v Zlatých Klasoch, starostu mali odviesť v putách",
+        "links": [
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/krimi/1304586-zlate-klasy-policajna-razia-starosta-marek-rigo-korupcia"
+          ]
+        ],
+        "perex": "Policajti uzavreli obecný úrad v Zlatých Klasoch. Podľa dostupných informácií mali starostu Mareka Riga odviesť v putách."
+      },
+      {
+        "headline": "V horiacom aute pri Medzilaborciach našli bezvládne telo",
+        "links": [
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/krimi/1304457-tragedia-cabiny-medzilaborce-horiace-auto-usmrtenie"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/cBMLFvF/v-obci-cabiny-nasli-osobu-bez-znamok-zivota-v-horiacom-aute-policia-zacala-trestne-stihanie/"
+          ]
+        ],
+        "perex": "Polícia vyšetruje nález osoby bez známok života v obci Čabiny v okrese Medzilaborce. V súvislosti s tragédiou v horiacom aute už začala trestné stíhanie pre prečin usmrtenia."
+      },
+      {
+        "headline": "V obci Kolačkov hrozí zosuv pôdy, štát chystá pre obyvateľov dočasné ubytovanie",
+        "links": [
+          [
+            "Denník N",
+            "https://dennikn.sk/6459691/posledne-vianoce-v-chatrci-v-kolackove-sa-boja-ze-po-prestahovani-uviaznu-v-plechovych-bunkach-naveky/"
+          ],
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2103091-zlate-obalky-luxusne-vizitky-aj-obaly-za-300-eur-tarabove-nakupy-vyvolali-kritiku-reaguje-exminister-i-opozicia?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/domace/clanok/2103417-vianoce-pod-hrozbou-zosuvu-pody-v-januari-stahovanie-stat-chysta-pre-kolackov-nudzove-riesenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Ministerstvo životného prostredia počas pôsobenia Tomáša Tarabu nakupovalo reprezentatívne kancelárske potreby za sumy, ktoré výrazne prevyšovali ceny bežných výrobkov. Na nákupy luxusných vizitiek a obalov už reagovali exminister aj opozícia."
+        "perex": "Obyvatelia obce Kolačkov v okrese Stará Ľubovňa čelia hrozbe zosuvu pôdy. Štát pre nich pripravuje núdzové riešenie v podobe presťahovania do dočasného ubytovania."
       },
       {
-        "headline": "SaS varuje pred kybernetickými hrozbami pre voľby zo zahraničia",
+        "headline": "Zelenskyj sa pred prímerím zhováral s Trumpom, EÚ poslala na Ukrajinu miliardy",
         "links": [
           [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/sPhetov/miliony-na-digitalizaciu-ale-sluzby-nefunguju-sas-varuje-ze-kyberneticke-hrozby-mozu-zasiahnut-aj-volebne-procesy/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/vypadky-systemov-a-kyberhrozby-ohrozuju-sluzby-aj-volby-zo-zahranicia-varuje-sas?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Portál Slovensko sk je podľa SaS pomalý a kľúčové elektronické služby zlyhávajú. Opozičná strana varuje, že kybernetické slabiny môžu skomplikovať aj voľby zo zahraničia."
-      },
-      {
-        "headline": "IKEA hlási únik osobných údajov zákazníkov po útoku u poskytovateľa",
-        "links": [
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/ikea-kyberincidentom-u-externeho-posky/1017392-clanok.html"
+            "https://www.aktuality.sk/clanok/UcJTcvI/europska-unia-poslala-ukrajine-takmer-desat-miliard-eur-dalsia-pomoc-bude-nasledovat/"
           ],
           [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/ToQFTwd/ikea-upokojuje-zakaznikov-po-hackerskom-utoku-hesla-a-platobne-udaje-zostali-v-bezpeci/"
+            "https://www.aktuality.sk/clanok/9rLH2mK/ukrajina-zelenskyj-sa-pred-zaciatkom-vianocneho-primeria-rozpraval-s-trumpom/"
           ]
         ],
-        "perex": "Nábytkársky reťazec IKEA v pondelok oznámil, že hackeri pri útoku na jeho partnerskú firmu získali prístup k osobným údajom zákazníkov. Spoločnosť upokojuje, že heslá a platobné údaje dotknuté neboli."
-      },
-      {
-        "headline": "Štát prispeje desiatkami miliónov na financovanie sociálnych služieb",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/n0FBbFb/rezort-prace-zmos-a-sk8-sa-dohodli-na-financovani-socialnych-sluzieb-pre-rok-2027/"
-          ],
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/w0fb6BU/stat-prispeje-60-milionmi-eur-na-socialne-sluzby-poplatky-pre-seniorov-sa-zvysovat-nebudu/"
-          ]
-        ],
-        "perex": "Rezort práce, ZMOS a SK8 sa dohodli na financovaní sociálnych služieb pre rok 2027. Štát prispeje na domácu službu a pobytové zariadenia, vďaka čomu by sa poplatky pre seniorov nemali zvyšovať."
-      },
-      {
-        "headline": "Arménsko ostro reaguje na slová šéfa ruskej rozviedky o bombardovaní",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/08PR9i8/planuje-rusko-bombardovat-jerevan-armensko-ostro-reaguje-na-slova-sefa-ruskej-rozviedky/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/kremel-pripomenul-armensku-vojnu-na-ukrajine-prisla-otazka-o-bombardovani?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Vzťahy medzi niekdajšími blízkymi spojencami sú na najnižšej úrovni za desaťročia. Arménsky premiér Nikol Pašinjan sa usiluje o užšie vzťahy so Západom a vstup do Európskej únie."
-      },
-      {
-        "headline": "Slovensku v treťom štvrťroku ubudli obyvatelia vinou migrácie",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/slovensku-ubudli-obyvatelia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/su-sr-oproti-minulemu-roku-ma-slove/1017441-clanok.html"
-          ]
-        ],
-        "perex": "Štatistický úrad informoval, že ku koncu septembra mala Slovenská republika 5 401 656 obyvateľov. Zahraničnou migráciou v treťom štvrťroku získala Slovenská republika iba 59 osôb."
+        "perex": "Ukrajinský prezident Volodymyr Zelenskyj telefonoval s Donaldom Trumpom pred začiatkom dohodnutého vianočného prímeria. Európska únia zároveň poslala Ukrajine takmer desať miliárd eur a ďalšia pomoc má nasledovať."
       }
     ],
-    "ts": 1797957369.424047
+    "ts": 1797958569.2385042
   },
   "meta": {
-    "last_collection_ts": 1797957352.9195108,
+    "last_collection_ts": 1797958552.9970818,
     "last_feed_error_ts": 1797945113.6477098,
     "last_llm_error_ts": 1797939508.834007,
-    "last_run_ts": 1797957353.178459,
-    "last_synthesis_ts": 1797957369.424042
+    "last_run_ts": 1797958554.3610158,
+    "last_synthesis_ts": 1797958569.2384982
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/tech/c/el-nino-moze-narusit-agrovyrobu-vo-viacerych-vyznamnych-ekonomikach?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Fenomén spôsobuje teplejšie a suchšie podmienky vo veľkej časti indopacifického regiónu.",
-      "pub": 1797871999,
-      "s": "SME",
-      "t": "El Niño môže narušiť agrovýrobu vo viacerých významných ekonomikách",
-      "ts": 1797872157.0199091,
-      "u": "4b628a90d8456cda9165"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/spanielske-strany-pp-a-vox-sa-dohodli-na-spolocnom-vedeni-noveho-parlamentu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Nový parlament zasadne v stredu.",
-      "pub": 1797871352,
-      "s": "SME",
-      "t": "Španielske strany PP a VOX sa dohodli na spoločnom vedení nového parlamentu",
-      "ts": 1797872157.0199132,
-      "u": "f565b7a75430de12b040"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/netanjahu-tvrdi-ze-nariadil-utok-na-iran-no-eizenkotova-vlada-ho-zrusila?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Eizenkotova strana Jašar jeho tvrdenia poprela.",
-      "pub": 1797871137,
-      "s": "SME",
-      "t": "Netanjahu tvrdí, že nariadil útok na Irán, no Eizenkotova vláda ho zrušila",
-      "ts": 1797872157.0199153,
-      "u": "f15eb8710997d7be8f8e"
-    },
-    {
-      "l": "https://www.sme.sk/index/c/zeleznice-uzavreli-rokovania-s-odbormi-zelezniciari-si-prilepsia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Vyššie platy začnú platiť od 1. júla 2027.",
-      "pub": 1797870875,
-      "s": "SME",
-      "t": "Železnice uzavreli rokovania s odbormi, železničiari si prilepšia",
-      "ts": 1797872157.0199163,
-      "u": "cbc742cc856ad7d38b97"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVdXVzF0cWNqSDQ5czhnVm5ZOExyZkxmUDNnQllkcmRqR3lpbEpYMExoQXlJaWEwY1l1RHZyS3EtRlpJTUM0U2E5WkktSXF6b3RYSTlkdXBHSFRuaDBsT2RiUW1yTm9wSTlCRklxRkZiWTNNWjJRLWlWZmZKRWFqd19wVW51Q3F0eEJrNzlmTkxweS05cUxKQlF0My11QQ?oc=5",
-      "p": "Diskusia: MS U20: Slovensko ako čierny kôň turnaja! + predvianočná liga (Hokejový BOSS) Sportnet",
-      "pub": 1797871526,
-      "s": "SME (GNews)",
-      "t": "Diskusia: MS U20: Slovensko ako čierny kôň turnaja! + predvianočná liga (Hokejový BOSS)",
-      "ts": 1797872157.0199184,
-      "u": "6dee7c156b1db52b7f32"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3ZIVklad0s4SG5GalpSblMtTXBvM0JiMXY1eWx2Qm4yNzZjZ1B5U1p3cC1iUXVfVUZROW5rTlJKQUZoTEJQejBkSG5GX3hRV2NuLWV5bGcwc3lqNDhDb25QSGdnT3haZFFqbG8yOVY2ZjRudWNIUkRZMDlTVmhJVGZtdkthX1FNWjVzUzdtRGdCZ1FrNkc3ZkZFVFdobFVfMlBV?oc=5",
-      "p": "Miestni sú proti, no súd rozhodol. Areál Wimbledon sa môže rozrásť až trojnásobne Sportnet",
-      "pub": 1797871163,
-      "s": "SME (GNews)",
-      "t": "Miestni sú proti, no súd rozhodol. Areál Wimbledon sa môže rozrásť až trojnásobne",
-      "ts": 1797872157.0199203,
-      "u": "60bc7bd680b105f40f35"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/E54VU5s/polsko-zvazuje-vyslanie-svojich-vojakov-do-litvy-chce-posilnit-jej-obranne-schopnosti/",
-      "p": "Varšava má záujem aj o širšie využívanie svojho obranného priemyslu litovskou armádou. Litva už podpísala zmluvu o nákupe poľských protilietadlových systémov Piorun.",
-      "pub": 1797871814,
-      "s": "Aktuality",
-      "t": "Poľsko zvažuje vyslanie svojich vojakov do Litvy. Chce posilniť jej obranné schopnosti",
-      "ts": 1797872157.0199223,
-      "u": "c01464c62ec83963850a"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/KYrzeI6/seniorka-naletela-falosnej-kurierke-odovzdala-jej-mobil-aj-kartu-podvodnicke-hrozi-pat-rokov-vazenia/",
-      "p": "Podvodníčka mala seniorke nainštalovať do mobilu údajný čip, namiesto toho jej zobrala telefón aj kartu. Trnavská polícia upozorňuje na nebezpečný trend osobných návštev.",
-      "pub": 1797871259,
-      "s": "Aktuality",
-      "t": "Seniorka naletela falošnej kuriérke, odovzdala jej mobil aj kartu. Podvodníčke hrozí päť rokov väzenia",
-      "ts": 1797872157.0199232,
-      "u": "2c2834f4cae9e312088e"
-    },
-    {
-      "l": "https://dennikn.sk/6457529/nobelista-heckman-praca-v-domacnosti-a-starostlivost-o-rodinu-maju-ekonomicku-hodnotu-ktoru-hdp-nezachytava/",
-      "p": "K vyššej pôrodnosti môže prispieť aj to, že muži budú častejšie umývať riad, vysávať či starať sa o deti, hovorí americký ekonóm a nositeľ Nobelovej ceny James J. Heckman. „Výskum ukazuje, že ak sa muži viac zapájajú do domácich prác a starostlivosti o deti, pôrodnosť môže byť vyššia. Ženy totiž čas",
-      "pub": 1797871378,
-      "s": "Denník N",
-      "t": "Nobelista Heckman: Práca v domácnosti a starostlivosť o rodinu majú ekonomickú hodnotu, ktorú HDP nezachytáva",
-      "ts": 1797872157.0199254,
-      "u": "83ee965d932e81e0bcf5"
-    },
-    {
-      "l": "https://dennikn.sk/6457186/nech-som-tam-ako-santa-claus-a-na-saniach-veziem-zenu-starsi-ludia-sa-ai-boja-no-paci-sa-im-ze-je-trpezliva/",
-      "p": "„Robila som si domácu úlohu z nemčiny a AI mi dosť pomohla,“ zaznie na začiatku workshopu. Napriek tomu, že túto vetu by človek skôr očakával z úst tínedžerky, jej autorka má prinajmenšom o päťdesiat rokov viac. Podobne ako ostatní účastníci workshopu má v ruke modrú príručku s názvom Rozumieť umele",
-      "pub": 1797870790,
-      "s": "Denník N",
-      "t": "Nech som tam ako Santa Claus a na saniach veziem ženu. Starší ľudia sa AI boja, no páči sa im, že je trpezlivá",
-      "ts": 1797872157.0199265,
-      "u": "7239825c9b8ac29d83be"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2102617-az-60-milimetrov-zrazok-a-dohladnost-len-50-metrov-shmu-varuje-pred-nepriaznivym-pocasim?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Na Slovensku naďalej platí výstraha prvého stupňa pred dažďom. Počítať s ňou treba predbežne až do utorka (22. 12.) do 19.00 h. Týka sa takmer celého Banskobystrického kraja, ako aj okresov Gelnica, Rožňava, Spišská Nová Ves, Poprad, Liptovský Mikuláš a Ružomberok. V okrese Brezno zároveň zostáva v ",
-      "pub": 1797870805,
-      "s": "Pravda",
-      "t": "Až 60 milimetrov zrážok a dohľadnosť len 50 metrov. SHMÚ varuje pred nepriaznivým počasím",
-      "ts": 1797872157.0199277,
-      "u": "ee75570e8cedd6920e42"
-    },
-    {
-      "l": "https://www.pravda.sk/auto/magazin/clanok/2102599-nemecko-francuzsko-a-taliansko-chcu-zachranit-spalovacie-motory-rokovania-v-eu-ale-skoncili-fiaskom?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Tri najväčšie ekonomiky EÚ žiadajú, aby výnimku z emisných pravidiel mohla po roku 2035 dostať až štvrtina nových áut jednotlivých výrobcov a štáty sa nevedia dohodnúť, čo je vlastne \"európske auto\"",
-      "pub": 1797870405,
-      "s": "Pravda",
-      "t": "Nemecko, Francúzsko a Taliansko chcú zachrániť spaľovacie motory. Rokovania v EÚ ale skončili fiaskom",
-      "ts": 1797872157.0199292,
-      "u": "641f3151501b7893458d"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/zsr-a-zastupcovia-zamestnancov-dospeli/1017217-clanok.html",
-      "p": "Generálny riaditeľ ŽSR Miroslav Garaj spoločne s vedením v rámci ôsmeho kola kolektívneho vyjednávania deklarovali silný záujem zamestnávateľa zvýšiť tarifné mzdy o 9 % od 1. júla 2027.",
-      "pub": 1797870180,
-      "s": "Teraz.sk",
-      "t": "ŽSR a zástupcovia zamestnancov dospeli pri vyjednávaní k dohode",
-      "ts": 1797872157.0199301,
-      "u": "8b19638c58333bc264ef"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVU1OME5kTDRENVIxdjA2QXJha19fSWxfUUNuM3FxQ3QtMm4wUk1Pc2xVMmtrTVBab1hrWFFhT2xxX3Ewb3ZVQUxTajNfR0ZnTFdnWGFxaEFSSldZcS11ZkpodTR6SEEtOHJlamJlV3pYSDlKTWNkcU5hSzEwUEk4TUphQnc3WEM5SXFXRU5LckpxU2c?oc=5",
-      "p": "K údajom zákazníkov reťazca IKEA získali prístup hackeri tnlive.sk",
-      "pub": 1797862215,
-      "s": "TN Live",
-      "t": "K údajom zákazníkov reťazca IKEA získali prístup hackeri",
-      "ts": 1797872157.0199318,
-      "u": "0f8c763b2717d1449288"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56N1c2Z2dhcEU4eDg4S3A3VXVOREFoT2xZMFhvRUVTMmFfcTNITk82ell2UGpCSnpDU1FVb0M2M2xOMWZKTk5TWVcwdWd6eElXb2IxZGlIcVNNYVNpYi1lYUpPU1luYWxVUThoVEc1bGxUemVQN1lB?oc=5",
-      "p": "Počas Vianoc rastie riziko infarktu tnlive.sk",
-      "pub": 1797869104,
-      "s": "TN Live",
-      "t": "Počas Vianoc rastie riziko infarktu",
-      "ts": 1797872157.0199335,
-      "u": "15314ee64451363f2084"
-    },
     {
       "l": "https://www.sme.sk/domov/c/cas-radosti-ale-aj-hadok-7-tipov-ako-s-blizkymi-hovorit-o-politike-ci-dezinformaciach?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Kľúčom k pokojnému prežitiu Vianoc môže byť aj vhodná komunikácia s rodinou.",
@@ -5211,6 +5076,78 @@
       "t": "Rezort školstva a rada mládeže sa dohodli na financiách i prioritách",
       "ts": 1797957353.1779368,
       "u": "e2078d45affddb87719f"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/obchod-muziker-sa-stal-tercom-kybernetickeho-incidentu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Neznáma osoba získala neoprávnený prístup k časti údajov zákazníkov.",
+      "pub": 1797958425,
+      "s": "SME",
+      "t": "Obchod Muziker sa stal terčom kybernetického incidentu",
+      "ts": 1797958554.3606381,
+      "u": "4bbddf140f1356ef23d1"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/zakaz-ktory-platil-pat-rokov-padol-potichu-zimny-rafting-na-dunajci-spustil-spor-s-polskom?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Udelené výnimky prekvapili aj vlastnú radu národného parku.",
+      "pub": 1797957814,
+      "s": "SME",
+      "t": "Zákaz, ktorý platil päť rokov, padol potichu. Zimný rafting na Dunajci spustil spor s Poľskom",
+      "ts": 1797958554.3606417,
+      "u": "e30a8ed0e896d23b9919"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/rezort-x-bionic-sphere-uzatvoril-po-kyberutoku-vsetky-prevadzky-a-sluzby?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Rezort sa zameriava najmä na šport, oddych, wellness a organizovanie podujatí.",
+      "pub": 1797957314,
+      "s": "SME",
+      "t": "Rezort x-bionic sphere uzatvoril po kyberútoku všetky prevádzky a služby",
+      "ts": 1797958554.3606436,
+      "u": "f899e129624f6f31a380"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3RjemJ5STQ2ODVTZUlXdHZaclhSZS1uTVVfa0tGamhHenJQazdwd2pFcVVGUzRRZ0NpTGN5YjdyM09lWktOVV92NjE1bjZmVVBiWm1rcEZiVlktSHd4TVExSHNHMm83VnRxaGRGa1JwM3MtOXBqNEZOdVNJN05jeWk3ZEdSeFBnd04xMHUwTW5rMTVqVll6Y0dwMF9QU3B6UDU0NXVjNTZUSVUy?oc=5",
+      "p": "Libanonský exprezident Míšál Awn odmieta obvinenia súvisiace s výbuchom v prístave SME.sk",
+      "pub": 1797955573,
+      "s": "SME (GNews)",
+      "t": "Libanonský exprezident Míšál Awn odmieta obvinenia súvisiace s výbuchom v prístave",
+      "ts": 1797958554.3606455,
+      "u": "2199014338d14ffcb933"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/HXODdSB/ministerstvo-navysi-financie-na-pracu-s-mladezou-posilni-sa-aj-doraz-na-dusevne-zdravie/",
+      "p": "Ministerstvo školstva a Rada mládeže sa dohodli na stabilnom financovaní až do roku 2027. Na prácu s mladými ľuďmi pôjde 5,7 milióna eur.",
+      "pub": 1797958328,
+      "s": "Aktuality",
+      "t": "Ministerstvo navýši financie na prácu s mládežou, posilní sa aj dôraz na duševné zdravie",
+      "ts": 1797958554.360647,
+      "u": "3d87d7a1005a9ca6644f"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/9rLH2mK/ukrajina-zelenskyj-sa-pred-zaciatkom-vianocneho-primeria-rozpraval-s-trumpom/",
+      "p": "Kyjev a Moskva sa dohodli na troch krátkych prímeriach. Boje by mali prerušiť počas decembrových Vianoc, na prelome rokov aj počas pravoslávnych Vianoc.",
+      "pub": 1797957481,
+      "s": "Aktuality",
+      "t": "Ukrajina: Zelenskyj sa pred začiatkom vianočného prímeria rozprával s Trumpom",
+      "ts": 1797958554.3606482,
+      "u": "8a9f4765f6a8be3d8a3e"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2103417-vianoce-pod-hrozbou-zosuvu-pody-v-januari-stahovanie-stat-chysta-pre-kolackov-nudzove-riesenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Obyvatelia obce Kolačkov v okrese Stará Ľubovňa, ktorých ohrozuje zosuv pôdy, by sa mohli v januári presťahovať do dočasného núdzového ubytovania. Uviedol to v utorok štátny tajomník Ministerstva vnútra (MV) SR Michal Kaliňák po pracovnom rokovaní s poslancami Národnej rady SR, zástupcami samosprávy",
+      "pub": 1797957777,
+      "s": "Pravda",
+      "t": "Vianoce pod hrozbou zosuvu pôdy, v januári sťahovanie? Štát chystá pre Kolačkov núdzové riešenie",
+      "ts": 1797958554.3606508,
+      "u": "7d817de75f1434c873c4"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/obchod-muziker-sa-stal-17-decembra-ter/1017470-clanok.html",
+      "p": "Incident oznámila spoločnosť aj Úradu na ochranu osobných údajov SR, zvažuje tiež ďalšie právne kroky. Rovnako informovala banky a platobné spoločnosti.",
+      "pub": 1797957660,
+      "s": "Teraz.sk",
+      "t": "Obchod Muziker sa stal 17. decembra terčom kybernetického incidentu",
+      "ts": 1797958554.3606517,
+      "u": "2f60df68d184ca035509"
     }
   ],
   "recent_alerts": [
@@ -7453,6 +7390,70 @@
       },
       "title": "Hromadná nehoda štyroch áut pri Bacúchu zablokovala cestu I/66",
       "ts": 1797955867.4284613
+    },
+    {
+      "links": [
+        "https://www.sme.sk/index/c/rezort-x-bionic-sphere-uzatvoril-po-kyberutoku-vsetky-prevadzky-a-sluzby?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Významný slovenský športový a rekreačný rezort uzavrel svoje prevádzky pre kyberútok.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "security",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Rezort x-bionic sphere uzatvoril po kyberútoku všetky prevádzky a služby",
+      "ts": 1797958557.0973437
+    },
+    {
+      "links": [
+        "https://www.pravda.sk/spravy/domace/clanok/2103417-vianoce-pod-hrozbou-zosuvu-pody-v-januari-stahovanie-stat-chysta-pre-kolackov-nudzove-riesenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Obyvatelia obce Kolačkov čelia hrozbe zosuvu pôdy a štát pre nich pripravuje núdzové ubytovanie.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "disaster",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Vianoce pod hrozbou zosuvu pôdy, v januári sťahovanie? Štát chystá pre Kolačkov núdzové riešenie",
+      "ts": 1797958557.0973437
+    },
+    {
+      "links": [
+        "https://www.sme.sk/index/c/obchod-muziker-sa-stal-tercom-kybernetickeho-incidentu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+        "https://www.teraz.sk/slovensko/obchod-muziker-sa-stal-17-decembra-ter/1017470-clanok.html"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Neznáma osoba získala neoprávnený prístup k časti údajov zákazníkov obchodu Muziker.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "security",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Obchod Muziker sa stal terčom kybernetického incidentu",
+      "ts": 1797958557.0973437
     }
   ],
   "seen": {
@@ -7920,7 +7921,6 @@
     "0d3558abab93902972b1": 1797684945.9853168,
     "0d60c17ed2e316cdc721": 1797352548.6327274,
     "0d676a22b5b405bfbabd": 1797794458.0259814,
-    "0d69d26e6f68bcb0eec5": 1796748951.1381502,
     "0d6b47923aa1ddaaf232": 1797063054.0946534,
     "0d6b5284080221f55c50": 1797677754.378571,
     "0d6d1bfa45c06a82f546": 1797496560.5298357,
@@ -8667,6 +8667,7 @@
     "2184283d8fbef810388e": 1796790949.317933,
     "218b3af2e585673e2fff": 1797624821.034087,
     "21967ac8c2e1f97bf317": 1796819749.3820398,
+    "2199014338d14ffcb933": 1797958554.360644,
     "219ea36670ad4095f0e5": 1797860152.2483165,
     "21b1bf28d409af2be85f": 1797592253.2327836,
     "21b89e73876e71548bc2": 1797844259.689104,
@@ -9138,6 +9139,7 @@
     "2f48206cabe0b175b141": 1797402950.861494,
     "2f4ee52b58394c5bae9c": 1796915457.8695831,
     "2f51d830c10a006833d7": 1797505857.4850981,
+    "2f60df68d184ca035509": 1797958554.3606513,
     "2f660bb048195793ce5e": 1797078944.5857701,
     "2f688a812ab5d5428272": 1797136542.109573,
     "2f6aae948f1ad1065da8": 1796883053.733912,
@@ -9331,7 +9333,6 @@
     "34058fcbe85633bc0182": 1797022549.754644,
     "340bc23519928d26776c": 1797366068.608118,
     "340d08d8350f686861ec": 1796915457.8695626,
-    "340f6912e19531d13cf1": 1796748951.1381395,
     "341ef18f2aeaa9e687e7": 1797870952.0429134,
     "3443de3b2fbc08211202": 1797410158.613268,
     "3445eecb94255d56d09e": 1797693654.92712,
@@ -9654,10 +9655,12 @@
     "3d5dcf7c3729055f5c66": 1796807456.7115374,
     "3d65951666386c323266": 1797833455.2538786,
     "3d67575ca59310e4599e": 1797713747.1630688,
+    "3d6d49bfbd6be50f0ae4": 1797958554.3606577,
     "3d73102568022e9d4ba3": 1796794547.710228,
     "3d7a884b3d3710744b93": 1796965857.162083,
     "3d7d7eb8096c1a2f2440": 1796908262.593172,
     "3d84e1cd75236bbad129": 1796823357.700327,
+    "3d87d7a1005a9ca6644f": 1797958554.3606465,
     "3d881a225eb991e15652": 1796923264.1604016,
     "3d88ec751658d3d4c05d": 1797330954.5361023,
     "3d917eebf43e314ec32a": 1797855052.949593,
@@ -9959,7 +9962,6 @@
     "4511d5c93e0508fe4746": 1796988949.3909965,
     "4516d976e9eaea9649a1": 1797759360.540603,
     "45192e1c85a9dc9d6aec": 1797355254.3441694,
-    "451a4d7357d9206ecb0c": 1796748951.138164,
     "451ecee951fbf371231c": 1796963747.0057452,
     "452367b1b3f4d890edbe": 1797050148.4544983,
     "45258733e2ca92d3ba8e": 1797252951.0764184,
@@ -10192,6 +10194,7 @@
     "4bb781c5644da5865b73": 1797530147.9280155,
     "4bbb025ce8f3c7f2983b": 1797572151.4900148,
     "4bbc3bcc532448293417": 1797360952.5721424,
+    "4bbddf140f1356ef23d1": 1797958554.3606322,
     "4bbf3194ad111c46ce91": 1797955862.9609358,
     "4bc158794a52b250e40b": 1797525377.3841376,
     "4bc86cfe711aa02f9a81": 1797690060.3486917,
@@ -10797,7 +10800,6 @@
     "5a9b371d91b324742950": 1796814658.3790038,
     "5a9d147730af0c571ac7": 1796757653.7770908,
     "5a9e134f29a536e0bc7f": 1797168050.0681658,
-    "5aa04a9320bb515ea3d5": 1796748951.1381576,
     "5aae78acc355ccc74d20": 1797245747.907598,
     "5aaf2bfa04b963488f0e": 1797312944.6683638,
     "5ab15952f25fe8d64a3c": 1797954955.2535508,
@@ -10963,6 +10965,7 @@
     "5f1ccec5fd9e2ea0f89d": 1796915457.8695536,
     "5f2a67d7741cd793cbe6": 1796987453.5046816,
     "5f3044f37ed01386745a": 1797670547.857571,
+    "5f3bdea70b954ab8a940": 1797958554.3606527,
     "5f41bd933e6a77c2d837": 1797759360.5406132,
     "5f4bb1df53deaf71e6d5": 1797933349.4532413,
     "5f4f83ad9f4b6382fd1d": 1797364548.5571568,
@@ -11095,7 +11098,6 @@
     "627bbfdb1d300748f4bb": 1797309342.8661613,
     "627d4e8775785fd02241": 1797857751.0963917,
     "628e08efec6e3579d61d": 1797145852.3793678,
-    "628e8471e8bd0c2ea14d": 1796748951.1381557,
     "62930b451658986b451f": 1797845756.0532901,
     "629f67ac0d6f40ae42df": 1796993745.989562,
     "62b2f03478f101ccd4d2": 1797933349.4532332,
@@ -11196,7 +11198,6 @@
     "65847f37efc083829e5b": 1796936148.4604118,
     "65852365dafb0bad73aa": 1797272451.304214,
     "658819c6b5b91e0bc557": 1797251750.030189,
-    "658c7f29e1705f58c040": 1796748951.1381476,
     "659522ec4d9bbff94203": 1797525377.384141,
     "65967ffaf6f69e9714de": 1797364548.557162,
     "659930bb1074c52129de": 1796756142.9150324,
@@ -11542,7 +11543,6 @@
     "6ea0f1e1382b4db4bcd5": 1797533746.46318,
     "6ea82690fdf7adb754a8": 1797590147.4673176,
     "6eae7ef90459fcdf37bb": 1796889355.7934203,
-    "6eb291198ca51612718f": 1796748951.1381538,
     "6eb5c777127ad88e9a0d": 1797535251.9266484,
     "6ec04f32d2537153950b": 1796756142.915056,
     "6ec269933f7edb9b8055": 1796794547.7102342,
@@ -12098,6 +12098,7 @@
     "7d6083d1f4ac07807f3f": 1796996145.5657904,
     "7d75833e9bc40746cc76": 1797603071.3427126,
     "7d79aa206da85e53b0ea": 1797435351.7876112,
+    "7d817de75f1434c873c4": 1797958554.3606486,
     "7d96f9349ca103ff050f": 1796817343.9839578,
     "7d97bb08f5d22a5d1958": 1796796656.037807,
     "7d9c6d91530612397816": 1797145852.37941,
@@ -12583,6 +12584,7 @@
     "8a8438a2ddd721185896": 1797250255.4915464,
     "8a912f206a57825e7c15": 1797006950.7067468,
     "8a9957fd05b4c1ddd1dc": 1797767765.802016,
+    "8a9f4765f6a8be3d8a3e": 1797958554.3606472,
     "8aa48a9816f03a30a259": 1797328541.3827915,
     "8aa49b88cf9856847b16": 1797674164.699589,
     "8aace1035aaecccb4e81": 1797952263.5875244,
@@ -12858,7 +12860,6 @@
     "91be2ce0ed5820e073f8": 1797674164.699584,
     "91d2d0773d6fb44b0d82": 1797136542.1095312,
     "91d3a6b4d8da605ea149": 1797402950.8615074,
-    "91dbf3d7ec29b4e61aae": 1796748951.1381595,
     "91dffa955a1a7cb619d9": 1797152141.7340255,
     "91e3490a4fb083019c87": 1796914550.6653726,
     "91e7944ffb045997f370": 1796833274.445014,
@@ -13619,7 +13620,6 @@
     "a641d518e228a6d83f38": 1797521746.8823566,
     "a64e3c1aa7a7da4b4e23": 1797933349.4532316,
     "a654c7a8707a724003bf": 1797932155.5696895,
-    "a6581c2bd21e16904e4a": 1796748951.1381524,
     "a65c292aff137f5b9c18": 1797774951.496597,
     "a65dd5fc3a4f4bbbd1e1": 1797407749.0980854,
     "a661ac5cdead38d2c3c3": 1797827759.0377178,
@@ -13955,6 +13955,7 @@
     "aeaf80412165b22e817f": 1796921751.9054885,
     "aeb3178b3c28a1aa9aa9": 1797243060.5024724,
     "aec250b0a017a10fd0ad": 1797599461.5105057,
+    "aecd6ae692ff6330c4c7": 1797958554.3606558,
     "aed13115fe530ba19b43": 1797415857.0924268,
     "aeee373bd3f98b6ab729": 1797942952.2214801,
     "aef6576fad7e850d26a5": 1797443744.1930418,
@@ -14265,7 +14266,6 @@
     "b74ddfeda5b3334f542e": 1797833455.253882,
     "b75ec024d6b33d2818e3": 1797309342.8661497,
     "b76417eb56b7a1c30b2e": 1797510946.385503,
-    "b7650462c18cc2582953": 1796748951.1381683,
     "b76ff41a51088d4722a3": 1797692164.2159548,
     "b76ffa4fe6f63c2bf371": 1797955862.9609492,
     "b776f1371aa2963669c6": 1797193252.6125495,
@@ -14729,7 +14729,6 @@
     "c347b50c023e4a53bf87": 1797502256.2078419,
     "c355b8d6a0662502c744": 1797766550.090461,
     "c35afd37bdf707a606f0": 1797240943.2250073,
-    "c360ea709559af72fd36": 1796748951.138162,
     "c36370b55162b477b9cb": 1797604572.7402992,
     "c36e718eb63cac40c47b": 1796877344.4534538,
     "c376d0f7a2a2eb54d3d0": 1797228655.2580347,
@@ -15922,6 +15921,7 @@
     "e2f5218bd35c7e81dfc0": 1797348987.62475,
     "e300dd66de23d83a9209": 1797533746.4632003,
     "e309a13afcd1702fee81": 1797684945.9852784,
+    "e30a8ed0e896d23b9919": 1797958554.3606403,
     "e3161aff77db3a9ef7c3": 1797507351.0710397,
     "e3238f6cecda80c7b695": 1797690060.3486953,
     "e32859422cf88af3f7d2": 1797937864.4560318,
@@ -16229,7 +16229,6 @@
     "eb2e798aef456230153c": 1797568554.7768135,
     "eb3e9766b33ff19d8eb0": 1796978145.0874972,
     "eb3ea3103774aaf3cb7b": 1797332150.8497934,
-    "eb440ec4c2ae47ac22b5": 1796748951.13817,
     "eb49b5017db9a5c852d1": 1797352548.632703,
     "eb4aec5e2c52cb7266dc": 1797055857.4342172,
     "eb50c5119f860ceea1ff": 1797448862.2126691,
@@ -16718,6 +16717,7 @@
     "f8955882d406734a01e0": 1797430263.6307735,
     "f897634380933d381129": 1796967343.5619998,
     "f8993fe05426ba898bab": 1797006950.7067595,
+    "f899e129624f6f31a380": 1797958554.3606427,
     "f8a4c8c89844fd96987f": 1797674164.6995816,
     "f8b020a457e144384439": 1797315050.397562,
     "f8b171a85df7220dd1c5": 1797431749.8158183,
@@ -17004,55 +17004,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1797957353.177887
+      "ts": 1797958554.3606048
     }
   },
   "sport_recent": [
@@ -18255,6 +18255,30 @@
       "t": "Kartye podpísal s NY Rangers novú štvorročnú zmluvu",
       "ts": 1797957353.1779459,
       "u": "aa8e2e2154e143d81e6a"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/serm-viacere-podujatia-presunuli-z-e/1017471-clanok.html",
+      "p": "Podujatia, ktoré sa mali budúci tok uskutočniť vo Francúzsku, Nemecku, Taliansku, Maďarsku a Bulharsku, presunuli mimo územia 27-členného bloku.",
+      "s": "TERAZ.SK",
+      "t": "Šerm: Viaceré podujatia presunuli z EÚ pre spor o ruských športovcoch",
+      "ts": 1797958554.360655,
+      "u": "5f3bdea70b954ab8a940"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/argentinsky-sud-uznal-za-vinnych-troc/1017468-clanok.html",
+      "p": "Majster sveta z roku 1986 zomrel v novembri 2020 vo veku 60 rokov v súkromnom rezidenčnom komplexe na zástavu srdca počas zotavovania sa po zákroku.",
+      "s": "TERAZ.SK",
+      "t": "Argentínsky súd uznal za vinných troch zdravotníkov zo smrti Maradonu",
+      "ts": 1797958554.3606572,
+      "u": "aecd6ae692ff6330c4c7"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/santillan-dostal-za-doping-a-za-falosn/1017467-clanok.html",
+      "p": "Dvadsaťdeväťročný Santillan priznal, že v roku 2019 užíval zakázanú látku clenbuterol a podstúpil intravenózne infúzie v rozpore s pravidlami.",
+      "s": "TERAZ.SK",
+      "t": "Santillan dostal za doping a za falošné dôkazy 7-ročný trest",
+      "ts": 1797958554.3606586,
+      "u": "3d6d49bfbd6be50f0ae4"
     }
   ],
   "sport_source_status": {
@@ -18262,25 +18286,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1797957353.177907
+      "ts": 1797958554.3606238
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1797957353.17791
+      "ts": 1797958554.3606272
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1797957353.177913
+      "ts": 1797958554.3606298
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1797957353.1779115
+      "ts": 1797958554.3606284
     }
   }
 }
