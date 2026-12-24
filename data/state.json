@@ -1,26 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Zelenskyj žiada predĺženie vianočného prímeria s Ruskom až do 8. januára",
-      "ts": 1798114884.5691018
-    },
-    {
-      "headline": "Slovensko čelí masívnym kybernetickým útokom, varuje minister Šutaj Eštok",
-      "ts": 1798114884.5691018
-    },
-    {
-      "headline": "Sam Altman z OpenAI volá po prísnej regulácii umelej inteligencie",
-      "ts": 1798114884.5691018
-    },
-    {
-      "headline": "Ruský Yandex maskuje vojenské základne na satelitných mapách",
-      "ts": 1798114884.5691018
-    },
-    {
-      "headline": "Holandský súd zakázal predaj inteligentných okuliarov Meta",
-      "ts": 1798114884.5691018
-    },
-    {
       "headline": "OSN ostro kritizuje plán USA na deportáciu somálskych utečencov",
       "ts": 1798116957.0730767
     },
@@ -171,13 +151,93 @@
     {
       "headline": "Medveď s mláďaťom sa opäť objavil v blízkosti obydlí",
       "ts": 1798127780.1057134
+    },
+    {
+      "headline": "Ukrajina a Rusko hlásia vianočné prímerie",
+      "ts": 1798130154.7614954
+    },
+    {
+      "headline": "Slovensko denne čelí veľkému množstvu kyberútokov",
+      "ts": 1798130154.7614954
+    },
+    {
+      "headline": "Samovražedný atentátnik zabíjal v Pakistane",
+      "ts": 1798130154.7614954
+    },
+    {
+      "headline": "Yandex schoval ruské vojenské základne na mapách",
+      "ts": 1798130154.7614954
+    },
+    {
+      "headline": "Tragická smrť trojmesačného dieťaťa v Paríži",
+      "ts": 1798130154.7614954
+    },
+    {
+      "headline": "Británia sprísňuje obranu pred dronmi",
+      "ts": 1798130154.7614954
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.1-flash-lite",
+    "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Otec vyhodil z okna trojmesačné dvojičky, jedno dieťa neprežilo",
+        "headline": "Ukrajina a Rusko hlásia vianočné prímerie",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/rusko-ukrajinu-obvinilo-z-porusenia-primeria-zaznamenalo-vsak-pokles-intenzity-bojov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/QoXkylb/volodymyr-zelenskyj-navrhuje-predlzenie-primeria-s-ruskom-nepretrzite-az-do-8-januara/"
+          ]
+        ],
+        "perex": "Rusko obvinilo Ukrajinu z porušovania vianočného prímeria, no zároveň zaznamenalo pokles intenzity bojov. Volodymyr Zelenskyj navrhuje predĺženie pokoja zbraní nepretržite až do 8. januára."
+      },
+      {
+        "headline": "Slovensko denne čelí veľkému množstvu kyberútokov",
+        "links": [
+          [
+            "Teraz.sk",
+            "https://www.teraz.sk/slovensko/msutaj-estok-sr-denne-celi-desiatk/1017810-clanok.html"
+          ],
+          [
+            "SME",
+            "https://www.sme.sk/domov/c/slovensko-denne-celi-desiatkam-niekedy-az-stovkam-kyberutokov-vyhlasil-sutaj-estok?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Minister vnútra Matúš Šutaj Eštok upozornil, že Slovensko denne čelí desiatkam až stovkám kybernetických útokov. Rezort vnútra preto v uplynulom roku spustil kampaň zameranú najmä na seniorov."
+      },
+      {
+        "headline": "Samovražedný atentátnik zabíjal v Pakistane",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/samovrazedny-atentatnik-zabil-na-pohrebe-na-severozapade-pakistanu-27-ludi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2104275-samovrazedny-atentatnik-zabil-na-pohrebe-v-pakistane-desiatky-ludi?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Najmenej 27 ľudí zahynulo a ďalších 20 utrpelo zranenia pri útoku samovražedného atentátnika. K tragédii došlo na pohrebnom zhromaždení na severozápade krajiny."
+      },
+      {
+        "headline": "Yandex schoval ruské vojenské základne na mapách",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/QBQ3zbo/ruske-rakety-schovane-v-umelom-lese-yandex-prekryl-na-satelitnych-mapach-najmenej-247-tajnych-zariadeni/"
+          ],
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/zahranicie/1305248-rusko-yandex-satelitne-mapy-vojenske-zariadenia-falosne-snimky"
+          ]
+        ],
+        "perex": "Rusky Yandex systematicky prekrýva vojenské základne replikovanou krajinou. Analýza ukázala, že takto bolo na satelitných mapách ukrytých najmenej 247 tajných zariadení."
+      },
+      {
+        "headline": "Tragická smrť trojmesačného dieťaťa v Paríži",
         "links": [
           [
             "Noviny.sk",
@@ -188,159 +248,29 @@
             "https://www.pravda.sk/spravy/svet/clanok/2104261-expartner-vyhodil-z-okna-trojmesacne-dvojcata-jedno-z-nich-zomrelo?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Vo Francúzsku došlo k tragédii, pri ktorej muž vyhodil z okna svoje trojmesačné dvojičky. Jedno z dievčatiek následne zomrelo, pričom motívom činu mala byť neschopnosť otca vyrovnať sa s narodením detí."
+        "perex": "Vo Francúzsku čelí obvineniu muž, ktorý vyhodil z okna trojmesačné dvojčatá. Pri incidente jedno z dievčatiek prišlo o život, pričom išlo o deti jeho bývalej partnerky."
       },
       {
-        "headline": "Slovenské pôrodnice zaznamenali v roku 2026 netradičné mená novorodencov",
+        "headline": "Británia sprísňuje obranu pred dronmi",
         "links": [
           [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGNWYlZVTnBqdUhlb1RPbWZUUXU3UjVwVFFhLVlxV3FvMk51OEVDRWVMY25OcGFiYVlOM2x2TmVsSW5EekNfS3R2MXc4dXRQaHNKMHdDVkxTaEVZYTNZUlZyUjRqeW9QUkdQc3duci04TWx5Ylp3LWxoZ1dXZWtPSnRnclNQZU1vWUZMRDhMV0NRTThvSUVKSHIyM2gzd0xvd0w1Z2t4dTJLNVZwNklweTVONnlKMXo0OXNlcl93YkFZQzFiaFJXX1NZQ3VtaUZBci1JRjNzQQ?oc=5"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/wBUcoC8/britania-sprisnuje-obranu-pred-dronmi-vlada-obmedzi-vzdusny-priestor-nad-dalsimi-155-vojenskymi-zonami/"
           ]
         ],
-        "perex": "Pôrodnice na Slovensku zverejnili zoznam nezvyčajných mien, ktoré rodičia vybrali pre svoje deti v uplynulom roku. Medzi kurióznymi menami sa objavili napríklad Ruja, Luciano Grófo či Šhanajka."
-      },
-      {
-        "headline": "Európska únia zavádza nové pravidlá pre batérie",
-        "links": [
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0Y1S3Ruc2VYbnRnREdQbE9ZQ1F6cGRmbDktQkZxd1RNbzhMUE94OHZqS1ZVWVlRQmVWNGhnanhMYjl0cndmcXlvaXpwTGdrZHVmNXhveWFHNTljbmd1cU1FbUV1bDU3UHo1UEhsYkF5OW5IOG1qWktuR0tLZ1NIRnRIMDFKaGZKa2YwbDFMcTFxbnFmY1RpMXowNjE?oc=5"
-          ]
-        ],
-        "perex": "Členské štáty Európskej únie sa pripravujú na implementáciu nových legislatívnych pravidiel týkajúcich sa batérií. Cieľom opatrení je sprísnenie noriem a zvýšenie bezpečnosti v tejto oblasti."
-      },
-      {
-        "headline": "Obce na juhu stredného Slovenska dlhodobo trpia nedostatkom pitnej vody",
-        "links": [
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWTNsUGkxTjRqV3BHYzktUzJqa3RXSHZFXzJZeExvTmdJaVRZQ1FuRjFXTWFpX3ZWR25YZjRFeURmdG9uWFlGajhIQjhkdTUzUGlhV2lndmgzb3FfTEoxT2JGc19IR3ZGQWdtRWRHWWswcDZ5a3BEYTVOOFd3SkxEdzdwYkZycm9ObGxuN3p3NWJHV1dVb1BZNi0yMmkyeElpT0xnN2hyU3R3V0pEWWpDTzltZGhTUGFyQ1RPRXplN3pvV29OSm9LYTFhM0FzZlhOTnJrQ2QwdzBXaVF4VklxUEM3dDE3cnZMYTNSMlVn?oc=5"
-          ]
-        ],
-        "perex": "Viaceré obce na juhu stredného Slovenska čelia pretrvávajúcej mimoriadnej situácii spojenej s nedostatkom pitnej vody. Problém, ktorý trvá už niekoľko mesiacov, naďalej komplikuje život miestnym obyvateľom."
-      },
-      {
-        "headline": "Tragédia v Juhoafrickej republike: Blesk zabil šesť ľudí",
-        "links": [
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnY4bS1kMlNFV2lqcmZLQXZadkxlY0stcUxxVWxQX2l4UldaU3AtdUl0VmxuV1VaZ1VSZVNHVE8xWGQxZzVURGdmcW40TUJoUHB5T3hmbGdWUGdvRXl4cmtYTW81eEFESUQtSWQ3QjNjUG1ZS0NabjFCTnlSbDR3aTdxMVVfYndkdS11a2U0YUhJaWc1NUpydFhJSTFuVGlnTllUNUNELXNRd24zTnc?oc=5"
-          ]
-        ],
-        "perex": "V Juhoafrickej republike došlo k nešťastiu, pri ktorom po zásahu bleskom zahynulo šesť osôb. Bližšie podrobnosti o incidente zatiaľ neboli zverejnené."
-      },
-      {
-        "headline": "Medveď s mláďaťom sa opäť objavil v blízkosti obydlí",
-        "links": [
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDAxOThVUmowMlJ6LVhRWng0amcwVGs3YWRZMUFZdDFua2twaExtVTBFSlNPY1BXcVhGdHFsVVl1ZS1WQ2ZPRmdrbnFxMnFoeTg1YkRVOXZEbUlfVUhkel95c0M0d1dva2R2X2pvRm1IRDZYdEQ1MS1HNXBjbnVTR2t4RlVYRnFWMGlTSDZsRUZHX0FpUzJrVmNFWjAta3hyZ1V6STlVVlI3Z1hBcTNWWnVPZw?oc=5"
-          ]
-        ],
-        "perex": "Obyvatelia zaznamenali ďalší výskyt medveďa v tesnej blízkosti ľudí. Tentoraz bola šelma spozorovaná aj s mláďaťom, čo zvyšuje obavy z možného stretu."
+        "perex": "Britská vláda obmedzí vzdušný priestor nad ďalšími 155 vojenskými zónami. Opatrenie reaguje na rastúcu hrozbu nepriateľských dronov v citlivých oblastiach."
       }
     ],
-    "ts": 1798127780.105705
+    "ts": 1798130154.7614865
   },
   "meta": {
-    "last_collection_ts": 1798128657.3923798,
+    "last_collection_ts": 1798130148.2029521,
     "last_feed_error_ts": 1798095366.8251874,
     "last_llm_error_ts": 1798123043.012462,
-    "last_run_ts": 1798128657.7104337,
-    "last_synthesis_ts": 1798127780.1056995
+    "last_run_ts": 1798130149.3624666,
+    "last_synthesis_ts": 1798130154.7614813
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/komentare/c/perfektne-vianoce?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Sviatky nie sú skúškami z dokonalosti",
-      "pub": 1798041605,
-      "s": "SME",
-      "t": "Perfektné Vianoce",
-      "ts": 1798042264.3910418,
-      "u": "5429ac55298772ee7e03"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/42RQRq5/takto-si-macky-vyberaju-svojho-oblubeneho-cloveka/",
-      "p": "Mnohí si myslia, že mačky majú najradšej toho, kto ich kŕmi. Zvyk a každodenné maličkosti však často hovoria niečo úplne iné.",
-      "pub": 1798041600,
-      "s": "Aktuality",
-      "t": "Takto si mačky vyberajú svojho obľúbeného človeka",
-      "ts": 1798042264.3910458,
-      "u": "b0fc986c91dc82b76205"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/skauti-vyniesli-betlehemske-svetlo-na-l/1017697-clanok.html",
-      "p": "Skauti odpálili betlehemské svetlo i zamestnancom lanovky a kaviarne na Lomnickom štíte, plamienok priniesli aj na Skalnaté pleso.",
-      "pub": 1798041900,
-      "s": "Teraz.sk",
-      "t": "VIDEO: Skauti vyniesli betlehemské svetlo na Lomnický štít",
-      "ts": 1798042264.391048,
-      "u": "fffc3c9e5e5c26985f49"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1304889-vianocne-reklamy-umela-inteligencia-ai-mcdonalds-coca-cola",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Vianočné reklamy vytvorené umelou inteligenciou divákov neoslovili. Čo im prekáža?",
-      "ts": 1798042264.39105,
-      "u": "d983e503856888e01fb5"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/britania-oznacila-vaznenie-manzelov-v-irane-za-svojvolne?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Manželov Foremanovcov odsúdili za špionáž na desať rokov väzenia.",
-      "pub": 1798043601,
-      "s": "SME",
-      "t": "Británia označila väznenie manželov v Iráne za svojvoľné",
-      "ts": 1798043753.3165977,
-      "u": "e3e451f258642b9f6529"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGkwaV9PMzdzMzhRdkgwWDdKc3cxcHVwaElaUnNodTMtS0JkUFRYNlVqRHV0UlR1UHJDSllUY05TVG9KcjBZeF9oT2hNcUJLWnRHN1NJNEI0ZnZpa1ZYTWIyQ2tEVzBCckRqbVBqNi1iOVRsdjIwTzZEUDdEZE5lV0l0SHc5NXVFcHl0MEFCTW5UWlJ1Ym1RLUliRVY?oc=5",
-      "p": "Po nehode mu dávali tri dni, žije vyše dvadsať rokov. Pacienti v bdelej kóme sú pre štát stále neviditeľní SME.sk",
-      "pub": 1797853098,
-      "s": "SME (GNews)",
-      "t": "Po nehode mu dávali tri dni, žije vyše dvadsať rokov. Pacienti v bdelej kóme sú pre štát stále neviditeľní",
-      "ts": 1798043753.3166006,
-      "u": "36ee19f6943160621ff3"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/dLS01eX/rusko-kratko-pred-vianocnym-primerim-podniklo-rozsiahle-utoky-na-ukrajinu-zahynulo-najmenej-17-ludi/",
-      "p": "Jedným z cieľov ruských útokov bola podľa Volodymyra Zelenského aj priehrada Kyjevskej vodnej elektrárne, od ktorej závisia životy státisícov ľudí.",
-      "pub": 1798043168,
-      "s": "Aktuality",
-      "t": "Rusko krátko pred vianočným prímerím podniklo rozsiahle útoky na Ukrajinu. Zahynulo najmenej 17 ľudí",
-      "ts": 1798043753.316603,
-      "u": "ff00802acd53cc1dce53"
-    },
-    {
-      "l": "https://dennikn.sk/6463102/newsfilter-fico-chce-vyhrat-volby-pre-vlastne-zadostucinenie/",
-      "p": "Desivá predvianočná samodiagnostika",
-      "pub": 1798043196,
-      "s": "Denník N",
-      "t": "Newsfilter: Fico chce vyhrať voľby pre vlastné zadosťučinenie",
-      "ts": 1798043753.316604,
-      "u": "9d948fb81128041749a7"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/svet/clanok/2104017-brutalita-ruska-v-predvecer-vianoc-cely-svet-teraz-bude-sledovat-moskvu-vyhlasila-kallasova?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Pri ruských raketových a dronových útokoch na Ukrajinu zahynulo od utorka večera do stredy poludnia 17 ľudí a desiatky ďalších utrpeli zranenia, informovala v stredu agentúra AP s tým, že úrady museli v Kyjeve uzavrieť aj dôležitý most, ktorý poškodil jeden z útokov.",
-      "pub": 1798042628,
-      "s": "Pravda",
-      "t": "Brutalita Ruska v predvečer Vianoc. Kallasová vyslala Moskve ostrý odkaz: Celý svet vás bude sledovať",
-      "ts": 1798043753.3166058,
-      "u": "c7ec9fdf0628e5fb1bb7"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2lybFRPTUdVY2FDN0p5Q0JIOTJjQWNLeW5LalR4UEx1R0xvTlZWUjJxemJxa01zQ1E0Mlp6dVVRdzhJbkJFTWxyaTZWX0lRUlFGNndZTVdYMWY5NEt2ak9FWmtGbTN2ZF9pYVJxOHQ4N29DZXYtUWo3VEFzMkQtZEJLTmxxTHhLdFE4U1ctU3BTa0VWZXc?oc=5",
-      "p": "NBS upozorňuje na nelegálne kryptoplatformy bez oprávnenia tnlive.sk",
-      "pub": 1798032433,
-      "s": "TN Live",
-      "t": "NBS upozorňuje na nelegálne kryptoplatformy bez oprávnenia",
-      "ts": 1798043753.3166065,
-      "u": "1145a9de019dd6fbf18c"
-    },
     {
       "l": "https://www.sme.sk/svet/c/v-grecku-zadrzali-byvaleho-spolupracovnika-premiera-pre-kauzu-sledovania-telefonov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Grigoris Dimitriadis odmietol vypovedať o škandále so špionážnym softvérom Predator, neskôr ho prepustili.",
@@ -2977,6 +2907,87 @@
       "t": "Od debutu v bol krôčik. Srbská legenda prezradila, prečo si nikdy neobliekla slovenský dres",
       "ts": 1798128657.7104316,
       "u": "f48471bdf92dc567e127"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/v-ruskom-arktickom-pristave-dudinka-vypadlo-kurenie-pri-20-stupnovych-mrazoch?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Putin nariadil úradom, aby monitorovali situáciu.",
+      "pub": 1798129276,
+      "s": "SME",
+      "t": "V ruskom arktickom prístave Dudinka vypadlo kúrenie pri 20 stupňových mrazoch",
+      "ts": 1798130149.36216,
+      "u": "b358cec5935946afcbab"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/domace/clanok/2104325-uzavreli-donovaly-pre-vozidla-nad-12-ton-pre-silne-snezenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Horský priechod Donovaly je vo štvrtok pre silné sneženie uzatvorený pre vozidlá nad 12 ton. Vodiči musia so snehom počítať aj na viacerých ďalších úsekoch ciest. Slovenská správa ciest (SSC) o tom informuje na svojom webe zjazdnost.sk.",
+      "pub": 1798128931,
+      "s": "Pravda",
+      "t": "Uzavreli Donovaly pre vozidlá nad 12 ton pre silné sneženie",
+      "ts": 1798130149.3621638,
+      "u": "6da1d2d08c75fdc7f41d"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlcyb2l4YVYwZks1dVFyRmxqaEpDRk1MOFhIVklmMG56ZGVCS1FmY0c4OVNtTWNyU09hUWp3YldyZVdOcjhIYW45VFNheV9YcnRZa1p4QXJ4WGhJM3U2Vm1qZDZ5dExBcUwtdV9Mc0NxZXBjTFc2SzB3Z3hTVXduX0RpanhlRjVkU2xjMFBRcGI2LTMwdDVNb2JUN2tyblZEUXZvcVBaZDZlWE9QWGh4UU1IRQ?oc=5",
+      "p": "Slováci ho užívali takmer 30 rokov. Dodávky známeho lieku sa však skončili tnlive.sk",
+      "pub": 1798116660,
+      "s": "TN Live",
+      "t": "Slováci ho užívali takmer 30 rokov. Dodávky známeho lieku sa však skončili",
+      "ts": 1798130149.3621652,
+      "u": "ad2fe06ac0d116c0c9d9"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSk1DODVpU1lwQ0hBcGxGOVc1LTJXSDdzU09GWTRUdjR6Tjl1VUFkWC03Q0FQZkRSeDRpNUpHM2QxR1A1STRIYkMyUF9zbXVFTldNcG95dVdXRkJJcE1pVDJuYmNOdkEyR2JjNnRXQWItc1lveHExQ0FZU2FUdkZSUXQwZjYtak05cHJyY25QZ1VoWE81TVFWUnZtTURDQ3Iydkc5czBpaTlpQzBmX1FQSWh6T01GOUxOektFTmFZYXJJUkdHNWxBb0pySDhEMW8?oc=5",
+      "p": "Žena kradla ozdoby z mestského stromčeka. Myslela si, že krabičky na ňom sú skutočné darčeky tnlive.sk",
+      "pub": 1798092000,
+      "s": "TN Live",
+      "t": "Žena kradla ozdoby z mestského stromčeka. Myslela si, že krabičky na ňom sú skutočné darčeky",
+      "ts": 1798130149.3621671,
+      "u": "7cadfa7a993368c2e0f9"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3FwbUpGWEQ5aXBCOWtDLWJJbHRZOUREMVBqUE5wdUdYSmVHdW81UFlfNlJNYk9XMXJCZ09FT3B5Tm1wRHFuQUpPcG5pSDRKUS1ldnRnMWtCNGNMTm1oQ1llZzNUdGgzYnpsU3JYZml6LXFVWjgtSVM4R1oxbUxNZ19qalJiam4xdF81djlnSlJBRFVsWGdsby1lNWY4QWlZY1c5ckFOZGJYdm04UXRWWGdaTW5EVHc?oc=5",
+      "p": "Bodka za fantastickou kariérou. Olympijský víťaz sa rozlúči po Australian Open tnlive.sk",
+      "pub": 1798128900,
+      "s": "TN Live",
+      "t": "Bodka za fantastickou kariérou. Olympijský víťaz sa rozlúči po Australian Open",
+      "ts": 1798130149.362168,
+      "u": "c411d686c9ebdf5ac33f"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGg5TTdTWkxESWw4cHBZS3BxMmZkX3RiS3pweUktNTFMRjNHeERUdVV3a1JWeHRDYUhKZExfdGNKWDNBZ3NTZFF0dmMwYmhyOTRYVmlBZy1SUXA1SkhqMG4xNkZYWkhydmdabWx2YlpwUnRxYlhCd3hBYnhybERhTDkyZHFYcmxuVzNaSFdBdGhmYlJ4aVlOOEZVcFYyX2R0OFp0UTc0dHF6WDE5Mk92a1ZRQlF1dE9YRWwtNXpzMlptOHhmRDlwVWVRamppOENpT3EzU0xJX1U1MEY5dERwbmpRMA?oc=5",
+      "p": "Slovák v službách Sparty Praha môže chýbať mesiace. Český klub sa údajne zaujíma o Suslova aj hviezdu Niké ligy tnlive.sk",
+      "pub": 1798128300,
+      "s": "TN Live",
+      "t": "Slovák v službách Sparty Praha môže chýbať mesiace. Český klub sa údajne zaujíma o Suslova aj hviezdu Niké ligy",
+      "ts": 1798130149.3621693,
+      "u": "722a9c024b7c9e8069e0"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGVFZV83UHk2VG9uMEdGMnMyWXJFVUR4UmVhcDdLT3puTWxPeFlJX2xiaXpIc2NmaEVlT0k1NnlwZ2RqVVpWc2ZuN0M3R19ZaUhYVWxPcm1iX1dyeFZzUmhtdmQ4ckFTSVU1eXRyQTVhMXloRG1KdFh4Z1N4UnU0X19ZenhOY1FLQzVMczJGNWxQR05FeE5FeV9nNm94NVBXdEk1WDVYbzVPekVNcnN1eFBLV3VYZFlua1ZjRE9oSlJ6T1ItMnJHVXpGbWItN0U?oc=5",
+      "p": "Kúpili si spoločné lôžka vo vlaku, no mali spať s cudzími mužmi. Zákaznícka linka ich nepotešila tnlive.sk",
+      "pub": 1797940285,
+      "s": "TN Live",
+      "t": "Kúpili si spoločné lôžka vo vlaku, no mali spať s cudzími mužmi. Zákaznícka linka ich nepotešila",
+      "ts": 1798130149.3621716,
+      "u": "62602804a4434708599a"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0wxMElROGFVSGdpbGo4TXFGVG9QNTZWZGJHRlBLc0ZWLVoyTGhPV2E2ZHlYeDM2WlRqM2lmUC12eThJTnRaS3NNZ2NYb1dBRlQzSUdFY0UySnZtQjhTcGtwQ3NXcXVqMmtVeUstVGVpaElud25KMTA3UWM0SDBfWFJxZzJ1QlhuSmVDVlZqTXQ0N29SM29NTHdFQ1VicEhEZTQ1OTdRaHA0eVY3STNrQ2FYQ3RzVzk4VUVveA?oc=5",
+      "p": "Yandex prekryla na svojich satelitných mapách najmenej 247 ruských vojenských zariadení tnlive.sk",
+      "pub": 1798111871,
+      "s": "TN Live",
+      "t": "Yandex prekryla na svojich satelitných mapách najmenej 247 ruských vojenských zariadení",
+      "ts": 1798130149.3621728,
+      "u": "68235f2d67f1afd85472"
+    },
+    {
+      "l": "https://www.noviny.sk/zahranicie/1305299-duma-umoznila-putinovi-akokolvek-obmedzovat-internet-a-komunikaciu-pre-rusov",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Duma umožnila Putinovi akokoľvek obmedzovať internet a komunikáciu pre Rusov",
+      "ts": 1798130149.3621745,
+      "u": "25b892ea2f2caf5e025b"
     }
   ],
   "recent_alerts": [
@@ -6187,6 +6198,7 @@
     "2589bbe8c21a81d1c014": 1797588656.63298,
     "25aa0859e8de0dc3bd55": 1796988949.3910112,
     "25b4a7cd821daf7ee068": 1797847866.6312082,
+    "25b892ea2f2caf5e025b": 1798130149.3621736,
     "25ba9e181e7b664cd68c": 1797257477.0930376,
     "25c22b1038cf9b1d2fea": 1797744949.2940428,
     "25c64c53a0d79dca2583": 1796969456.6168294,
@@ -8349,6 +8361,7 @@
     "624364121398705d057c": 1797364548.5571702,
     "62567fbfe6a9adc41b6d": 1798039279.730103,
     "625e670581e8cef2c694": 1796920562.62639,
+    "62602804a4434708599a": 1798130149.3621712,
     "626bc10ae6871901e79a": 1797482151.5434468,
     "626e9642dfe908e4e8d3": 1797077462.047188,
     "627002b7dee12115aea0": 1797369665.5593877,
@@ -8530,6 +8543,7 @@
     "6816432af05c4fc2d878": 1798014957.9787242,
     "68170c47e5be15dcf6ad": 1797320141.9687064,
     "6817d6431d408e2936c5": 1797448862.2126958,
+    "68235f2d67f1afd85472": 1798130149.3621724,
     "68238ffc183ed3bf0a32": 1797974460.1779006,
     "6829ef563ef08eaad9d3": 1797599461.510519,
     "682a89774adb25666f12": 1797071745.3259385,
@@ -8737,6 +8751,7 @@
     "6d9dffcaa7c5a6324d09": 1797352548.6327128,
     "6d9e1fa8621df375e181": 1797889445.9632072,
     "6da0b8a69db9f084c3d4": 1797510946.3855016,
+    "6da1d2d08c75fdc7f41d": 1798130149.3621614,
     "6da8ac5ae5ac6e6fbdd8": 1797654957.6068697,
     "6db80ffe0de4e29be541": 1797518152.3014276,
     "6dbcbc92c73d25311e79": 1797443744.1930668,
@@ -8885,6 +8900,7 @@
     "721c1d5607d6762106bd": 1797253858.9290988,
     "721d360b735f21a677eb": 1796988949.3910065,
     "72226be2e3e0a3fb0725": 1797009649.1810973,
+    "722a9c024b7c9e8069e0": 1798130149.3621686,
     "7238e7c969195475fd76": 1797364548.557159,
     "7239825c9b8ac29d83be": 1797872157.019926,
     "7245c3277f9bc2542c9b": 1797264651.641196,
@@ -9255,6 +9271,7 @@
     "7c9b3bc4cec2814d6a0f": 1797253858.929087,
     "7cabcefe17c36a0b270f": 1797458145.9413283,
     "7cad6ac9038d9f0dea2a": 1797572151.4900053,
+    "7cadfa7a993368c2e0f9": 1798130149.362166,
     "7cb4dea94c2575812e6c": 1797250255.4915333,
     "7cb6795c8c31b0b7540b": 1797843345.9348428,
     "7cc10f18e20d3cda3b94": 1797418544.6036496,
@@ -9860,6 +9877,7 @@
     "8e0856e023b91ece399d": 1797863771.7315724,
     "8e0e3320b418e01290e1": 1797316553.2259626,
     "8e0f98e07ec3b0327105": 1797445255.63291,
+    "8e133b604207a467bba1": 1798130149.3621755,
     "8e18e46cdd8c0233c7e0": 1797581455.095655,
     "8e1fe97a41822855b533": 1797415857.0924163,
     "8e2265cf04a4066395aa": 1797684945.9852848,
@@ -10957,6 +10975,7 @@
     "ad1b0910d80c7b44a12b": 1796980253.871526,
     "ad1cfa2e14ef0deb8f6b": 1797077462.0472016,
     "ad2e04eb797f45523e3a": 1796930453.5796692,
+    "ad2fe06ac0d116c0c9d9": 1798130149.3621645,
     "ad33aa8c66984ca3f966": 1797575755.9848058,
     "ad3a6e34bba81d5812cc": 1797789351.2170837,
     "ad3b561d0d6d91449af4": 1796979346.9703953,
@@ -11172,6 +11191,7 @@
     "b344defaa6ce4d811a38": 1797544546.0596023,
     "b351257baada2602a13d": 1796980253.8715377,
     "b35777f18be9f7d436c7": 1797765058.4001846,
+    "b358cec5935946afcbab": 1798130149.3621564,
     "b35ce2d230cbec3df849": 1797009649.181105,
     "b36c84ef4f34900f983f": 1796921751.9054801,
     "b36cad7840a98a9059ef": 1796986549.3289838,
@@ -11786,6 +11806,7 @@
     "c3fbbee7065dbb82349b": 1797175252.2970653,
     "c4021d667f97993fae43": 1797077462.0472107,
     "c40df041ece38e7a445d": 1798040177.5823414,
+    "c411d686c9ebdf5ac33f": 1798130149.3621674,
     "c419740c8d441db1d1f8": 1797412860.7712755,
     "c42b54c79f1509b45950": 1796978145.0874555,
     "c42d99e038b40b38c545": 1797082558.7390692,
@@ -13912,82 +13933,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798128657.7103953
+      "ts": 1798130149.3621302
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/manchester-united-kriza-lammens-nottingham-2026122316051973574",
-      "p": "Belgický brankár Senne Lammens vyhlásil, že futbalisti Manchestru United musia pristúpiť k nedeľnému zápasu proti Nottinghamu Forest ako k najdôležitejšiemu zápasu života.",
-      "s": "Šport.sk",
-      "t": "Manchester United prežíva historickú potupu. Lammens: Zápas s Nottinghamom je najdôležitejší v živote",
-      "ts": 1798042264.3910542,
-      "u": "95213f41c9997a257871"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/xabi-alonso-tabulka-premier-league-10-miesto-2026122316012806098",
-      "p": "Tréner Chelsea Xabi Alonso pred zápasom 17. kola Premier League na pôde Coventry, ktorý je naplánovaný na 27. decembra o 15.00 h, hovoril o potrebe tímu zareagovať na prehru s Aston Villou (0:2).",
-      "s": "Šport.sk",
-      "t": "Xabiho Alonsa 10. miesto Chelsea netrápi. Tabuľka vraj nie je až taká dôležitá",
-      "ts": 1798043753.3166096,
-      "u": "e61b31de1b537b649d32"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/lammens-zapas-s-nottinghamom-musime-b/1017698-clanok.html",
-      "p": "United prehrali v nedeľu na pôde úradujúceho majstra Arsenalu 2:3, no kapitán Bruno Fernandes napriek tomu vyhlásil, že mužstvo sa zachráni.",
-      "s": "TERAZ.SK",
-      "t": "Lammens: Zápas s Nottinghamom musíme brať ako najdôležitejší v živote",
-      "ts": 1798043753.3166115,
-      "u": "899173e749aa816c728a"
-    },
     {
       "l": "https://sport.aktuality.sk/sport-extra/clanok/samuel-umtiti-barcelona-depresia-messi-2026121510202954578",
       "p": "Samuel Umtiti zažil sen každého futbalistu, keď v roku 2018 získal s Francúzskom titul majstra sveta. To, čo malo byť vrcholom jeho kariéry, sa však stalo začiatkom nočnej mory. Bývalý stopér Barcelony, v ktorej pôsobil v rokoch 2016 až 2023, prezradil, že prešiel dlhým obdobím depresie, cítil sa op",
@@ -14867,6 +14864,14 @@
       "t": "Putina nazýva priateľom. Dlhoročného prezidenta IIHF uviedli do ruskej siene slávy",
       "ts": 1798127755.5428333,
       "u": "4d82e6a4d8b6666c92f2"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVVhMUDJMZmJ0S3p2bVRTa3FhV09ETXlRUWU3VnJCUElMUkNSRl91Nng0Z1RfUDJlQ0lYVEdxVnllcktnYzJUcjQ2YmtzNnFnaTFUZHFlOHAzejRabEN0TVZUNlJ0azlUYmNOc3BuYTJwUlFIejJKcHFBUFEzMXRJNWQ5eURwdXNmS1lJU09TWm1XYjRidVQwZTZn?oc=5",
+      "p": "Diskusia: Putina nazýva priateľom. Dlhoročného prezidenta IIHF uviedli do ruskej siene slávy Sportnet",
+      "s": "SPORTNET",
+      "t": "Diskusia: Putina nazýva priateľom. Dlhoročného prezidenta IIHF uviedli do ruskej siene slávy",
+      "ts": 1798130149.362178,
+      "u": "8e133b604207a467bba1"
     }
   ],
   "sport_source_status": {
@@ -14874,25 +14879,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798128657.7104127
+      "ts": 1798130149.3621483
     },
     "sportnet_gnews": {
-      "error": "HTTP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asportnet.sme.sk&hl=sk&gl=SK&ceid=SK%3Ask",
+      "error": null,
       "name": "SPORTNET",
-      "ok": false,
-      "ts": 1798128657.7104158
+      "ok": true,
+      "ts": 1798130149.3621511
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798128657.7104185
+      "ts": 1798130149.3621538
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798128657.7104173
+      "ts": 1798130149.3621528
     }
   }
 }
