@@ -1,18 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Kybernetické útoky ohrozili údaje stoviek tisíc ľudí v Južnej Kórei",
-      "ts": 1798185389.177131
-    },
-    {
-      "headline": "Česko od januára zavádza zmeny v pravidlách cestnej premávky",
-      "ts": 1798185389.177131
-    },
-    {
-      "headline": "Vianočné sviatky prinášajú zvýšený nápor na urgentné príjmy",
-      "ts": 1798185389.177131
-    },
-    {
       "headline": "Hnutie Republika sa ospravedlnilo lekárovi Petrovi Sabakovi",
       "ts": 1798187755.9006817
     },
@@ -143,37 +131,61 @@
     {
       "headline": "Trinidad a Tobago prerušuje diplomatické vzťahy s Kubou",
       "ts": 1798198563.3785534
+    },
+    {
+      "headline": "Zostrelený objekt nad Fínskom bola podľa prezidenta s veľkou pravdepodobnosťou ruská raketa",
+      "ts": 1798199793.4965048
+    },
+    {
+      "headline": "Donald Trump tvrdí, že príčina výbuchu v srbskej továrni bude známa do 24 hodín",
+      "ts": 1798199793.4965048
+    },
+    {
+      "headline": "Letecká aj cestná doprava v USA čelí obrovským meškaniam pre mrazivé počasie",
+      "ts": 1798199793.4965048
+    },
+    {
+      "headline": "Austrálske Sydney zasiahli najchladnejšie Vianoce za posledných dvadsať rokov",
+      "ts": 1798199793.4965048
+    },
+    {
+      "headline": "Francúzsko podozrieva zo zásahu do e-mailov ministerstva vnútra cudzí štát",
+      "ts": 1798199793.4965048
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.5-flash",
     "topics": [
       {
-        "headline": "USA dodajú Ukrajine rakety Patriot, zaplatia ich spojenci",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/l9AXxx1/donald-trump-slubil-ukrajine-dalsie-rakety-do-systemov-patriot-zaplatia-za-ne-europski-spojenci-v-nato/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/usa-dodaju-ukrajine-dalsie-rakety-do-systemov-patriot-zaplati-za-ne-nato?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Donald Trump potvrdil, že USA pošlú Ukrajine cez NATO ďalšie rakety Patriot, pričom náklady uhradia európski spojenci. Ukrajinská protivzdušná obrana sa tak dočká kľúčovej posily."
-      },
-      {
-        "headline": "Fínsko zostrelilo vo svojom vzdušnom priestore neznámy objekt",
+        "headline": "Zostrelený objekt nad Fínskom bola podľa prezidenta s veľkou pravdepodobnosťou ruská raketa",
         "links": [
           [
             "Pravda",
             "https://www.pravda.sk/spravy/svet/clanok/2104513-finsko-zostrelilo-objekt-vo-svojom-vzdusnom-priestore-podla-prezidenta-islo-zrejme-o-rusku-raketu?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/vTMeyNI/objekt-ktory-v-stredu-nad-krajinou-zostrelili-finske-stihacky-bol-s-velkou-pravdepodobnostou-ruska-raketa/"
           ]
         ],
-        "perex": "Fínske vzdušné sily zneškodnili v stredu objekt vo svojom vzdušnom priestore. Podľa slov prezidenta išlo pravdepodobne o ruskú strelu s výbušninou."
+        "perex": "Fínske armádne stíhačky zneškodnili vo svojom vzdušnom priestore neznámy objekt naložený výbušninami. Prezident krajiny potvrdil, že išlo pravdepodobne o ruskú raketu, pričom ide o prvý takýto zásah od 40. rokov minulého storočia."
       },
       {
-        "headline": "Nepriaznivé počasie v USA ochromilo dopravu a spôsobilo meškania",
+        "headline": "Donald Trump tvrdí, že príčina výbuchu v srbskej továrni bude známa do 24 hodín",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/MdKk6HM/donald-trump-tvrdi-ze-pricina-vybuchu-v-srbskej-tovarni-prva-iskra-moze-byt-znama-do-24-hodin/"
+          ],
+          [
+            "Noviny.sk",
+            "https://www.noviny.sk/zahranicie/1305352-trump-vybuch-srbsko-baric-prva-iskra-rusko-vysetrovanie"
+          ]
+        ],
+        "perex": "Americký prezident Donald Trump sa prvýkrát verejne vyjadril k ničivému výbuchu v srbskom závodé Prva Iskra v Bariči. Hoci sa zdržal priameho obviňovania, médiá špekulujú o možnom zapojení dronov ruskej rozviedky GRU."
+      },
+      {
+        "headline": "Letecká aj cestná doprava v USA čelí obrovským meškaniam pre mrazivé počasie",
         "links": [
           [
             "SME",
@@ -184,20 +196,24 @@
             "https://www.noviny.sk/zahranicie/1305354-usa-vianoce-nepriaznive-pocasie-meskanie-letov-nehody-vypadky-elektriny"
           ]
         ],
-        "perex": "Silné počasie narušilo cestovanie v Spojených štátoch a vyžiadalo si tisíce meškaní letov. Údaje ukazujú viac ako sedemtisíc meškajúcich spojov a množstvo dopravných nehôd."
+        "perex": "Nepriaznivé vianočné počasie skomplikovalo cestovanie tisícom Američanov naprieč celými Spojenými štátmi. Úrady zaznamenali viac ako 7 400 meškaní letov, stovky zrušených spojov a množstvo dopravných nehôd."
       },
       {
-        "headline": "Sydney zažilo najchladnejšie Vianoce za takmer 20 rokov",
+        "headline": "Austrálske Sydney zasiahli najchladnejšie Vianoce za posledných dvadsať rokov",
         "links": [
           [
             "SME",
             "https://www.sme.sk/svet/c/sydney-zazilo-najchladnejsie-vianoce-za-poslednych-takmer-20-rokov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "TN Live",
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUVzMGNtMUVodkd3bG1SQnZ3QWtYTFE4ZnBaQWJOVHRLR1pVS1gtaGxId2xlaTlRVkhKUVE4c1lGY2doeE9FNGpxYllZVVRHUnoydDNsMUp6RWZMZ0ZnaTNhdkJEZU5lTWRoRXhFWjNLN09mZjdSU1A1bEZFcXdGMFl1TVlILTlvWVhMSFItSFZyajdtR3JkeXFFWTFjX3RlZ3U2UWg5QWhaYkwxeXZ5bWl3?oc=5"
           ]
         ],
-        "perex": "Obyvatelia austrálskeho Sydney čelili najchladnejším Vianociam za posledné takmer dve desaťročia. Meteorologický úrad navyše vydal varovanie pred silným vetrom a mohutným príbojom."
+        "perex": "Obyvatelia austrálskeho mesta Sydney strávili tohtoročné sviatky v neobvykle chladnom počasí. Meteorológovia okrem nízkych teplôt vydali aj výstrahy pred silným vetrom a mohutným príbojom."
       },
       {
-        "headline": "Francúzske úrady vyšetrujú kybernetický útok na ministerstvo vnútra",
+        "headline": "Francúzsko podozrieva zo zásahu do e-mailov ministerstva vnútra cudzí štát",
         "links": [
           [
             "SME",
@@ -208,83 +224,19 @@
             "https://www.aktuality.sk/clanok/SMcI7q4/francuzske-urady-vysetruju-kyberneticky-utok-na-system-ministerstva-vnutra-podozrievaju-zahranicnych-hackerov/"
           ]
         ],
-        "perex": "Parížska prokuratúra poverila kontrarozviedku vyšetrovaním kybernetického útoku na systém ministerstva vnútra. Z incidentu je predbežne podozrivá zahraničná vláda."
-      },
-      {
-        "headline": "Trinidad a Tobago prerušuje diplomatické vzťahy s Kubou",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/ynXEM4F/trinidad-a-tobago-prerusuje-diplomaticke-vztahy-s-kubou-a-stahuje-svojich-diplomatov-z-havany/"
-          ]
-        ],
-        "perex": "Karibský štát Trinidad a Tobago sa rozhodol prerušiť diplomatické vzťahy s Kubom a stiahol svojich diplomatov z Havany. Konzulárne vzťahy však podľa vyhlásenia zostávajú zachované."
+        "perex": "Parížska prokuratúra poverila kontrarozviedku vyšetrovaním rozsiahleho kybernetického útoku na rezort vnútra. Únik dát sa týka správ mobilných zariadení a e-mailov približne 15-tisíc zamestnancov."
       }
     ],
-    "ts": 1798198563.3785455
+    "ts": 1798199793.4964952
   },
   "meta": {
-    "last_collection_ts": 1798198557.7802067,
+    "last_collection_ts": 1798199755.0434496,
     "last_feed_error_ts": 1798179065.4581363,
     "last_llm_error_ts": 1798123043.012462,
-    "last_run_ts": 1798198558.2717547,
-    "last_synthesis_ts": 1798198563.378538
+    "last_run_ts": 1798199755.551462,
+    "last_synthesis_ts": 1798199793.4964905
   },
   "recent": [
-    {
-      "l": "https://www.aktuality.sk/clanok/QBQ3zbo/ruske-rakety-schovane-v-umelom-lese-yandex-prekryl-na-satelitnych-mapach-najmenej-247-tajnych-zariadeni/",
-      "p": "Ruský Yandex systematicky prekrýva vojenské základne replikovanou krajinou, ukázala analýza The New York Times. Skrytých môže byť omnoho viac lokalít.",
-      "pub": 1798112633,
-      "s": "Aktuality",
-      "t": "Ruské rakety schované v umelom lese. Yandex prekryl na satelitných mapách najmenej 247 tajných zariadení",
-      "ts": 1798113356.5090523,
-      "u": "af8684a0ce5db3a86cee"
-    },
-    {
-      "l": "https://dennikn.sk/6460808/vianoce-za-ostnatym-drotom-sviatky-ktore-vazni-v-gulagoch-slavili-potajomky/",
-      "p": "Autor je predseda a zakladateľ organizácie Gulag.cz. Vianoce v sovietskych pracovných táboroch oficiálne neexistovali. Ateistický štát náboženské sviatky zakázal, väzni museli pracovať aj na Štedrý deň a za modlitbu, koledu alebo tajnú omšu hrozil trest, napríklad samotka. Režim toleroval len Nový r",
-      "pub": 1798113303,
-      "s": "Denník N",
-      "t": "Vianoce za ostnatým drôtom: sviatky, ktoré väzni v gulagoch slávili potajomky",
-      "ts": 1798113356.5090568,
-      "u": "4e2bf72bfa3ac3cc6834"
-    },
-    {
-      "l": "https://dennikn.sk/6460470/preco-so-sebou-nosim-mincu-z-cias-frantiska-jozefa/",
-      "p": "Autor je spisovateľ a lektor. Začalo sa to nenápadne. Striebornú korunu z roku 1893 som chcel iba ukázať kamarátovi. Potom som ju však zabudol vyložiť z peňaženky. Po niekoľkých dňoch som nakupoval v supermarkete a vonkoncom som nemohol nájsť vhodnú mincu do vozíka. Skúsil som teda Františka Jozefa.",
-      "pub": 1798113260,
-      "s": "Denník N",
-      "t": "Prečo so sebou nosím mincu z čias Františka Jozefa",
-      "ts": 1798113356.5090587,
-      "u": "e513c9da3b7f7a6369a0"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDAxOThVUmowMlJ6LVhRWng0amcwVGs3YWRZMUFZdDFua2twaExtVTBFSlNPY1BXcVhGdHFsVVl1ZS1WQ2ZPRmdrbnFxMnFoeTg1YkRVOXZEbUlfVUhkel95c0M0d1dva2R2X2pvRm1IRDZYdEQ1MS1HNXBjbnVTR2t4RlVYRnFWMGlTSDZsRUZHX0FpUzJrVmNFWjAta3hyZ1V6STlVVlI3Z1hBcTNWWnVPZw?oc=5",
-      "p": "Ďalší výskyt medveďa v blízkosti ľudí. Šelmu tentoraz videli aj s mláďaťom tnlive.sk",
-      "pub": 1798111560,
-      "s": "TN Live",
-      "t": "Ďalší výskyt medveďa v blízkosti ľudí. Šelmu tentoraz videli aj s mláďaťom",
-      "ts": 1798113356.5090604,
-      "u": "a1df3885f04e275e8299"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1305248-rusko-yandex-satelitne-mapy-vojenske-zariadenia-falosne-snimky",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Ruský Yandex ukrýva vojenské zariadenia na mapách. Nahrádza ich lesmi a poľami",
-      "ts": 1798113356.509062,
-      "u": "bbb0711e9abf244a67ea"
-    },
-    {
-      "l": "https://www.noviny.sk/slovensko/1305247-slovensko-kyberneticke-utoky-sutaj-estok-umela-inteligencia-kyberbezpecnost",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Slovensko denne čelí až stovkám kyberútokov. Šutaj Eštok upozorňuje na nové riziká",
-      "ts": 1798113356.5090637,
-      "u": "7b0b50030a9fc0aa4661"
-    },
     {
       "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0Y1S3Ruc2VYbnRnREdQbE9ZQ1F6cGRmbDktQkZxd1RNbzhMUE94OHZqS1ZVWVlRQmVWNGhnanhMYjl0cndmcXlvaXpwTGdrZHVmNXhveWFHNTljbmd1cU1FbUV1bDU3UHo1UEhsYkF5OW5IOG1qWktuR0tLZ1NIRnRIMDFKaGZKa2YwbDFMcTFxbnFmY1RpMXowNjE?oc=5",
       "p": "V Európskej únii čoskoro začnú platiť nové pravidlá pre batérie tnlive.sk",
@@ -2363,6 +2315,51 @@
       "t": "Tragický Štedrý deň na východe Slovenska. Pri nehode zomrela chodkyňa (†53)",
       "ts": 1798198558.2713096,
       "u": "34c91a1113531fbcf06e"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/objekt-zostreleny-nad-finskom-bola-zrejme-ruska-raketa?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Objekt bol podľa fínskeho prezidenta naložený výbušninami.",
+      "pub": 1798198539,
+      "s": "SME",
+      "t": "Objekt zostrelený nad Fínskom bola zrejme ruská raketa",
+      "ts": 1798199755.551157,
+      "u": "d5d71487c360a0c648d1"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/papez-lev-xiv-vo-vianocnej-kazni-varoval-pred-rizikom-ai?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Lev XIV. postavil obavy v súvislosti s AI do centra svojho pontifikátu.",
+      "pub": 1798197240,
+      "s": "SME",
+      "t": "Pápež Lev XIV. vo vianočnej kázni varoval pred rizikom AI",
+      "ts": 1798199755.5511603,
+      "u": "426b967101d7c1d4ee99"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/vTMeyNI/objekt-ktory-v-stredu-nad-krajinou-zostrelili-finske-stihacky-bol-s-velkou-pravdepodobnostou-ruska-raketa/",
+      "p": "Fínsko zažilo bezprecedentný bezpečnostný incident – prvýkrát od 40. rokov minulého storočia muselo použiť zbrane proti nepriateľskému cieľu vo vlastnom vzdušnom priestore.",
+      "pub": 1798199529,
+      "s": "Aktuality",
+      "t": "Objekt, ktorý v stredu nad Fínskom zostrelili stíhačky, bol s veľkou pravdepodobnosťou ruská raketa",
+      "ts": 1798199755.551163,
+      "u": "ae6ea4f916d7b6ea63e8"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/zdravotni-zachranari-zasahovali-poca/1017955-clanok.html",
+      "p": "Najviac výjazdov evidovali v Košickom a Prešovskom kraji.",
+      "pub": 1798198800,
+      "s": "Teraz.sk",
+      "t": "Zdravotní záchranári zasahovali počas Štedrého dňa v 1637 prípadoch",
+      "ts": 1798199755.5511642,
+      "u": "00dab7f43b53702b7e41"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcTBnZkRoNkdQLXltZVpOZDZTMzl4TV85R0VpZmJNU3FFRGVoYWh3NjRwNXVIdDhyODF5MW9veEZuLVN4VC1VbzdmN1U4X3RGVUJSTG9ZcGRseGRNazZQOTBsaGtrZ2tkUVJsbjA3WjBwX211c0tvUEZYVGJNTFI5c3Noc1ZfalB0MXVRVnZtV1B2a2gyT3BJdm9tMGFneXM?oc=5",
+      "p": "Republika sa ospravedlnila Sabakovi za nepravdivé tvrdenia tnlive.sk",
+      "pub": 1798197000,
+      "s": "TN Live",
+      "t": "Republika sa ospravedlnila Sabakovi za nepravdivé tvrdenia",
+      "ts": 1798199755.551165,
+      "u": "9ddc57a4ebc4e140ef4a"
     }
   ],
   "recent_alerts": [
@@ -4089,6 +4086,28 @@
       },
       "title": "Fínsko zostrelilo objekt vo svojom vzdušnom priestore. Prezident prezradil, čo zrejme zneškodnila jeho armáda",
       "ts": 1798198559.9072464
+    },
+    {
+      "links": [
+        "https://www.sme.sk/svet/c/objekt-zostreleny-nad-finskom-bola-zrejme-ruska-raketa?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+        "https://www.aktuality.sk/clanok/vTMeyNI/objekt-ktory-v-stredu-nad-krajinou-zostrelili-finske-stihacky-bol-s-velkou-pravdepodobnostou-ruska-raketa/"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Ide o závažný bezpečnostný incident v európskom vzdušnom priestore s priamym medzinárodným presahom.",
+      "signals": {
+        "direct_slovak_relevance": false,
+        "event_type": "security",
+        "geography": "europe",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Objekt zostrelený nad Fínskom bola zrejme ruská raketa",
+      "ts": 1798199757.9150753
     }
   ],
   "seen": {
@@ -4121,6 +4140,7 @@
     "00c3a42998793e870012": 1797188148.8821824,
     "00c82356ce30a100dc42": 1797741355.639078,
     "00da8ed8bb8281b66da7": 1798103474.5711646,
+    "00dab7f43b53702b7e41": 1798199755.5511634,
     "00de20ae73c0bbdf9b57": 1797491453.2267244,
     "00e28d171f9a6270d83b": 1798019752.69247,
     "00f99ad1e77c6b576d5b": 1797594952.9475684,
@@ -4171,7 +4191,6 @@
     "0265ec60812961a38f70": 1797420942.2782404,
     "026c517fc27727dcad94": 1797499760.2696881,
     "0273bdb1d1bbd98f8493": 1798006290.2948976,
-    "027c9e172590f4a445d2": 1796990144.2053769,
     "027d19b0ce32071c30d5": 1797242148.441276,
     "027e932f56790da199df": 1796997365.8063905,
     "028129a3ace5ead7c961": 1797948666.7603068,
@@ -4321,7 +4340,6 @@
     "06b4e7607f27123e78c3": 1797489349.3280864,
     "06b54a3f30f3d0cdcb22": 1797944161.92373,
     "06beb11be10ce099fd08": 1797875776.9220319,
-    "06c051505715065185cc": 1796990144.2053747,
     "06c37d5632e3910e43d1": 1798188955.3555794,
     "06d44d971345c6feb0f9": 1797489349.3280802,
     "06dd10404f3b1c58c411": 1798101355.383998,
@@ -4558,7 +4576,6 @@
     "0e2530d5dbfa668eb636": 1797774951.496586,
     "0e39fa0d1918f2d71d0e": 1797066653.0356524,
     "0e442118f3e4cf40ffdc": 1797713747.1630561,
-    "0e4ab2f5466b8a8ac785": 1796990144.2053895,
     "0e4f99150c80347dbd46": 1797059454.811983,
     "0e52643ebc55c6edfce1": 1797055857.4342272,
     "0e557cae394d53032086": 1797508553.3343809,
@@ -4682,7 +4699,6 @@
     "11d478239f52b9d27c9a": 1798017064.6065862,
     "11db8248b3e53ab12730": 1798188955.3555758,
     "11ed852d007af5565026": 1797430263.630761,
-    "11ee23cecbacdf09216f": 1796990144.2053978,
     "11ff9845e1903a3ac54d": 1797252951.076434,
     "121c7a38821cb814e988": 1797875776.9220333,
     "121e4d2a3ee1ac39dd21": 1797424561.2959976,
@@ -5113,7 +5129,6 @@
     "1fc289c7548da487a8ad": 1797410158.6132724,
     "1fc7ddfb9edb311e21cc": 1797063054.0946643,
     "1fcef84043b87e045774": 1797521746.882377,
-    "1fd6244bea0b07af6585": 1796990144.2053874,
     "1fd9ccab9408b94f30e9": 1797408661.2605183,
     "1fdf3de0019e45a50d6a": 1797957353.177938,
     "1fe20a204aebdd21d34e": 1798053666.7851737,
@@ -5278,7 +5293,6 @@
     "250ecea483b9c0aee2a7": 1797106854.5986423,
     "251928cd8a0a110c4dbb": 1797413749.7979796,
     "251c5609309ace050620": 1797075348.144316,
-    "251e9ff8e88e64d3c3c2": 1796990144.2054107,
     "2524a62a1fc54c8931df": 1797933349.4532456,
     "252dc025994d94d1fde6": 1797794458.025978,
     "253362bb622de075bdf3": 1797328541.3827848,
@@ -5562,7 +5576,6 @@
     "2d85c4f92618ff9345e2": 1797136542.1094966,
     "2d95830bffdcfb26fb24": 1797697256.1757867,
     "2d983a429bb67497ff23": 1797586556.069693,
-    "2db5443c0f575eb1588f": 1796990144.2053945,
     "2db81f4c41b54299fa32": 1797050148.4545023,
     "2dd9340a00362b434f64": 1797432944.35204,
     "2dda9e25a86f0de544d3": 1797963661.9705813,
@@ -6120,7 +6133,6 @@
     "3e1561008f8ae4341df5": 1797431749.8158422,
     "3e1680a5ebb028b9ac3e": 1797792951.1523001,
     "3e2a6ffd86ddd3911819": 1798039279.7301254,
-    "3e303a7e8d816cf925b3": 1796990144.205405,
     "3e3fde7048ccf2b937d8": 1797136542.1095717,
     "3e59ca1939aeb249c34b": 1797605771.9866996,
     "3e5c8343b2029c7e6c4f": 1797590147.4673295,
@@ -6169,7 +6181,6 @@
     "3f7b374aefd8dffc59a9": 1797276050.5097728,
     "3f7b7fb99f42077793c6": 1797928553.3668008,
     "3f7be1a502ebbac90a9f": 1798002662.3481789,
-    "3f8d19ba569dd7bf57f4": 1796990144.2053661,
     "3f987abc9446ecdbf5ea": 1797429343.5544808,
     "3f9aaed531a09b2f18a8": 1797395746.4250941,
     "3faab5d3543463ef1d44": 1797487858.0702314,
@@ -6265,6 +6276,7 @@
     "4268448a40aeab80e5af": 1797423055.6692746,
     "4268dbb9209870b882e9": 1797312944.66838,
     "426a3308e905629caff3": 1797855679.3686447,
+    "426b967101d7c1d4ee99": 1798199755.5511584,
     "4272f367ac5397b8cfe9": 1797765058.400195,
     "427d4646baa26d650fba": 1797957353.1779335,
     "428203a815a87f2b4d47": 1797278150.962093,
@@ -6328,7 +6340,6 @@
     "43fb00330a2e0a9e467b": 1797321350.242122,
     "43fe886584eff8a54c62": 1798022157.1510298,
     "43ff60e3ed4e21e4a6fb": 1797974460.1779075,
-    "4409471d4586c7a564e9": 1796990144.2053852,
     "440edaf17ffc927d86fb": 1797858684.915492,
     "441c4a6ac2ff34f34e8c": 1797845756.0532916,
     "442e9f48685e4e1d34d6": 1797145852.3793747,
@@ -6740,6 +6751,7 @@
     "5017f3955b4ad1b0e8a4": 1797772860.1389267,
     "50197c531ba3dbe3bf4d": 1798034155.716517,
     "501a7aa6a78e91a6fcbf": 1797429343.5545008,
+    "5034f6f39cf1a87a7786": 1798199755.551166,
     "503b1adf5ad76000043a": 1797604572.740314,
     "503b1f924899c5f9128e": 1797741355.6390998,
     "503cb1920b7e02a916c9": 1797136542.1095746,
@@ -6813,7 +6825,6 @@
     "5212d4196218c82d1373": 1797863771.731578,
     "521750542e60c7ee4589": 1797526556.3613234,
     "522218546b342e01e194": 1797850555.8216944,
-    "522a25332c1bdd87b075": 1796990144.2053804,
     "5236c42810461fd2c34d": 1797841280.8393495,
     "523912c9084479e5d700": 1797537347.7142768,
     "5246a4dae48a2d7206c9": 1797840657.1625006,
@@ -6868,7 +6879,6 @@
     "53419d63e1e2238b9ac5": 1797952263.587512,
     "5343c474a7e5ad6b1c98": 1797405057.1336133,
     "53484c16a9f88867bdc4": 1797782154.4708014,
-    "534a3e789f4eb6d58170": 1796990144.205379,
     "534edf589abef9e01dba": 1798050061.406754,
     "535c2bc174f18d016bdf": 1797424561.295984,
     "5366046ee81b063c9674": 1797355254.3441908,
@@ -7629,7 +7639,6 @@
     "69d647a7f93a682439cc": 1798145756.391349,
     "69d79ad3ab79aac716a5": 1797681349.9402936,
     "69db4ee9d45e2aeff225": 1797321350.2421281,
-    "69e20dd4d6a4a51d2e31": 1796990144.2053828,
     "69e5c6a5d748fbd99b71": 1797922574.9617167,
     "69f7e2c0c9f98767fac3": 1798107066.0020933,
     "6a0543d8b1d94cc6b95f": 1797798058.2845469,
@@ -7705,7 +7714,6 @@
     "6bb03e5826c0bad6044f": 1797610251.759356,
     "6bb7a1572b92b907f7f9": 1797606658.9970984,
     "6bc27b1080af224e1bbf": 1797827759.0377328,
-    "6bcb51c112e3f25112f8": 1796990144.2053885,
     "6bce510823285b3353af": 1797420942.278247,
     "6bd5cf76f995d5557848": 1796993745.9895608,
     "6bd8ca97060aad12b7d8": 1798046483.2132072,
@@ -8088,7 +8096,6 @@
     "77673d653fc5a225eb10": 1797847866.6312156,
     "776a61531df7a91ec52c": 1798173358.0365117,
     "776f1673f7ccb77012be": 1798027862.5381331,
-    "776f57ef17feea6f23bf": 1796990144.205399,
     "777f058c94591872b01b": 1798036552.6272483,
     "7780526adfbe7094e13d": 1797695748.3320653,
     "778189034f8694a4b49c": 1797681349.9402685,
@@ -8594,7 +8601,6 @@
     "867705fe52b366f5ab96": 1797681349.9402697,
     "867b509afa7ca3a6012b": 1797242148.441278,
     "868cd20716db64405174": 1797009649.1811,
-    "869c7567692482ba6c07": 1796990144.2054,
     "86a0666bf3927f91f8c7": 1797917755.697776,
     "86a381bb2d0171e45d58": 1797537347.7142937,
     "86ac1b750017dc6a2f5d": 1797852958.7177153,
@@ -8684,7 +8690,6 @@
     "890ac96c48b89502c1ff": 1797606658.9970932,
     "890b8b3ecf67aecea2fa": 1798104090.9779108,
     "890cd75c6c059b4e1e86": 1797851462.5506296,
-    "891091402d1168af7595": 1796990144.205412,
     "89177e38051614042473": 1797059454.8120003,
     "891f8d23fb3c1b55c433": 1797248151.8539348,
     "892290d25a79ae5996ae": 1797351055.6610332,
@@ -8936,7 +8941,6 @@
     "9064b166411918d66759": 1797693654.9271271,
     "906728204bbe1ac9d564": 1797854149.0824442,
     "907e8dec708923101141": 1796998256.0488284,
-    "90919e2e77a74345c739": 1796990144.205386,
     "90956bf707f4aa9339cf": 1797787258.9673495,
     "909e60767b042e135d17": 1797614479.4752614,
     "90a0882bec51d933b045": 1797951354.913538,
@@ -9200,7 +9204,6 @@
     "982be9f97f6829b6d598": 1797430263.6307826,
     "982e0e852e9b369e797f": 1797153653.9583461,
     "9833b13e8dd1dc06f265": 1797584154.680655,
-    "983752ee266fffe98e42": 1796990144.2053912,
     "984db78a7ac6da05b98b": 1797790855.6125405,
     "984f928163a45768a02d": 1797941484.9903927,
     "986205eebbc4b1201b5e": 1797593765.969029,
@@ -9342,7 +9345,6 @@
     "9c10ad26525b2d1e0ac0": 1797584154.680668,
     "9c131fc58acfcb8192d4": 1797865892.7840757,
     "9c1734fba7daa0e541e6": 1797533746.4631987,
-    "9c205008eb4fd468381d": 1796990144.2054021,
     "9c28a47e8587e6899008": 1797581455.0956483,
     "9c3f1e54df310919d246": 1797592253.2327886,
     "9c4a888795420a9ee9fa": 1798041354.4283438,
@@ -9382,7 +9384,6 @@
     "9d45273dd84ed99a0302": 1797159344.630249,
     "9d4771851e5bafe108d6": 1797674164.699573,
     "9d49c926729f92501435": 1797366068.6081226,
-    "9d56acc609347fc16c3d": 1796990144.205406,
     "9d61d4c406c6eadd755c": 1798035690.2136385,
     "9d645f674a23f4e06fb9": 1797145852.379422,
     "9d66e37e03d4efad74d2": 1797621663.780923,
@@ -9403,6 +9404,7 @@
     "9db97b26f94ecbc3d55e": 1798057263.7557085,
     "9dbad5e81bbde3a8483c": 1798117870.1054754,
     "9dbe50fc5458fee23887": 1797011743.1466458,
+    "9ddc57a4ebc4e140ef4a": 1798199755.5511646,
     "9de2fbcc282ec74e66a9": 1797235855.9093018,
     "9dec1a8d020648a46925": 1797684945.9853039,
     "9dfda96156fa553f9c82": 1797504956.636597,
@@ -9818,7 +9820,6 @@
     "aae9525c3bc42b179b2e": 1797591199.195607,
     "aaf43edba0ffeb1539a9": 1797502256.2078533,
     "aaf88ff68ee77161beaf": 1797091847.7345855,
-    "aafd6285dc2991ca94d9": 1796990144.2053907,
     "ab086cfe9283f52ceb61": 1797352548.632725,
     "ab087fe84c4e05698fe8": 1797927088.7212,
     "ab0bbf066d47abe6053e": 1797405057.1336188,
@@ -9938,6 +9939,7 @@
     "ae5e892124264439dc5d": 1797155748.5919552,
     "ae6082d83e28ed4a2ef9": 1796993745.98955,
     "ae669b8c4b16bbdb096d": 1797843345.9348447,
+    "ae6ea4f916d7b6ea63e8": 1798199755.551161,
     "ae6f0752240d1e6c8b5c": 1797095448.6855733,
     "ae7a0c299dfc617b6035": 1797244549.7706456,
     "ae7bcaab239ef5a37719": 1797357348.796691,
@@ -10551,7 +10553,6 @@
     "bfd80f1445b35e781a93": 1797935756.484752,
     "bfddc6c2cc548551e2e7": 1797604572.7403097,
     "bfe9a89d20ac4464f2c6": 1797504956.6366534,
-    "bfebe013549b0fa08bc5": 1796990144.2053921,
     "bfed8acb19ffcaa659b7": 1797769261.0730577,
     "bffad371d2c203d51037": 1797873678.9444032,
     "bffb23bddddff6e8695e": 1797928553.3668156,
@@ -10640,7 +10641,6 @@
     "c29656d2a774a3e97888": 1797886549.5087895,
     "c29bb33e47ca8c224ee6": 1797070264.7237566,
     "c2a46b0fcb76c2021e2f": 1797318661.5385609,
-    "c2a4c9f87d19adcb2b29": 1796990144.2054095,
     "c2a55fc286c9de8ced97": 1797274543.5461524,
     "c2abe8f6780f9ee7b7ba": 1797677754.3785815,
     "c2bccf5c2396fdd25a5f": 1798012549.78612,
@@ -11329,9 +11329,9 @@
     "d5ae735103d7ff0a9562": 1797710155.7432392,
     "d5c72557fa450ac4cf3f": 1797914152.1146169,
     "d5c7d5b493f54c8deef0": 1797234941.6030426,
+    "d5d71487c360a0c648d1": 1798199755.5511532,
     "d5ea7466ea5785c4ce34": 1797491453.226711,
     "d5ef4185e751fefe5200": 1797528070.8475406,
-    "d5f0159067934de3fd50": 1796990144.205393,
     "d5f443624f34d3e545d8": 1797546053.6401534,
     "d5f6c7c0b07894098cd0": 1797006950.7067573,
     "d5fb1e0891135b36e81b": 1797858684.9154878,
@@ -11587,7 +11587,6 @@
     "ddedda1d0e01dd080379": 1797258950.808605,
     "ddef8cca3baeaee16f3c": 1797597370.3117423,
     "ddf0c4e7c6fb13e76e30": 1797521746.8823628,
-    "ddf7ba28a7eec21b91b3": 1796990144.2053819,
     "ddfd588506c00f2f16c4": 1797502256.2078521,
     "de042b656576de1ac79a": 1797428148.1641426,
     "de2719f01e2cc0ae3333": 1798182668.1771796,
@@ -11607,7 +11606,6 @@
     "deb1a218a05435a2c354": 1797004550.2113907,
     "debf12f34d2c7f8bcb7f": 1797410158.6132705,
     "ded03551475ad16cb842": 1797095448.685582,
-    "ded097411e95cb99a728": 1796990144.2053962,
     "ded5e63defe0222d7103": 1797260145.6339025,
     "ded99a105a1463ed13f5": 1797371752.1136594,
     "dee39aabcd65e78997a5": 1797422150.9912665,
@@ -11682,7 +11680,6 @@
     "e0f74d282094b6c7cc00": 1798092666.7434888,
     "e1220e47701fa203c3e3": 1797415857.0924234,
     "e1232bd4c98debb06950": 1797431749.8158057,
-    "e127922636109ebd5558": 1796990144.2054038,
     "e12e5ff9274679cddf96": 1796992552.595893,
     "e12ed7dd0f43ad57cb72": 1797066653.0356505,
     "e141a97e19e2a2be6fa5": 1798124149.497428,
@@ -11924,7 +11921,6 @@
     "e853653657a20d654f74": 1797422150.991237,
     "e855a3c987324b211dc0": 1797544546.0595953,
     "e85837240c3f3b4a0a6f": 1797352548.6327114,
-    "e86445e1dc39df566123": 1796990144.2054012,
     "e86645b6dce92f0bddcb": 1797240943.224999,
     "e8704e39f712f86efb02": 1797920458.4134364,
     "e88116991fb2a896f45a": 1797526556.3613338,
@@ -12370,7 +12366,6 @@
     "f53a25ed8344d2d510ec": 1797829864.2914903,
     "f53ccd36a63aa8c6d2cc": 1797688554.3031354,
     "f5484e9a79f6cb7d49b7": 1797590147.4673116,
-    "f550488573453162ba3a": 1796990144.205372,
     "f5538200c96d87cd24c5": 1798115748.5284932,
     "f554f1a1d3088802e6c2": 1798122964.3710353,
     "f557330ccb5652c9f391": 1797924060.6559875,
@@ -12728,66 +12723,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798198558.2712612
+      "ts": 1798199755.5511272
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/hokej/clanok/ms-u20-slovensko-rozhovor-slovensky-obranca-2026122213564893762",
-      "p": "V šestnástich okúsil juniorskú elitu, dnes zbiera takmer bod na zápas v kanadskej QMJHL. Sedemnásťročný obranca Filip Kovalčík sa pripravuje na svoj druhý svetový šampionát do 20 rokov. V rozhovore pre ŠPORT.sk priblížil rastúcu rolu v Drummondville, silu slovenského kolektívu aj to, prečo v ňom stá",
-      "s": "Šport.sk",
-      "t": "ROZHOVOR Zlato mali na dosah, na trpkú noc po finále nezabudol. Na MS do 20 rokov sa nebojí ani najväčších favoritov",
-      "ts": 1798113356.5090673,
-      "u": "3f62b917abd0ceae1768"
-    },
     {
       "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/kyberutok-ochromil-cyklistiku-v-japonsku-jka-2026122411330272473",
       "p": "Tradičné preteky v keirine v dráhovej cyklistike, ktoré sú v Japonsku obľúbeným športom a zároveň jednou z mála legálne povolených stávkových disciplín, sa vo štvrtok ocitli nečakane bez športovcov.",
@@ -13427,6 +13414,14 @@
       "t": "Koniec v Európe mrzí, no v Prievidzi hlavy nevešajú. Vyhlásili útok na dve finále",
       "ts": 1798198558.2713165,
       "u": "1288afe3493fe61e1675"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/buendia-zostava-sucastou-aston-villy/1017952-clanok.html",
+      "p": "V aktuálnom ročníku naskočil do 22 súťažných duelov, v ktorých zaznamenal tri presné zásahy. Informovala o tom oficiálna klubová webstránka.",
+      "s": "TERAZ.SK",
+      "t": "Buendia zostáva súčasťou Aston Villy do roku 2029",
+      "ts": 1798199755.5511675,
+      "u": "5034f6f39cf1a87a7786"
     }
   ],
   "sport_source_status": {
@@ -13434,25 +13429,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798198558.2712817
+      "ts": 1798199755.5511453
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798198558.2712846
+      "ts": 1798199755.5511482
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798198558.2712872
+      "ts": 1798199755.5511508
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798198558.2712862
+      "ts": 1798199755.5511496
     }
   }
 }
