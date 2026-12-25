@@ -1,30 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Rusko čiastočne obnovilo cestnú dopravu na Krymskom moste",
-      "ts": 1798211505.470728
-    },
-    {
-      "headline": "Fínsko si po zostrelení rakety predvolalo ruského veľvyslanca",
-      "ts": 1798211505.470728
-    },
-    {
-      "headline": "Vianočné prímerie na Ukrajine sa nekoná, boje pokračujú",
-      "ts": 1798211505.470728
-    },
-    {
-      "headline": "Zvrhnutá bangladéšska premiérka sa plánuje vrátiť do vlasti",
-      "ts": 1798211505.470728
-    },
-    {
-      "headline": "Slovenskí dôchodcovia sa môžu v roku 2027 tešiť na vyššie príjmy",
-      "ts": 1798211505.470728
-    },
-    {
-      "headline": "Obvinený starosta Zlatých Klasov je na slobode",
-      "ts": 1798211505.470728
-    },
-    {
       "headline": "Pápež Lev XIV. varoval pred hrozbami umelej inteligencie",
       "ts": 1798212963.3118238
     },
@@ -111,78 +87,112 @@
     {
       "headline": "Trinidad a Tobago mal podľa Havany prerušiť diplomatické styky s Kubou",
       "ts": 1798221414.4222462
+    },
+    {
+      "headline": "Tragédia v Tatranských smeroch: Vlak do Košíc musel zastaviť kvôli úmrtiu",
+      "ts": 1798226462.2070096
+    },
+    {
+      "headline": "Štedrý večer priniesol streľbu pri Hannoveri: O život prišiel muž",
+      "ts": 1798226462.2070096
+    },
+    {
+      "headline": "Pápež Lev XIV. vyzval v posolstve Urbi et orbi na prebudenie z rozumu",
+      "ts": 1798226462.2070096
+    },
+    {
+      "headline": "Rakúsko zasypáva sneh a celé obce zostali odrezané od sveta",
+      "ts": 1798226462.2070096
+    },
+    {
+      "headline": "Tragická zrážka v Poprade: Po zrážke s autom zomrela chodkyňa",
+      "ts": 1798226462.2070096
+    },
+    {
+      "headline": "Zosuv pôdy v Peru: Počet obetí tragédie stúpol na 73",
+      "ts": 1798226462.2070096
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.8-flash",
+    "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
       {
-        "headline": "Naháňačka dvoch áut pri Košiciach sa skončila vážnou zrážkou so sanitkou",
+        "headline": "Tragédia v Tatranských smeroch: Vlak do Košíc musel zastaviť kvôli úmrtiu",
         "links": [
           [
+            "SME",
+            "https://www.sme.sk/domov/c/jazdu-expresu-tatran-museli-ukoncit-v-strbe-jeden-z-cestujucich-zomrel?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/hviZ4VX/divoka-nahanacka-dvoch-aut-na-vychode-sa-skoncila-vaznou-zrazkou-so-sanitkou-zranili-sa-traja-ludia/"
+            "https://www.aktuality.sk/clanok/bdt7qYE/tragedia-vo-vlaku-do-kosic-expres-ex-615-tatran-mimoriadne-skoncil-v-strbe-pre-umrtie-cestujuceho/"
+          ]
+        ],
+        "perex": "Vianočnú cestu rýchlikom do Košíc poznačila tragická udalosť. Vlak Ex 615 Tatran musel mimoriadne zastaviť v Štrbe, kde o život cestujúceho neúspešne bojovali záchranári."
+      },
+      {
+        "headline": "Štedrý večer priniesol streľbu pri Hannoveri: O život prišiel muž",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/po-strelbe-na-stedry-den-zahynul-v-okoli-hannoveru-muz?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
           ],
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/regiony/clanok/2104625-nahanacka-dvoch-bmw-sa-skoncila-vaznou-nehodou-doplatila-na-to-aj-posadka-zdravotnej-sluzby?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/svet/clanok/2104565-stedry-vecer-prerusili-vystrely-mysleli-si-ze-niekto-odpaluje-ohnostroj-pri-hannoveri-zastrelili-muza?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "V Čečejovciach v okrese Košice-okolie sa divoká naháňačka dvoch vozidiel BMW skončila vážnou dopravnou nehodou so sanitkou. Pri zrážke sa zranili traja ľudia a vodiča vozidla zdravotnej služby museli z auta vyslobodzovať."
+        "perex": "Po streľbe v okolí nemeckého mesta Hannover zomrel na Štedrý deň muž, oznámila tamojšia polícia. Okolnosti incidentu boli zo začiatku nejasné a svedkovia si mysleli, že ide o ohňostroj."
       },
       {
-        "headline": "Po masívnom kybernetickom útoku unikli v Japonsku údaje stoviek tisíc ľudí",
+        "headline": "Pápež Lev XIV. vyzval v posolstve Urbi et orbi na prebudenie z rozumu",
         "links": [
           [
-            "SME",
-            "https://www.sme.sk/svet/c/po-kybernetickom-utoku-unikli-udaje-300-tisic-ludi-v-japonsku?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/zYwDPAk/papez-lev-xiv-v-posolstve-urbi-et-orbi-poukazal-na-utrpenie-na-ukrajine-v-gaze-aj-sudane/"
           ]
         ],
-        "perex": "Globálna vlna kybernetických útokov zasiahla Japonsko, kde po prieniku hackerov unikli citlivé informácie približne 300-tisíc osôb. Krajina patrí medzi najnovšie obete rozsiahlej kampane namierenej na bezpečnostné systémy."
+        "perex": "Z balkóna Baziliky svätého Petra zaznela na Prvý sviatok vianočný výzva na prebudenie sa z driemot rozumu a zodpovednosti. Pápež poukázal na pokračujúce utrpenie na Ukrajine, v Gaze aj Sudáne."
       },
       {
-        "headline": "Vianoce v Kyjeve poznačili masívne výpadky dodávok tepla a elektriny",
+        "headline": "Rakúsko zasypáva sneh a celé obce zostali odrezané od sveta",
         "links": [
           [
-            "SME",
-            "https://www.sme.sk/svet/c/vianocne-sviatky-v-kyjeve-komplikuju-vypadky-elektriny?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2104561-rakusko-zasypava-sneh-cele-obce-zostali-odrezane-od-sveta-urady-varuju-pred-vysokym-lavinovym-nebezpecenstvom?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Vianočné sviatky v ukrajinskej metropole Kyjev vážne komplikujú rozsiahle výpadky elektrickej energie. Problémy s dodávkami centrálneho kúrenia evidujú v približne 2 100 bytových domoch."
+        "perex": "Východ Rakúska zasiahlo v noci a počas piatku intenzívne sneženie. V Tirolsku úrady pre vysoké lavínové nebezpečenstvo uzavreli cesty a niekoľko obcí prišlo o pozemné spojenie."
       },
       {
-        "headline": "Ochranári varujú pred medveďmi, ktoré sa môžu prebudiť zo zimného spánku",
+        "headline": "Tragická zrážka v Poprade: Po zrážke s autom zomrela chodkyňa",
         "links": [
           [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/statna-ochrana-prirody-medved-sa-m/1017988-clanok.html"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/medved-nie-je-pravy-zimny-spac-k-brlohom-sa-netreba-priblizovat?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/yQ4gDvN/tragedia-na-stedry-vecer-v-poprade-po-zrazke-s-autom-zomrela-53-rocna-chodkyna/"
           ]
         ],
-        "perex": "Štátna ochrana prírody upozorňuje, že medveď nie je pravý zimný spáč a zo spánku sa môže ľahko prebudiť. Verejnosť by sa mala vyhýbať lokalitám s brlohmi, ktoré si šelmy zakladajú napríklad v jaskyniach či pod vývratmi."
+        "perex": "Vianočné sviatky v Poprade poznačila smrteľná dopravná nehoda. Pri svetelnej križovatke na ceste I/18 sa zrazil vodič s 53-ročnou chodkyňou, ktorá prechádzala cestu."
       },
       {
-        "headline": "Trinidad a Tobago mal podľa Havany prerušiť diplomatické styky s Kubou",
+        "headline": "Zosuv pôdy v Peru: Počet obetí tragédie stúpol na 73",
         "links": [
           [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWJMMmsyN29zUlRCOVIzbmZPS2hXakJ0NHo0dFIzdTdwdGNkeHdqTFhqeGNFX3VkTlotRFQtOXVSaC1vYUtHMUFaMmtvWU5nbVdsUEIzVVhjd1A3MF81VXlTMGg0UE9HRWltSC1kQjdsVzZSTzhfenVVSk5rRmRHNnJ6UmE0bmY5MkJRYXJrNFRGWUJMOC1rV3lrdEFySk0?oc=5"
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2104639-lavina-bahna-nicila-domy-a-zmietla-autobusy-pocet-obeti-tragedie-v-peru-stupol-na-73-desiatky-ludi-stale-hladaju?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Kubánske úrady informovali, že ostrovný štát Trinidad a Tobago sa rozhodol prerušiť vzájomné diplomatické styky. Incident predstavuje ďalší nárast diplomatického napätia v karibskom regióne."
+        "perex": "Počet obetí pondelkového zosuvu pôdy na juhovýchode Peru stúpol na 73. Lavína bahna predtým ničila domy a zmietla autobusy, pričom desiatky ľudí sú stále nezvestné."
       }
     ],
-    "ts": 1798221414.422238
+    "ts": 1798226462.2070003
   },
   "meta": {
-    "last_collection_ts": 1798224954.8059795,
+    "last_collection_ts": 1798226456.8998477,
     "last_feed_error_ts": 1798210573.1122627,
     "last_llm_error_ts": 1798225077.5696476,
-    "last_run_ts": 1798224955.9427745,
-    "last_synthesis_ts": 1798221414.4222333
+    "last_run_ts": 1798226457.1587923,
+    "last_synthesis_ts": 1798226462.206995
   },
   "recent": [
     {
@@ -2317,6 +2327,33 @@
       "t": "Vianoce v Lendaku majú jedinečné čaro. Na polnočnú omšu prichádzajú veriaci v krojoch",
       "ts": 1798224955.942153,
       "u": "a5a2c8e740141423a365"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/na-letisku-v-kolumbii-zadrzali-nemca-v-kufri-mal-skoro-styri-kilogramy-kokainu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Sudca nariadil jeho umiestnenie do predbežnej väzby.",
+      "pub": 1798226201,
+      "s": "SME",
+      "t": "Na letisku v Kolumbii zadržali Nemca, v kufri mal skoro štyri kilogramy kokaínu",
+      "ts": 1798226457.1587846,
+      "u": "ab914306dc38c3675ea1"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/6vIn5JQ/pocasie-predpoved-na-sobotu/",
+      "p": "Na Druhý sviatok vianočný čaká Slovensko prevažne jasné až polojasné a teplé počasie bez zrážok, s dennými maximami od 4 do 9 stupňov Celzia. V noci si však treba dať na severe pozor na slabé zrážky a možnú tvorbu poľadovice.",
+      "pub": 1798225200,
+      "s": "Aktuality",
+      "t": "Druhý sviatok vianočný bude teplý a slnečný, cez deň vystúpia teploty až na 9 stupňov",
+      "ts": 1798226457.1587877,
+      "u": "b6ecb2b777f08f30f5f4"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOHF5OTN5Y0JFZEJlbVBUbnFkQ2dyV0JnUmdReUF0N0lmZGo0ZTJ3VDJ4anVCZkUyVlZoVS1BNEN2ODdqeE5EcjgtazhlU0pRdkRsVVliY2dCYzZwUVZURjdnaHRqZFRLa1JSX2h3RmZ2SGJXa21MR283SHgxQ2tmOTNjcF9mcnBYVzZiaWp6SDlobjVyemxMMWVsU1Z5VFdLU05fcGdn?oc=5",
+      "p": "Neapol váha s predĺžením zmluvy s Lobotkom tnlive.sk",
+      "pub": 1798225371,
+      "s": "TN Live",
+      "t": "Neapol váha s predĺžením zmluvy s Lobotkom",
+      "ts": 1798226457.1587896,
+      "u": "83529eac5dc8c6760230"
     }
   ],
   "recent_alerts": [
@@ -8243,6 +8280,7 @@
     "832b2684d1e278695f8a": 1797513053.369781,
     "8339251e4b9592a31032": 1797972961.6108751,
     "833c7db849fff9264f1d": 1797759360.5406044,
+    "83529eac5dc8c6760230": 1798226457.158789,
     "835a9ca97708ab337570": 1797877276.1148696,
     "83627d1b47f69c0dd04f": 1797702954.816408,
     "8362ad6bf301ec04b9c6": 1797771351.6276538,
@@ -9572,6 +9610,7 @@
     "ab83f9db5e5831e1aaf1": 1797598555.3056064,
     "ab8408b196a737dcebe4": 1797692164.2159436,
     "ab86da3ff9e3853614d6": 1797674164.6995776,
+    "ab914306dc38c3675ea1": 1798226457.1587799,
     "ab923174ea8b8b33eed3": 1797955862.9609382,
     "ab93740fefc4e2f7eae8": 1798119354.0349677,
     "ab9aa32094bee48c3738": 1797084656.1106534,
@@ -9951,6 +9990,7 @@
     "b6d9b7a78171ff42ca22": 1797242148.4412992,
     "b6de12d8861beafcc774": 1797837059.666588,
     "b6ec7107d6a8e1383f3f": 1797073856.2023704,
+    "b6ecb2b777f08f30f5f4": 1798226457.158786,
     "b6facdf80efd389d49d5": 1798086957.8230262,
     "b6fe76cdf34b7a159f4b": 1797145852.3793974,
     "b71f4c3f7df0bc29e1ed": 1797340260.769497,
@@ -12382,55 +12422,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798224955.9420989
+      "ts": 1798226457.1587512
     }
   },
   "sport_recent": [
@@ -13152,25 +13192,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798224955.9421182
+      "ts": 1798226457.1587708
     },
     "sportnet_gnews": {
-      "error": null,
+      "error": "HTTP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asportnet.sme.sk&hl=sk&gl=SK&ceid=SK%3Ask",
       "name": "SPORTNET",
-      "ok": true,
-      "ts": 1798224955.9421215
+      "ok": false,
+      "ts": 1798226457.1587744
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798224955.9421246
+      "ts": 1798226457.1587768
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798224955.9421232
+      "ts": 1798226457.1587758
     }
   }
 }
