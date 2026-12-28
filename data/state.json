@@ -111,11 +111,45 @@
     {
       "headline": "Polícia uložila sankcie súkromným bezpečnostným službám",
       "ts": 1798467074.5900307
+    },
+    {
+      "headline": "Kuba prerušila diplomatické vzťahy s USA a mobilizuje ľudí",
+      "ts": 1798468567.407459
+    },
+    {
+      "headline": "Robert Fico ukončil rokovanie s Vladimirom Putinom v Moskve",
+      "ts": 1798468567.407459
+    },
+    {
+      "headline": "Zelenskyj varuje pred novým ruským útokom na ukrajinskú infraštruktúru",
+      "ts": 1798468567.407459
+    },
+    {
+      "headline": "Európska únia schválila migračný fond, Slovensko odmieta výšku príspevku",
+      "ts": 1798468567.407459
+    },
+    {
+      "headline": "Letecké úrady obmedzili prevádzku nad Kubou pre obavy z raketových systémov",
+      "ts": 1798468567.407459
     }
   ],
   "last_digest": {
     "model": "gemini/gemini-3.5-flash-lite",
     "topics": [
+      {
+        "headline": "Kuba prerušila diplomatické vzťahy s USA a mobilizuje ľudí",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/Cfsnfk8/kuba-prerusila-diplomaticke-vztahy-so-spojenymi-statmi/"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/1cX24ro/kuba-mobilizuje-ulice-proti-usa-rezim-zvolal-protest-pred-americkym-velvyslanectvom-v-havane/"
+          ]
+        ],
+        "perex": "Kuba po americkom vojenskom údere v Havane prerušila diplomatické vzťahy so Spojenými štátmi. Kubánska vláda zároveň vyzvala občanov na protest pred americkým veľvyslanectvom."
+      },
       {
         "headline": "Robert Fico ukončil rokovanie s Vladimirom Putinom v Moskve",
         "links": [
@@ -124,111 +158,61 @@
             "https://www.teraz.sk/slovensko/stretnutie-fica-a-putina-sa-skoncilo-t/1018458-clanok.html"
           ],
           [
-            "SME",
-            "https://www.sme.sk/domov/c/robert-fico-vladimir-putin-moskva-stretnutie-2?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "Teraz.sk",
+            "https://www.teraz.sk/slovensko/fico-pocas-stretnutia-s-putinom-kritizo/1018413-clanok.html"
           ]
         ],
-        "perex": "Predseda vlády Robert Fico absolvoval viac ako dvojhodinové stretnutie s ruským prezidentom Vladimirom Putinom v Kremli. Téma vyvolala ostrú domácu politickú diskusiu a reakcie opozície."
+        "perex": "Predseda vlády Robert Fico absolvoval v moskovskom Kremli viac ako dvojhodinové rokovanie s ruským prezidentom Vladimirom Putinom. Počas stretnutia kritizoval sankcie Európskej únie voči Rusku."
       },
       {
-        "headline": "Americký útok na Kubu vyvolal medzinárodné napätie a obmedzenia letov",
+        "headline": "Zelenskyj varuje pred novým ruským útokom na ukrajinskú infraštruktúru",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/69Xu4MB/ukrajina-ocakava-rusku-vlnu-70-riadenych-striel-volodymyr-zelenskyj-varuje-pred-utokom/"
+          ]
+        ],
+        "perex": "Ukrajina očakáva príchod novej vlny desiatok riadených striel zo strany Ruska. Kyjev varuje, že útoky môžu opäť cieliť na elektrárne, dodávky vody a dopravu."
+      },
+      {
+        "headline": "Európska únia schválila migračný fond, Slovensko odmieta výšku príspevku",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/UJaTMpi/eu-schvalila-fond-solidarity-na-rok-2027-slovensko-nesuhlasi-s-vyskou-prispevku/"
+          ],
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2105959-cesko-a-polsko-uspeli-slovensko-nie-eu-schvalila-migracny-fond-bratislava-ma-prispiet-milionmi?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Členské štáty EÚ definitívne schválili fond solidarity v oblasti migrácie na rok 2027. Slovensko však nesúhlasí s výškou svojho finančného príspevku a žiada prehodnotenie pravidiel."
+      },
+      {
+        "headline": "Letecké úrady obmedzili prevádzku nad Kubou pre obavy z raketových systémov",
         "links": [
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2105899-kubansky-prezident-poprel-ze-by-jeho-krajina-disponovala-zbranami-na-utok-na-usa-ziada-zasah-osn?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/svet/clanok/2106039-raketove-systemy-mozu-ohrozit-civilne-lietadla-letecke-urady-vydali-varovanie-pred-kubou?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ],
           [
             "Aktuality",
             "https://www.aktuality.sk/clanok/w0gOvOS/americky-utok-na-kubu-obmedzil-letecku-dopravu-v-karibiku-easa-varuje-pred-vysokym-rizikom/"
           ]
         ],
-        "perex": "Vojenský úder Spojených štátov na ciele v Havane viedol k obmedzeniam v leteckej doprave nad Karibikom a varovaniam európskych úradov. Kubánsky prezident poprel, že by krajina disponovala útočnými zbraňami."
-      },
-      {
-        "headline": "V Petržalskom byte obvinili 28-ročného cudzinca zo znásilnenia",
-        "links": [
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2105867-v-pripade-sobotnajsieho-incidentu-v-petrzalke-obvinili-28-rocneho-obcana-ukrajiny-zo-znasilnenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ],
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/v-bratislave-obvinili-muza-zo-znasilne/1018358-clanok.html"
-          ]
-        ],
-        "perex": "Polícia zadržala a obvinila 28-ročného občana Ukrajiny zo zločinu znásilnenia v súbehu s prečinmi obmedzovania osobnej slobody. Pri pátraní po podozrivom v bratislavskej Petržalke pomáhal aj služobný dron."
-      },
-      {
-        "headline": "Zvýšené riziko lavín a zimné počasie v horských oblastiach",
-        "links": [
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/vo-vysokych-polohach-slovenskych-poho/1018399-clanok.html"
-          ]
-        ],
-        "perex": "V slovenských pohoriach pribudlo viac ako 30 centimetrov nového snehu, pričom najviac ho spadlo v Malej Fatre. Vo vysokých polohách platí zvýšené nebezpečenstvo vzniku lavín."
-      },
-      {
-        "headline": "Polícia uložila sankcie súkromným bezpečnostným službám",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/policia-ulozila-sankcie-sukromnym-bezpecnostnym-sluzbam?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/policia-za-porusenie-zakona-ulozila/1018455-clanok.html"
-          ]
-        ],
-        "perex": "Slovenská polícia udelila pokuty desiatkam súkromných bezpečnostných služieb za porušenie zákona. Najčastejším dôvodom bolo nepredloženie výročnej písomnej správy o činnosti."
+        "perex": "Americký Federálny úrad pre letectvo a Agentúra Európskej únie pre bezpečnosť letectva vydali varovanie a pristúpili k dočasným obmedzeniam letov. Dôvodom je riziko ohrozenia civilných lietadiel v oblasti."
       }
     ],
-    "ts": 1798467074.5900211
+    "ts": 1798468567.40745
   },
   "meta": {
-    "last_collection_ts": 1798467065.6237524,
+    "last_collection_ts": 1798468558.1868052,
     "last_feed_error_ts": 1798463492.2326877,
     "last_llm_error_ts": 1798466228.4678338,
-    "last_run_ts": 1798467066.556175,
-    "last_synthesis_ts": 1798467074.5900173
+    "last_run_ts": 1798468559.298497,
+    "last_synthesis_ts": 1798468567.4074438
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/index/c/zo-zavedenia-eura-najviac-vytazilo-nemecko?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Zavedenie eura neviedlo k výraznému zvýšeniu cien v krajine.",
-      "pub": 1798380622,
-      "s": "SME",
-      "t": "Zo zavedenia eura najviac vyťažilo Nemecko",
-      "ts": 1798382156.4428046,
-      "u": "03dec130630fd97af0d3"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0VTF1RDNEemlZUWxTb3dyU1lXZ3VVZmlHMXFkc3hwM0t6eHhiSW13cFhCVm5oOHp5czJFSjRyV19jMktpVGE4WW5ycC0xejhfTG56S3l3UnV2b0hsX1JBYWt0R0Z0NE1HX3FxS0xOTk4?oc=5",
-      "p": "Chvála alkoholu (píše Ivan Mikloš) SME.sk",
-      "pub": 1797148800,
-      "s": "SME (GNews)",
-      "t": "Chvála alkoholu (píše Ivan Mikloš)",
-      "ts": 1798382156.4428074,
-      "u": "a1a89ed1aa0484d65798"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/65qr3Ku/tolko-hotovosti-by-ste-mali-mat-doma/",
-      "p": "Po rekordnom náraste hlásení o kybernetických útokoch na kritickú infraštruktúru pribúdajú v zahraničí varovania pred výpadkami platobného styku. Úrady aj Európska centrálna banka upozorňujú na možné zdržania a význam hotovostnej rezervy, kým sa rozbehnú záložné režimy platenia.",
-      "pub": 1798381800,
-      "s": "Aktuality",
-      "t": "Toľko hotovosti by ste mali mať doma",
-      "ts": 1798382156.442809,
-      "u": "8ded3c6c1b29789edbe4"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/domace/clanok/2105399-kdh-reaguje-na-premierov-rozhovor-pre-ta3-fico-ukazal-ze-nema-zodpovedny-plan-ako-vyviest-slovensko-z-problemov?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Namiesto toho, podľa KDH, ponúka ďalší populizmus, ktorého dôsledky budú znášať slovenské rodiny aj budúce generácie.",
-      "pub": 1798380630,
-      "s": "Pravda",
-      "t": "KDH reaguje na premiérov rozhovor pre ta3: Fico ukázal, že nemá zodpovedný plán ako vyviesť Slovensko z problémov",
-      "ts": 1798382156.44281,
-      "u": "d2366c8400fec8a837e0"
-    },
     {
       "l": "https://www.sme.sk/svet/c/brazilsky-prezident-sa-zucastni-na-wef-po-takmer-20-rokoch?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Chcem hovoriť o dopade vojny na chudobných ľudí, povedal.",
@@ -3711,6 +3695,141 @@
       "t": "Pri ceste našli až 75 opustených králikov. Záchranári po nich pátrali v daždi",
       "ts": 1798467066.5558796,
       "u": "0b23049966adf7c25d03"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/ocakavany-prichod-mrazu-dviha-cenu-plynu-v-europe?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Ceny sa držia na úrovni štvormesačného minima vďaka silnému dovozu prevažne z USA.",
+      "pub": 1798468352,
+      "s": "SME",
+      "t": "Očakávaný príchod mrazu dvíha cenu plynu v Európe",
+      "ts": 1798468559.2977405,
+      "u": "21605f8ac48bcc75f120"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/chatgpt-edu-by-nemal-byt-hrozbou-pre-skolske-informacne-systemy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Systém nemá prístup k elektronickej žiackej knižke ani možnosť meniť známky žiakov.",
+      "pub": 1798467859,
+      "s": "SME",
+      "t": "ChatGPT Edu by nemal byť hrozbou pre školské informačné systémy",
+      "ts": 1798468559.2977443,
+      "u": "95d9df4d271ec12686b3"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORi1hbEpuODdjemd5TW51WHdpbllLcnY3OXB0c1VCRjBGVlVsYlhXSndKWmxEaWpLZExjNlVud1hOMURnbEp4Y2pQZ09nbmRsU3YzRmJRWWUtQms4MmZvNFlBbTBBVDlUeWhMUkRfVkRqU01yWnVIMDlaNHpBbGxYNFhSN21rV3RZd09MWXlkeVZKNnVsQ1BnNElYbXc5THZK?oc=5",
+      "p": "Prevrátila sa na ratrakovej ceste. Zranenú ženu museli dostať do bezpečia MY Regióny",
+      "pub": 1798398182,
+      "s": "SME (GNews)",
+      "t": "Prevrátila sa na ratrakovej ceste. Zranenú ženu museli dostať do bezpečia",
+      "ts": 1798468559.2977464,
+      "u": "cc9316e7976c06f0a817"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqa2dPaXFnTm5xWmFSMHVmaHE5cmdlalRSTVhIbzlSbjl4RVlMM1B2R1hrR3N6N3BKQTZvcWpXYWFPdDd0akJoR0hlSEdzaDlOSU15ZjVTMS1iYzFvUTlCVzNOZE5abGVj?oc=5",
+      "p": "Hriešne dobrý tvarohový mrežovník, Zákusky, recept Naničmama.sk",
+      "pub": 1667372400,
+      "s": "SME (GNews)",
+      "t": "Hriešne dobrý tvarohový mrežovník, Zákusky, recept",
+      "ts": 1798468559.2977488,
+      "u": "3edc618601c4cf1dc269"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nS25jZWo4MS1fX0RuYXJtV096cmFzajFoZ01OT2lZWXBfd28xbWtMQTBCOGhZeDB5am9DeVFMaDg5TnhlaWRCZS1vcDlFMVk?oc=5",
+      "p": "Od pondelka do piatka, alebo od pondelka do piatku? Ktorá možnosť je správna? SME.sk",
+      "pub": 1381820400,
+      "s": "SME (GNews)",
+      "t": "Od pondelka do piatka, alebo od pondelka do piatku? Ktorá možnosť je správna?",
+      "ts": 1798468559.2977502,
+      "u": "70271d44e08926680227"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/Cfsnfk8/kuba-prerusila-diplomaticke-vztahy-so-spojenymi-statmi/",
+      "p": "Po útokoch neprebehli žiadne rozhovory a žiadne ďalšie nie sú v pláne.",
+      "pub": 1798468175,
+      "s": "Aktuality",
+      "t": "Kuba prerušila diplomatické vzťahy so Spojenými štátmi",
+      "ts": 1798468559.2977521,
+      "u": "aec8621098761a9dab9c"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/Y2UkM3n/mexiko-odsudilo-utok-usa-na-kubu-ziada-pokoj-zbrani-a-obnovu-diplomatickych-rokovani/",
+      "p": "Mexiko reaguje na tvrdenie Donalda Trumpa o hrozbe z Kuby a zničení vojenského objektu v Havane. Trvá na tom, že konflikt musí vyriešiť diplomacia, nie sila.",
+      "pub": 1798467753,
+      "s": "Aktuality",
+      "t": "Mexiko odsúdilo útok USA na Kubu, žiada pokoj zbraní a obnovu diplomatických rokovaní",
+      "ts": 1798468559.2977538,
+      "u": "b71938454724ba9bee6e"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/1cX24ro/kuba-mobilizuje-ulice-proti-usa-rezim-zvolal-protest-pred-americkym-velvyslanectvom-v-havane/",
+      "p": "Kubánska vláda reaguje na americký úder na prístavné vojenské zariadenie výzvou k protestu pri ambasáde USA v Havane. Očakáva sa napätá demonštrácia.",
+      "pub": 1798467406,
+      "s": "Aktuality",
+      "t": "Kuba mobilizuje ľudí proti USA. Režim zvolal protest pred americkým veľvyslanectvom v Havane",
+      "ts": 1798468559.2977555,
+      "u": "3e96b93b074f7c049a51"
+    },
+    {
+      "l": "https://dennikn.sk/6467001/co-hovoria-kubanci-na-americky-utok-niektori-ho-oslavuju-ini-sa-obavaju-represii/",
+      "p": "V noci z nedele na pondelok sa v Havane ozvali výbuchy. Spolupracovník nezávislého kubánskeho média Diario de Cuba ich napočítal päť či šesť. Obyvateľka havanskej štvrte Regla opísala, že zápach pušného prachu bol taký intenzívny, že sa nedalo dýchať, a jej dom sa otriasal. To Spojené štáty zaútočil",
+      "pub": 1798467701,
+      "s": "Denník N",
+      "t": "Čo hovoria Kubánci na americký útok? Niektorí ho oslavujú, iní sa obávajú represií",
+      "ts": 1798468559.2977588,
+      "u": "cd3f31d453cd935f73b6"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2106095-studena-sprcha-pre-kyjev-lavrov-povedal-preco-rusko-odmieta-trvale-primerie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Rusko nepristúpi na trvalé prímerie s Ukrajinou bez ohľadu na prípadné mierové rokovania. V pondelkovom rozhovore pre ruskú štátnu agentúru TASS to podľa portálu The Kyiv Independent vyhlásil minister zahraničných vecí Sergej Lavrov.",
+      "pub": 1798468200,
+      "s": "Pravda",
+      "t": "Studená sprcha pre Kyjev. Lavrov povedal, prečo Rusko odmieta trvalé prímerie",
+      "ts": 1798468559.29776,
+      "u": "c779582a38fd8f3f2e4b"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/ekonomika/clanok/2106087-eu-chysta-stopku-ruskemu-plynu-slovensko-plni-zasobniky-ucet-narastol-o-61-percent?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Necelý rok pred nadobudnutím účinnosti európskeho zákazu dovozu ruského potrubného plynu na základe dlhodobých kontraktov Slovensko jeho nákupy výrazne zvýšilo. Za prvých desať mesiacov roka 2026 doviezlo z Ruska o 40 percent viac plynu ako v rovnakom období minulého roka, pričom platby zaň vzrástli",
+      "pub": 1798467600,
+      "s": "Pravda",
+      "t": "EÚ chystá stopku ruskému plynu, Slovensko plní zásobníky. Účet narástol o 61 percent",
+      "ts": 1798468559.297769,
+      "u": "ac4d5b1f58164050ac43"
+    },
+    {
+      "l": "https://www.pravda.sk/spravy/svet/clanok/2106063-koho-v-amerike-nadchol-trumpov-uder-na-kubu-politici-kubanskeho-povodu-nie-su-zajedno?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "p": "Spája ich odpor ku komunistickému režimu na Kube, ale v hodnotení útokov na ňu sa rozchádzajú. Kým niektorí členovia Kongresu USA kubánskeho pôvodu podporujú údery, naopak, iní to považujú za neprípustné.",
+      "pub": 1798467031,
+      "s": "Pravda",
+      "t": "Koho v Amerike nadchol Trumpov úder na Kubu? Politici kubánskeho pôvodu nie sú zajedno",
+      "ts": 1798468559.297771,
+      "u": "ce6c78ba16ac957facb9"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/rezort-skolstva-chatgpt-edu-je-zabezpe/1018475-clanok.html",
+      "p": "Riziko zneužitia prihlasovacích údajov sa však podľa ministerstva týka všetkých digitálnych služieb, ktoré školy využívajú.",
+      "pub": 1798467540,
+      "s": "Teraz.sk",
+      "t": "Rezort školstva: ChatGPT Edu je zabezpečený, riziko však pretrváva",
+      "ts": 1798468559.297772,
+      "u": "42fa6f4b6ace8c45fa57"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/modlitbove-zvolanie-365-pozyva-k-nepre/1018471-clanok.html",
+      "p": "Záujemcovia sa môžu zapojiť ako pravidelní modliaci sa a vyhradiť si jednu hodinu týždenne na modlitbu za Slovensko.",
+      "pub": 1798467300,
+      "s": "Teraz.sk",
+      "t": "Modlitbové Zvolanie 365 pozýva k nepretržitej modlitbe za Slovensko",
+      "ts": 1798468559.2977738,
+      "u": "e7751714ffdbc3c541f7"
+    },
+    {
+      "l": "https://www.noviny.sk/zahranicie/1306333-praha-brutalne-utoky-cudzinci-napadnutie-policia",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Partia cudzincov napádala náhodných ľudí v Prahe. Útoky si mala natáčať",
+      "ts": 1798468559.2977755,
+      "u": "33a1c39bba041fe28069"
     }
   ],
   "recent_alerts": [
@@ -5678,7 +5797,6 @@
     "00a4c95a130824893ef5": 1797840657.1625211,
     "00aa9d2de79928f6de96": 1797606658.9970818,
     "00ad0eb4410bd6398bd5": 1797695748.332081,
-    "00ad2e60ba7d29d439c3": 1797258950.8086433,
     "00ae393e1437ea3c4c6b": 1798062950.2685304,
     "00b0b20dd4034ca429e3": 1797951354.91355,
     "00b82f407ccdccc60a09": 1798269067.0599551,
@@ -6189,7 +6307,6 @@
     "1145a9de019dd6fbf18c": 1798043753.316606,
     "115c109e24611345795e": 1797960064.2013526,
     "115c2752a803d1a728b6": 1797315050.3975806,
-    "11608ff8828e2523ee68": 1797257477.0930324,
     "116304869f2a3c6f138d": 1798192548.4687862,
     "116721f2cf0f8ad7e9cf": 1798455356.5811691,
     "1175974b761daa8ae429": 1797944161.9237275,
@@ -6576,7 +6693,6 @@
     "1e1992e5c783c3973baf": 1798270561.4088554,
     "1e2affac881b6f717f58": 1797521746.8823862,
     "1e2d6be609119b78d0bb": 1797948666.760304,
-    "1e2dcb3d40174ab569f7": 1797258950.8086107,
     "1e2f222a8c36b3ab6bb5": 1798215085.6460047,
     "1e3822ff16f2d03fbac5": 1798397771.6714187,
     "1e48293ea9503a49f495": 1797783658.5060172,
@@ -6624,7 +6740,6 @@
     "1f7abf5c0093826b0b7c": 1798191352.761212,
     "1f7d336455096e6fe2b0": 1798346157.282083,
     "1f8cf59f5464da43481c": 1797614479.4752624,
-    "1f8f61bec66948b87a0b": 1797258950.8086023,
     "1f918c487f91b6343fba": 1797620153.6188228,
     "1f99246434690a5b419d": 1798134952.2670438,
     "1fa6f7b24257d147a918": 1798384262.7438824,
@@ -6687,6 +6802,7 @@
     "213eeb3d10dd70ada690": 1797761460.7833774,
     "215c009fe88b88fd389f": 1797624821.0340853,
     "215f237f06f671310045": 1798459862.744784,
+    "21605f8ac48bcc75f120": 1798468559.2977364,
     "21610ebc4e044edb445a": 1798202156.072095,
     "217a10ad256f4bcc372c": 1797670547.8575685,
     "217d5737b5657b10c937": 1798182668.1771731,
@@ -6791,13 +6907,11 @@
     "2555c1eb6c46433992a4": 1798131349.8030233,
     "255d423a0ed74920b7e2": 1797332150.8497672,
     "256316421f679e689da1": 1797330954.5360968,
-    "25647a4ac7bc93474086": 1797257477.093031,
     "256f5f62f7e0bc0edbb4": 1798259763.7288284,
     "257801ae3adfc4292a97": 1798095366.825211,
     "2589bbe8c21a81d1c014": 1797588656.63298,
     "25b4a7cd821daf7ee068": 1797847866.6312082,
     "25b892ea2f2caf5e025b": 1798130149.3621736,
-    "25ba9e181e7b664cd68c": 1797257477.0930376,
     "25c22b1038cf9b1d2fea": 1797744949.2940428,
     "25ce46084590c3c93479": 1798116952.5094845,
     "25d0e03ecd92175c1b58": 1798016149.7763474,
@@ -6978,7 +7092,6 @@
     "2adf38214b0e3dee1f22": 1798145756.3913467,
     "2ae3a194ee88c14fa4e9": 1797504956.6366162,
     "2af4bfc5b9488c781c43": 1797654957.606857,
-    "2afb389d14c66e767316": 1797258950.8086283,
     "2afb5bc3d863865772ad": 1798301466.019588,
     "2afed7caec308820193c": 1798276264.5028303,
     "2b030bdc3878ec0ef053": 1797501350.5129752,
@@ -7118,7 +7231,6 @@
     "2f9a32e649af7d24edc9": 1798031463.2864842,
     "2f9b8658509edd4b4f67": 1797780055.3534477,
     "2fa35c635cbfdd6b9860": 1798145756.391367,
-    "2fa4e7a4f873e27713bf": 1797258950.8086,
     "2fa64da78bb5ee231d4d": 1798450560.1118934,
     "2faf3292fbfeef721057": 1797869468.4339478,
     "2fb006acbec1e4219fc6": 1797951354.9135587,
@@ -7173,6 +7285,7 @@
     "314597cce0c98a0838bc": 1797789351.2170806,
     "31576d8b5bd93b4c7e65": 1797512149.1584935,
     "3161bd944c94a7e432d6": 1797932155.5696912,
+    "3161f4fed900626a099b": 1798468559.2977848,
     "316f92fc70b5f1d20c03": 1797834951.031769,
     "3170ec1c276b3bf6f2d5": 1797402950.8615108,
     "31730594f25ebc2fc515": 1797970863.7912502,
@@ -7184,6 +7297,7 @@
     "31c30f21fa25643a8cf8": 1797316553.2259521,
     "31d40b292af8f2f0d6d7": 1798060866.150733,
     "31e5db02dbe6dcd20adb": 1797741355.6390696,
+    "31e75779c8c6462e1b62": 1798468559.2977884,
     "31eb022f1d1f697395cf": 1797608161.9861426,
     "31ebaee1f80539b82a53": 1798450560.1119096,
     "31f00c1c79da81f65cb1": 1797323749.7244835,
@@ -7236,6 +7350,7 @@
     "335e0225143fd9b8ec85": 1797512149.1584918,
     "33600b61707df920119f": 1797946569.6947935,
     "3387cf9edfcbb0111c21": 1797357348.7966738,
+    "33a1c39bba041fe28069": 1798468559.2977746,
     "33c38a33ac44a8b41595": 1798232153.091744,
     "33d1f61a5eabc0fee547": 1798288556.706275,
     "33d41cd8a931172a24ee": 1797450954.5786197,
@@ -7285,7 +7400,6 @@
     "352b201cce3e691d5aa7": 1798210573.1122754,
     "3539c40a51b56cb1cd54": 1798439770.7023392,
     "353b6d47db6504ec9643": 1797315050.3975763,
-    "353e9a16d2b288b0bdcb": 1797258950.8086236,
     "35414470502981e03884": 1797603071.3427167,
     "3551b539ff0c5878fe57": 1797415857.092439,
     "355ae549b3541ad649e5": 1797332150.84977,
@@ -7350,7 +7464,6 @@
     "372e2be9a5f2b7ff77a5": 1797360952.5721405,
     "372f478afd7163ebaaec": 1797681349.94029,
     "37361a23c81a49a9cba8": 1798035690.2136552,
-    "37363fd06ca1925743b6": 1797258950.8086164,
     "374349b1b98e7d4a8d37": 1798000550.5097215,
     "374e31abbaaeeb136eb9": 1797274543.5461357,
     "374f3ef9dd851a5b1f8a": 1797944161.9237342,
@@ -7384,7 +7497,6 @@
     "3822d643e4e388f45cc4": 1798391465.979956,
     "38281d4e866efbeea01f": 1797395746.42511,
     "38285b62cf6d9d97b486": 1797264651.6412165,
-    "3843b1e535dab22b8b19": 1797257477.0930233,
     "3851420b4c77e0b6ebac": 1797437452.77063,
     "3868d8c1bf4627f0324a": 1797860152.2483053,
     "38793d4553b7c7d6d856": 1798119354.0349705,
@@ -7442,7 +7554,6 @@
     "3a2cdc56e2db136dab9d": 1797592253.232771,
     "3a322f3ac5cf7bb239e4": 1797838553.4387414,
     "3a380bbf50f31cd643ac": 1797600971.0536437,
-    "3a3cb13c57239ad73810": 1797258950.8086395,
     "3a3cecb1e720f2cc3e30": 1798086957.823057,
     "3a4a0094e259995845c0": 1797917755.6977673,
     "3a4b91177ffaf01bbc64": 1797405057.1336205,
@@ -7561,7 +7672,6 @@
     "3db4a70dc846d472dc8e": 1797748555.1110067,
     "3db853e1204bda404628": 1797422150.9912574,
     "3dbc0aa2b20465185295": 1797405057.1336458,
-    "3dbc7f446da5d508b9a2": 1797257477.0930347,
     "3dc531766ccae37ee2d0": 1797528070.847546,
     "3dd5f31cbca9b540b58f": 1797699350.1471493,
     "3dde09ef10559cb6da86": 1797863771.7315738,
@@ -7586,6 +7696,7 @@
     "3e8543e9a776e7d84e7c": 1798134952.2670565,
     "3e8576636e3ad8de6620": 1797441660.7342715,
     "3e89846073b7e42efe08": 1797840657.162503,
+    "3e96b93b074f7c049a51": 1798468559.2977543,
     "3e990626127fddcdd8a8": 1797341754.0310774,
     "3ea14904e2fec14ed0f3": 1797431749.8158252,
     "3ea675e8f586a7a98580": 1798120554.2165427,
@@ -7596,6 +7707,7 @@
     "3ec1001152470d48922b": 1798117870.105462,
     "3ecb6f98b1e9b733e629": 1797827759.037778,
     "3ed03444d405853d2f99": 1798284954.1261842,
+    "3edc618601c4cf1dc269": 1798468559.2977474,
     "3ee804cd62a7ee819a0a": 1797765058.4002066,
     "3eec9c3f29896871af99": 1797322258.8468773,
     "3ef1278f86ef786462d1": 1797362467.8540344,
@@ -7735,6 +7847,7 @@
     "42d06eb3ca710a8ae2fb": 1797507351.071024,
     "42f0c42eea97074c18a3": 1797328541.382812,
     "42f506634e347f8e92f0": 1798124149.4974241,
+    "42fa6f4b6ace8c45fa57": 1798468559.2977715,
     "42fe63dc6f293aa3df44": 1797932155.5696983,
     "43086f5255e1eed32e3a": 1797512149.1584806,
     "43093c474fd4e6be5318": 1798012549.7861032,
@@ -8167,7 +8280,6 @@
     "504e87498cf8cb387fed": 1798103474.571176,
     "50501fb91fd2ee91eb05": 1797695748.33209,
     "5056636d139545b2ba39": 1798059374.6708138,
-    "5058da787e1d9e36bbb8": 1797258950.8086421,
     "505b30eccc8b4ddffac6": 1798235754.4045293,
     "506341a053ff8b2d5619": 1797519362.4626322,
     "5063fa1ab37231bf4ed5": 1798176953.151477,
@@ -8464,7 +8576,6 @@
     "58e240c366e0795f4170": 1798272668.1949875,
     "58eb26651de1ae41561e": 1798099878.3785794,
     "58eb83e329937c8bc855": 1797688554.3031516,
-    "58fb127b8c1e6aac117b": 1797258950.808627,
     "59046d581d2be07968c6": 1797574256.2742968,
     "5907f79c92455d2da370": 1798114877.3681746,
     "59089846deb4ce03c95d": 1798276264.5028248,
@@ -8505,7 +8616,6 @@
     "5a0fccfc237edd63d574": 1797531659.1810596,
     "5a1326e04e15fdb83c09": 1798401349.869886,
     "5a15a70ba2df6a5cb339": 1797454547.547482,
-    "5a19492f5cf12905dddb": 1797258950.8086147,
     "5a331f4c877a97d0a42c": 1797754264.8256223,
     "5a37c2d9bc8b59854302": 1797447348.2520711,
     "5a43dd8f1dce4c4132c7": 1798102565.7994401,
@@ -8540,7 +8650,6 @@
     "5b75f97ea6627955796e": 1797318661.5385532,
     "5b7a74da1e6d6d1f095b": 1797965759.0258262,
     "5b7a901b6aa42a12b89e": 1798355506.074411,
-    "5b8083efe501d2d7958c": 1797258950.8086324,
     "5b813bb3b9ee17594325": 1797585063.3859823,
     "5b844d4c9d4ab0827fa8": 1798086957.823048,
     "5b847a15a8f7f516ba5a": 1798450560.1119254,
@@ -8600,6 +8709,7 @@
     "5d2f7d74f24aff27c7f7": 1798318554.7200828,
     "5d4fecbad319f28351dd": 1797624821.034115,
     "5d5b3c25d0bc8d3249a5": 1797948666.7602956,
+    "5d6204a75ebecd5bb4cd": 1798468559.2977831,
     "5d6b8b07ac5facfc898c": 1798387858.190575,
     "5d6d634af34de19740a7": 1797321350.2421355,
     "5d6f8af0b0191094c677": 1797437452.7706206,
@@ -8838,7 +8948,6 @@
     "64e5015932efd9b6039d": 1798007754.8507926,
     "64ece5aa736580e91a32": 1797270942.6189566,
     "64ef1f0356ddeec23864": 1797850555.8216956,
-    "64f35ff8471e181754c4": 1797258950.8086357,
     "64f3db333ecaf2e5ad22": 1797518152.3014107,
     "64fbf13d4abc441310cd": 1798124149.4974217,
     "64feabab046fcd7b609a": 1797574256.2742949,
@@ -9059,7 +9168,6 @@
     "6c119537d277c63057af": 1798351861.1493022,
     "6c1436a9e8a7a35b81c2": 1797842147.7113361,
     "6c168dd924f8fa5b3643": 1797487858.0702085,
-    "6c24db6b2753e62972b8": 1797257477.0930285,
     "6c27b0c758f0babf0196": 1797334541.1019058,
     "6c2a989ae52389862f1c": 1798346157.2820926,
     "6c2e650325fbd4364e4e": 1797690060.3487058,
@@ -9171,6 +9279,7 @@
     "7015b2dfe03573d4ea02": 1798035690.2136574,
     "701df6dcf104937db3dd": 1797877276.114873,
     "7023ad12cbcc9d3f17cd": 1797624821.034084,
+    "70271d44e08926680227": 1798468559.2977498,
     "7028d48ef985aae6f9a5": 1797512149.158482,
     "702efc5e07eb8f833a69": 1797941484.9904091,
     "703235003305da663098": 1797368148.1334443,
@@ -9206,7 +9315,6 @@
     "712220d880e95a27dc6a": 1797397873.1681626,
     "7122b1320cb231c689c2": 1798046483.2131946,
     "7125f55bcf79aa618efa": 1798346157.282097,
-    "71412debf7882f2c08bf": 1797257477.0930257,
     "71535fa9a4e2d016fd3e": 1797917755.6977813,
     "7159405be33f066a1461": 1797955862.9609401,
     "7159889f64094492fa33": 1797869468.4339325,
@@ -9309,6 +9417,7 @@
     "741b7765e34ff021c531": 1797842147.711349,
     "742189cc80a58f86b586": 1798397771.6714358,
     "74281dc2999ed721a145": 1798035690.213652,
+    "74283ec1d465ab282606": 1798468559.2977805,
     "742bbc6f6841b2c83848": 1797568554.7767518,
     "742c5cdc35bc8ca16aaf": 1797794458.0259862,
     "742f88b257d11f2eec38": 1797514548.0712886,
@@ -9560,7 +9669,6 @@
     "7bcbed39f76ebc8b79ad": 1798030558.100806,
     "7bcc53aba4588b8d8336": 1797506477.4314651,
     "7bcfc4ef09c31536719a": 1797796564.9289956,
-    "7bd572c95d9c8b5b0beb": 1797258950.8086407,
     "7bd7b464a1899af0d2b2": 1797863771.7315676,
     "7be01176c1f41d04a05c": 1797785751.552389,
     "7bebf2aa53dd5198007a": 1797590147.4673023,
@@ -9610,7 +9718,6 @@
     "7d40f39f56b8413566c9": 1797323749.7244782,
     "7d41255f531688d06ac8": 1798316458.2397432,
     "7d44088c01bd8110e36c": 1797831345.2339623,
-    "7d454576bf533ce43658": 1797258950.808609,
     "7d5c0fed7b14f26e02eb": 1797606658.9971,
     "7d7485fa6c9fb7ec29c7": 1798351861.1492963,
     "7d75833e9bc40746cc76": 1797603071.3427126,
@@ -9663,7 +9770,6 @@
     "7f195802affee947dbc3": 1798274150.117583,
     "7f2273f8ce80586894b7": 1797320141.9686868,
     "7f315f5c387007f534da": 1797309342.8661594,
-    "7f3394c4e940971613f6": 1797258950.808625,
     "7f35b50f3db921a43fc6": 1797782154.470791,
     "7f36679376f666cbec7d": 1797952263.5875442,
     "7f4d8a73db07be8b5b9e": 1797916260.5848665,
@@ -10406,6 +10512,7 @@
     "95bed9200adb14a011b1": 1797684945.9852993,
     "95ca5d6ff20b2e73e52a": 1797852958.717705,
     "95d323f3739a3acdb7e0": 1798121468.838831,
+    "95d9df4d271ec12686b3": 1798468559.2977426,
     "95db8a980b4c6065b34e": 1797932155.5697184,
     "95dbe913220616f30a15": 1797428148.1641338,
     "95ecc7dba692bfbc52b5": 1798134952.2670574,
@@ -10520,6 +10627,7 @@
     "9967fb929f8bdf9997c5": 1797782154.4707994,
     "997d6cb8f10c7fc7f998": 1797939348.4568732,
     "997f1e7ad6bf5732e8c0": 1797747061.4311228,
+    "998154632bff782ed04b": 1798468559.297777,
     "99947adf23a9fbec79a8": 1797492958.1518793,
     "9995801511a02a78a163": 1798302948.6276226,
     "9998fe12e6a32b32c68a": 1798062950.2685122,
@@ -10718,7 +10826,6 @@
     "9fa300ad85c1c650eafa": 1798458961.2291522,
     "9fa4ef00d520af865111": 1798449067.3219352,
     "9fa7edc9b15c29ca5e95": 1797417342.6905897,
-    "9fa862f2b154cf7d07a3": 1797258950.8086069,
     "9fa8b875a9e3e90c6d27": 1798019752.6924603,
     "9fa8ce3cb3cd268ce68e": 1797969347.2359378,
     "9fabbaf4fa94ef92f1f7": 1797939348.4568677,
@@ -10937,7 +11044,6 @@
     "a6f035b151a61a722f71": 1797342962.4616299,
     "a702e2099f083e64fee8": 1797631875.8789349,
     "a708ff9c4bb7c76e01f3": 1797929756.8872724,
-    "a70fdbc2fd5ee0bb21cb": 1797258950.8086128,
     "a71b2a94ed76368ba91d": 1797860152.2483125,
     "a725d871fd24b14872f3": 1797505857.4850945,
     "a7261515e51074acf2a0": 1798046483.2132018,
@@ -11109,6 +11215,7 @@
     "ac38b4a6bf80e93a4047": 1797766550.0904412,
     "ac3a43a6035c25e5fd96": 1797410158.6132867,
     "ac450ff0303aea3adc4b": 1797914152.1145973,
+    "ac4d5b1f58164050ac43": 1798468559.2977676,
     "ac4d5dfe62bb34cd64f0": 1797417342.6906111,
     "ac4e3227d10fb277afe7": 1797928553.3668077,
     "ac4f0032131412eea494": 1797309342.8661947,
@@ -11177,6 +11284,7 @@
     "aebdd5f4f1a8086af183": 1798030558.1007955,
     "aec250b0a017a10fd0ad": 1797599461.5105057,
     "aec4a66219c9e0fea733": 1798020679.3403745,
+    "aec8621098761a9dab9c": 1798468559.297751,
     "aecd6ae692ff6330c4c7": 1797958554.3606558,
     "aed13115fe530ba19b43": 1797415857.0924268,
     "aedc63a1048bbe475495": 1798290657.7316484,
@@ -11184,7 +11292,6 @@
     "aee4d9bc876e4db4489a": 1798014957.9787328,
     "aeee373bd3f98b6ab729": 1797942952.2214801,
     "aef6576fad7e850d26a5": 1797443744.1930418,
-    "aef7f8d8c0ec02cad5b1": 1797258950.8086376,
     "aef8e9b03ab0d43557ef": 1797869468.433963,
     "af0855df0e2f13936e06": 1797504956.636613,
     "af11b120b4e9f2190024": 1797260145.6338992,
@@ -11202,7 +11309,6 @@
     "af9512b565c7a400eca7": 1797510946.3854847,
     "afa097f732dd6db10bd4": 1797430263.6307569,
     "afa37816d9eb6cb2ebbf": 1797744949.2940207,
-    "afacd738e757c64255f2": 1797258950.8085942,
     "afbabbf52c81a5f827fd": 1797862264.9301772,
     "afbb0ff6b752875e1216": 1798366260.9162116,
     "afbc5df200950c864a01": 1798053666.7851896,
@@ -11459,6 +11565,7 @@
     "b6f1dbaaf016d02f43bc": 1798283459.8781197,
     "b6facdf80efd389d49d5": 1798086957.8230262,
     "b713e32017e6b6ee53a1": 1798454159.2683089,
+    "b71938454724ba9bee6e": 1798468559.2977529,
     "b71f4c3f7df0bc29e1ed": 1797340260.769497,
     "b7228182cac2d3517899": 1797274543.5461407,
     "b73636033164eaf3dfe4": 1797353750.0823903,
@@ -11979,6 +12086,7 @@
     "c76c0223ffd79cf38dbf": 1798373483.8449795,
     "c76e53701051ccea551f": 1797497748.747278,
     "c7729bf7aa0049d3d0bb": 1798401349.869895,
+    "c779582a38fd8f3f2e4b": 1798468559.2977595,
     "c78005e05b4e7cf2b2d6": 1797609352.4877632,
     "c792703e16f57a4e82bd": 1797415857.0924337,
     "c796033af0d904f37247": 1797278150.962077,
@@ -12158,6 +12266,7 @@
     "cc8a56c13a621109995c": 1798467066.5558724,
     "cc8cb0537a8b5ae63e90": 1797586556.0697217,
     "cc8f24fe19733fd72c47": 1797603071.3427293,
+    "cc9316e7976c06f0a817": 1798468559.2977457,
     "cc96827fc1d6bb5b2ebd": 1797333065.2935536,
     "cca0b8a633af435b09ed": 1797829864.2914722,
     "cca60c94a90b923cffc9": 1797538856.5514312,
@@ -12182,6 +12291,7 @@
     "cd29bc6656c415c13ad5": 1797611749.1710641,
     "cd2c2c9be72707f4a28f": 1797347464.5358443,
     "cd3a3d861ca242ae7045": 1798116952.509494,
+    "cd3f31d453cd935f73b6": 1798468559.2977564,
     "cd40b0563b1a2c3fc428": 1798149357.0120025,
     "cd4b63fce63f5235019d": 1797489349.3280838,
     "cd4cd42e2f29d1fe806a": 1798287067.2444959,
@@ -12228,6 +12338,7 @@
     "ce54b2e024091cd6ff2c": 1798301466.0195844,
     "ce5b2c1497d1cd0a9969": 1797590147.4673345,
     "ce6aeba02cd34fb78f4e": 1798096874.9412236,
+    "ce6c78ba16ac957facb9": 1798468559.2977698,
     "ce7156378c09b68aa940": 1797447348.2520518,
     "ce868c21b8a8a08da829": 1797935756.4847598,
     "ce8b1ca0ef7b52eba9d6": 1797962168.7760458,
@@ -12602,7 +12713,6 @@
     "d9ed7391e214a8965ed5": 1797568554.7767875,
     "d9f6c6c434c0488fc535": 1797482151.543451,
     "d9f7c865b51426e18d99": 1797546053.6401544,
-    "d9f80184fa05d9343ad6": 1797258950.80863,
     "d9ff9f29e6911e6fda2c": 1797654957.6068597,
     "da021d76a0bd4307eb2d": 1798132859.4903731,
     "da0c6c3d928d05f7f8b6": 1797447348.252072,
@@ -12730,7 +12840,6 @@
     "dde21b8eef81ceb26048": 1797620153.6188323,
     "ddec10cfb853b7e0ef37": 1797347464.535848,
     "ddec6e4f9900a315b3f5": 1798030558.1007822,
-    "ddedda1d0e01dd080379": 1797258950.808605,
     "ddef8cca3baeaee16f3c": 1797597370.3117423,
     "ddf0c4e7c6fb13e76e30": 1797521746.8823628,
     "ddfd588506c00f2f16c4": 1797502256.2078521,
@@ -12775,7 +12884,6 @@
     "df4313324dad34db19a8": 1797750652.051657,
     "df43de487d87bcef1416": 1797834951.0317712,
     "df4d24d052286490dbf8": 1798097752.5486374,
-    "df4f1203b8622f32724e": 1797257477.0930169,
     "df610d90e5dd76a9b91b": 1797873678.9444141,
     "df611bf6b5fbbb4268de": 1797599461.5104952,
     "df635fa2f6a7b31d3a4a": 1797538856.5514336,
@@ -13039,6 +13147,7 @@
     "e75dc914c85552058c5e": 1797334541.101904,
     "e76fb94de56f6d98bdb0": 1797521746.8823736,
     "e771f9f4d83c1109231d": 1798445466.7347918,
+    "e7751714ffdbc3c541f7": 1798468559.297773,
     "e77d6e61f0dbbda97652": 1797924060.6559985,
     "e78458cc1d19a0484318": 1797827759.037785,
     "e79061f2fc688592a0ba": 1797512149.158503,
@@ -13303,7 +13412,6 @@
     "ef9e485707c2609387c2": 1797972961.6108835,
     "ef9e4b0d90ef925c9d51": 1797922574.9617262,
     "efbbc3a841e28f1dac41": 1798438267.6493769,
-    "efbe7f5fc656aa51fe2b": 1797258950.8086221,
     "efcbb60ac3f7801f435b": 1797347464.5358515,
     "efd5d7feeb85bf5aaf48": 1797713747.1630607,
     "efd976960747c74d9aac": 1797842147.711334,
@@ -13400,6 +13508,7 @@
     "f24d2504bf029867edc0": 1797914152.1145916,
     "f252f27374d61d143b79": 1797611749.1710782,
     "f25ebb4ea5ea75e2fc59": 1797342962.4616244,
+    "f2631db22354fb0b874d": 1798468559.297787,
     "f2633e636268bc5a0d9c": 1798452666.3845608,
     "f26abb9e0b8b6fffa0b7": 1797422150.9912584,
     "f26cb435a0468ff862cb": 1797924060.6560137,
@@ -13846,98 +13955,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798467066.5558357
+      "ts": 1798468559.2977057
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/online-man-united-nottingham-premier-league-live-2026122714300492942",
-      "p": "Písal sa rok 1936, keď Manchester United naposledy strávil Vianoce na poslednom mieste najvyššej anglickej súťaže. Vtedajšia sezóna sa skončila zostupom. O deväťdesiat rokov neskôr čelia „červení diabli“ podobnej hrozbe a na Old Trafford privítajú Nottingham, ktorý získal v posledných piatich kolách",
-      "s": "Šport.sk",
-      "t": "ONLINE Manchester United - Nottingham Forest / Premier League",
-      "ts": 1798382156.4428134,
-      "u": "476ae35de88460f27d23"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/manchester-united-nottingham-forest-protesty-old-trafford-2026122714202190854",
-      "p": "Futbalisti Manchestru United prišli na Old Trafford viac než štyri hodiny pred začiatkom zápasu Premier League proti Nottinghamu Forest. Klub zmenil zvyčajný program pre obavy, že nové protesty fanúšikov môžu spôsobiť odklad stretnutia, ako sa to stalo pri domácom zápase s Coventry začiatkom tohto m",
-      "s": "Šport.sk",
-      "t": "Manchester United sa obáva vlastných fanúšikov. Klub náhle zmenil program pred zápasom",
-      "ts": 1798382156.442817,
-      "u": "0578f3388b380c898fc1"
-    },
-    {
-      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/nahle-zomrel-atlet-adams-infarkt-2026122714130045188",
-      "p": "Vo veku 38 rokov zomrel bývalý elitný ruský trojskokan Ljukman Adams, ktorý po dopingovom previnení prišiel o najväčšie úspechy vo svojej kariére. Podľa agentúry DPA podľahol infarktu. Potvrdil to jeho niekdajší tréner Jevgenij Ter-Avanesov.",
-      "s": "Šport.sk",
-      "t": "Jeho meno bolo v zozname ruských podvodníkov. Náhle zomrel slávny atlét",
-      "ts": 1798382156.4428186,
-      "u": "47b75310a70b017ed9ee"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/lula-sa-zucastni-na-wef-po-takmer-20/1018242-clanok.html",
-      "p": "Prezident v priamom prenose uviedol, že sa plánoval zúčastniť na fóre už v roku 2010, no pre zdravotné problémy nemohol odcestovať.",
-      "s": "TERAZ.SK",
-      "t": "Lula sa zúčastní na WEF po takmer 20 rokoch",
-      "ts": 1798382156.4428194,
-      "u": "56e0cbe2c4c34fea4b0c"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/chladonova-obsadila-v-namure-34-prie/1018240-clanok.html",
-      "p": "Na víťazku Lucindu Brandovú z Holandska stratila 7:26 minúty, druhá skončila Talianka Sara Casasolová a tretia finišovala Holanďanka Puck Pieterseová.",
-      "s": "TERAZ.SK",
-      "t": "Chladoňová obsadila v Namure 34. priečku",
-      "ts": 1798382156.4428203,
-      "u": "8094d20c1350ad54791a"
-    },
     {
       "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/zomrela-tatiana-tarasovova-krasokorculiarska-legenda-2026122715024829872",
       "p": "Vo veku 79 rokov zomrela legendárna ruská krasokorčuliarska trénerka Tatiana Tarasovová. V nedeľu o tom informovala agentúra DPA, jej úmrtie potvrdil synovec Alexej Tarasov.",
@@ -15345,6 +15414,54 @@
       "t": "Chytal aj na Slovensku. Zomrel brankár, s ktorým sa rozlúčil aj hviezdny Čech",
       "ts": 1798467066.5558825,
       "u": "813e83f7fca10799deec"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-michalovce-poprad-tipsport-liga-live-2026122814264366330",
+      "p": "Domáci hokejisti prežívajú zatiaľ vyslovene zlú sezónu. V sobotu prehrali na ľade Košíc 1:5 a sériu prehier natiahli už na štyri zápasy. „Kamzíci“ z Popradu prežívajú na rozdiel od svojho dnešného súpera naozaj parádnu sezónu. Naposledy ale na domácom ľade podľahli Liptovskému Mikulášu 2:3 po samost",
+      "s": "Šport.sk",
+      "t": "ONLINE HK Dukla Michalovce - HK Poprad / Tipsport liga",
+      "ts": 1798468559.297779,
+      "u": "998154632bff782ed04b"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-spisska-nova-ves-kosice-tipsport-liga-live-2026122814271926915",
+      "p": "V apríli 2025 rozhodol Danick Martel v predĺžení siedmeho finálového zápasu o majstrovskom titule Košíc. Dnes patrí kanadský útočník medzi najväčšie hrozby pre svojho bývalého zamestnávateľa. Práve s jeho pomocou sa Spišiaci pokúsia v pondelkovom východniarskom derby zdolať „oceliarov“ už tretíkrát ",
+      "s": "Šport.sk",
+      "t": "ONLINE HK Spišská Nová Ves - HC Košice / Tipsport liga",
+      "ts": 1798468559.2977822,
+      "u": "74283ec1d465ab282606"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/online-banska-bystrica-slovan-bratislava-tipsport-liga-live-2026122814274638035",
+      "p": "„Belasí“ cestujú v 32. kole Tipsport ligy na ľad Banskej Bystrice, kde si budú chcieť udržať prvú priečku v tabuľke a potvrdiť úspešnú sezónnu bilanciu proti rivalovi. Súboj s desiatym tímom sľubuje vysoké nasadenie aj spomienky na predošlé vyrovnané merania síl.",
+      "s": "Šport.sk",
+      "t": "ONLINE HC '05 Banská Bystrica - HC Slovan Bratislava / Tipsport liga",
+      "ts": 1798468559.297784,
+      "u": "5d6204a75ebecd5bb4cd"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUJnOGxKazdQVnM5SkRROEhLMXdldHRqQzNpRktnSEJMY3RDOFF1bWdWVi15YkVoRWlUdVU4b2EwV0h3eldWdEhwZGplN2ZDLTgxcUU5ZGM3TUd2dGNHSTRrY1F0dGpuZjdXbW9jT3dVX0tOdVlDd0VvaWFoODlUV2l5bUpCQmVJZWpvbTVIOXFEcDVkQXBaTDRNem9obWlaSW5yZWpIZHdnYWdiWE1UQQ?oc=5",
+      "p": "Mladé béčko DAC zimuje v ťažkej súťaži v TOP 5. Pribúdajú štarty aj v Niké lige Sportnet",
+      "s": "SPORTNET",
+      "t": "Mladé béčko DAC zimuje v ťažkej súťaži v TOP 5. Pribúdajú štarty aj v Niké lige",
+      "ts": 1798468559.2977858,
+      "u": "3161f4fed900626a099b"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/futbal-grealish-pre-klauzulu-v-zmluve-n/1018470-clanok.html",
+      "p": "Tridsaťjedenročný anglický stredopoliar, ktorý je v Evertone na hosťovaní práve zo City, má v zmluve klauzulu zakazujúcu mu nastúpiť proti materskému klubu.",
+      "s": "TERAZ.SK",
+      "t": "Grealish pre klauzulu v zmluve nepomôže Evertonu proti Manchestru City",
+      "ts": 1798468559.2977874,
+      "u": "f2631db22354fb0b874d"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/lyzovanie-sp-vlhova-pozitivna-naprie/1018469-clanok.html",
+      "p": "Po piatom mieste v 1. kole obrovského slalomu v rakúskom Gosau klesla až na 27. miesto, ale po svojej jazde sa snažila hľadať len pozitíva.",
+      "s": "TERAZ.SK",
+      "t": "Vlhová pozitívna napriek chybe: Musím prejsť aj takýmito dňami",
+      "ts": 1798468559.297789,
+      "u": "31e75779c8c6462e1b62"
     }
   ],
   "sport_source_status": {
@@ -15352,25 +15469,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798467066.5558534
+      "ts": 1798468559.2977264
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798467066.5558562
+      "ts": 1798468559.2977297
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798467066.555859
+      "ts": 1798468559.2977326
     },
     "tvnoviny_sport_gnews": {
-      "error": "HTTP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atvnoviny.sk%2Fsport&hl=sk&gl=SK&ceid=SK%3Ask",
+      "error": null,
       "name": "TVNOVINY.sk",
-      "ok": false,
-      "ts": 1798467066.555858
+      "ok": true,
+      "ts": 1798468559.2977312
     }
   }
 }
