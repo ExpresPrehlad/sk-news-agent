@@ -146,10 +146,10 @@
     "ts": 1798530961.9726799
   },
   "meta": {
-    "last_collection_ts": 1798530955.4253142,
+    "last_collection_ts": 1798531595.8970802,
     "last_feed_error_ts": 1798496472.9746497,
     "last_llm_error_ts": 1798524786.3445263,
-    "last_run_ts": 1798530956.1993933,
+    "last_run_ts": 1798531596.9219282,
     "last_synthesis_ts": 1798530961.9726746
   },
   "recent": [
@@ -4364,6 +4364,51 @@
       "t": "Zrútenie bytovky v Nemecku má dve obete, po šiestich ľuďoch stále pátrajú",
       "ts": 1798530956.1993904,
       "u": "a915c4389b827e3eb294"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/1HDmF70/skladka-na-zitnom-ostrove-mala-byt-zatvorena-firma-vsak-planuje-jej-rekultivaciu-s-dalsimi-statisicmi-kubikov-odpadu/",
+      "p": "Skládka vo Veľkých Dvorníkoch, ktorá sa nachádza v citlivej vodohospodárskej oblasti na juhu Slovenska, mala byť už roky uzavretá. Namiesto definitívneho konca sa však pripravuje jej rekultivácia. Odborník na odpadové hospodárstvo spochybňuje, či ide skutočne o rekultiváciu, alebo skôr o jej faktick",
+      "pub": 1798531200,
+      "s": "Aktuality",
+      "t": "Skládka na Žitnom ostrove mala byť zatvorená. Firma však plánuje jej rekultiváciu s ďalšími státisícmi kubíkov odpadu",
+      "ts": 1798531596.921624,
+      "u": "339257163ebfe3f7d759"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1VZbnZ3Uk15QUk2a21TQ2R6U3pSQ3RibTN5TGdIb0xOSU1POHctYjZOQVNib1VBY0lvWndRY2RlN3NDV1BEYml6RFp6RFd2T096LXJ6YzZfUXhabVlJbFJKTGV3OF9IMnJubTdoXzFSd3Q3Q0NDdXdFNzdhaElJbmlwaENvVWF3UDVqY01teU43RXFSdURyN1N2MU42NmFianZVYU93RjZldnFBNGxGWVhvVTZVVFUteWNxbm9XTjIyTkNDaTRWa1J3?oc=5",
+      "p": "Kanada to s titulom myslí vážne. Na MS juniorov nastrieľala v prvých dvoch zápasoch 15 gólov tnlive.sk",
+      "pub": 1798530300,
+      "s": "TN Live",
+      "t": "Kanada to s titulom myslí vážne. Na MS juniorov nastrieľala v prvých dvoch zápasoch 15 gólov",
+      "ts": 1798531596.921627,
+      "u": "3802be01b9e9505c1d88"
+    },
+    {
+      "l": "https://www.noviny.sk/krimi/1304015-kriminalne-pripady-roka-2026-slovensko-vrazdy-utoky-sudy",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Útok v Staškovi či útýraná polročná Mia. Kriminálne prípady, ktoré v roku 2026 otriasli Slovenskom",
+      "ts": 1798531596.9216285,
+      "u": "a933c5ed63412552f2c1"
+    },
+    {
+      "l": "https://www.noviny.sk/slovensko/1306565-slovensko-fico-zablokovalo-vyhlasenie-eu-utok-usa-kuba",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Fico odsúdil útok USA na Kubu. Ako jediný v EÚ však zablokoval spoločné vyhlásenie",
+      "ts": 1798531596.9216294,
+      "u": "73dc7693f8bb127550ed"
+    },
+    {
+      "l": "https://www.noviny.sk/ranne-noviny/1306560-kam-na-lyzovacku-medzi-sviatkami-tu-mate-vysoku-zaruku-snehu",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Kam na lyžovačku medzi sviatkami? TU máte vysokú záruku snehu",
+      "ts": 1798531596.9216306,
+      "u": "c27283425b5ccf0059d0"
     }
   ],
   "recent_alerts": [
@@ -6305,6 +6350,48 @@
       },
       "title": "Východ USA zasiahla ničivá búrka. Hlásia obete, výpadky elektriny aj dopravný chaos",
       "ts": 1798526156.9894161
+    },
+    {
+      "links": [
+        "https://www.noviny.sk/slovensko/1306565-slovensko-fico-zablokovalo-vyhlasenie-eu-utok-usa-kuba"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Premiér Slovenska ako jediný v EÚ zablokoval spoločné vyhlásenie k útokom USA na Kubu, čo má zásadný zahraničnopolitický dosah.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "politics",
+        "geography": "slovakia",
+        "hazardous_materials": false,
+        "mass_casualty": false,
+        "ongoing_danger": false,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Fico odsúdil útok USA na Kubu. Ako jediný v EÚ však zablokoval spoločné vyhlásenie",
+      "ts": 1798531600.2339656
+    },
+    {
+      "links": [
+        "https://www.aktuality.sk/clanok/1HDmF70/skladka-na-zitnom-ostrove-mala-byt-zatvorena-firma-vsak-planuje-jej-rekultivaciu-s-dalsimi-statisicmi-kubikov-odpadu/"
+      ],
+      "model": "gemini/gemini-3.5-flash-lite",
+      "reason": "Plánovaná rekultivácia a ukladanie ďalšieho odpadu na skládke v citlivej vodohospodárskej oblasti Žitného ostrova ohrozuje životné prostredie.",
+      "signals": {
+        "direct_slovak_relevance": true,
+        "event_type": "industrial",
+        "geography": "slovakia",
+        "hazardous_materials": true,
+        "mass_casualty": false,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": false,
+        "terrorism": false
+      },
+      "title": "Skládka na Žitnom ostrove mala byť zatvorená. Firma však plánuje jej rekultivaciju s ďalšími státisícmi kubíkov odpadu",
+      "ts": 1798531600.2339656
     }
   ],
   "seen": {
@@ -7894,6 +7981,7 @@
     "335e0225143fd9b8ec85": 1797512149.1584918,
     "33600b61707df920119f": 1797946569.6947935,
     "3387cf9edfcbb0111c21": 1797357348.7966738,
+    "339257163ebfe3f7d759": 1798531596.921619,
     "33a1c39bba041fe28069": 1798468559.2977746,
     "33c38a33ac44a8b41595": 1798232153.091744,
     "33d1f61a5eabc0fee547": 1798288556.706275,
@@ -8031,6 +8119,7 @@
     "37f1ad2d5ef3b565dc4a": 1797855679.368629,
     "37f7e8411cb42f6b1c92": 1797759360.540601,
     "37fa8bcc0b7d8ad10c8d": 1797575755.9848278,
+    "3802be01b9e9505c1d88": 1798531596.9216256,
     "380522324dfb30243f61": 1797512149.1585135,
     "380cc6d99bc4255f3d6d": 1798362677.5485964,
     "3814e480cc50604bf2f4": 1797792951.152307,
@@ -9927,6 +10016,7 @@
     "73ca1e87e15a05854304": 1797686455.4668975,
     "73ca2a55a47b0d7ba79a": 1797593765.96902,
     "73d5a59b9a2be8d0328d": 1797501350.5129893,
+    "73dc7693f8bb127550ed": 1798531596.9216292,
     "73e2f1b3872080a28b56": 1798207859.1616774,
     "73eb36e1e8120a32dcee": 1798522550.0022123,
     "73f14efa4e0fc6617b9e": 1798310155.6937351,
@@ -11298,6 +11388,7 @@
     "9d42f5e55742a02a2cd6": 1797631875.878937,
     "9d4771851e5bafe108d6": 1797674164.699573,
     "9d49c926729f92501435": 1797366068.6081226,
+    "9d59c4ca6b86366abb23": 1798531596.9216313,
     "9d61d4c406c6eadd755c": 1798035690.2136385,
     "9d66e37e03d4efad74d2": 1797621663.780923,
     "9d69bbf74d0d47fc6cd7": 1797339343.663333,
@@ -11649,6 +11740,7 @@
     "a9097e325f7573dcede6": 1797350145.3682184,
     "a915c4389b827e3eb294": 1798530956.19939,
     "a916ef8c05940081308f": 1798351861.1493108,
+    "a933c5ed63412552f2c1": 1798531596.9216278,
     "a961705242d62943751f": 1798013465.6680334,
     "a965197f24be717cb3b4": 1797353750.0823877,
     "a96631042c286f371b29": 1797518152.301416,
@@ -12453,6 +12545,7 @@
     "c25f228ea764010b5a49": 1797410158.613282,
     "c26a1d9fc24cc541357a": 1797914152.1145957,
     "c26d419f1cc1820de04d": 1797406555.6692243,
+    "c27283425b5ccf0059d0": 1798531596.92163,
     "c2796321e9f93e7a4e69": 1798373483.844953,
     "c2842d61b747976e4598": 1798402856.6910715,
     "c28fdde12c3e69cc6323": 1797348987.6247673,
@@ -14469,55 +14562,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798530956.1993234
+      "ts": 1798531596.9215925
     }
   },
   "sport_recent": [
@@ -16016,6 +16109,14 @@
       "t": "Diskusia: Američanov v Kanade nemusia, Slováci hrali ako doma. Hrenák: Fanúšikovia nás nabudili",
       "ts": 1798529750.1210792,
       "u": "d831a08fa4a5ad47860c"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGtxZW9wX2JhOC0yQjgyUnpHVTM3a3A1b1ZFMTRLcC14OXN5VUFQSkk2eXJqTkZyN19wSWMtemE0blhMRk91MzZST3puVFBzQXpuZkh6VmtlVXFRYl8wVWZnSFdRY2IyWlJTeHJINUVYaFh6eXBCUlVCYjBWZVBpNHhOUnNsUHBCckpzVjdpS2FHVjJuRlJvU0hXZDdQUHFyTzMwMmZoeTlBUWp5bnc3N1Q5NA?oc=5",
+      "p": "Diskusia: Mladé béčko DAC zimuje v ťažkej súťaži v TOP 5. Pribúdajú štarty aj v Niké lige Sportnet",
+      "s": "SPORTNET",
+      "t": "Diskusia: Mladé béčko DAC zimuje v ťažkej súťaži v TOP 5. Pribúdajú štarty aj v Niké lige",
+      "ts": 1798531596.9216335,
+      "u": "9d59c4ca6b86366abb23"
     }
   ],
   "sport_source_status": {
@@ -16023,25 +16124,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798530956.1993425
+      "ts": 1798531596.921612
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798530956.199345
+      "ts": 1798531596.9216146
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798530956.1993656
+      "ts": 1798531596.9216166
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798530956.1993642
+      "ts": 1798531596.9216158
     }
   }
 }
