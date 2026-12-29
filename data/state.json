@@ -210,10 +210,10 @@
     "ts": 1798553556.5275736
   },
   "meta": {
-    "last_collection_ts": 1798553467.0433872,
-    "last_feed_error_ts": 1798496472.9746497,
+    "last_collection_ts": 1798554105.6663067,
+    "last_feed_error_ts": 1798554105.8951836,
     "last_llm_error_ts": 1798547893.5353522,
-    "last_run_ts": 1798553469.0437994,
+    "last_run_ts": 1798554105.8956385,
     "last_synthesis_ts": 1798553556.5275683
   },
   "recent": [
@@ -7726,6 +7726,7 @@
     "29e2fcfe330a1f644064": 1797666949.909579,
     "29ec83fd358c03cb128e": 1798027862.538119,
     "29ecb281c828d10788d2": 1797867351.9086313,
+    "29f576ae5441639295c5": 1798554105.8951886,
     "29f6d0c68ef78d6cb178": 1798031463.2864916,
     "2a0125697a66e5a5dc27": 1797614479.4752789,
     "2a01bd32282552fc29c2": 1798041354.4283578,
@@ -11900,6 +11901,7 @@
     "ad33aa8c66984ca3f966": 1797575755.9848058,
     "ad3a6e34bba81d5812cc": 1797789351.2170837,
     "ad4a5dafa54cd3d38c1e": 1798355506.074419,
+    "ad661cecfca454cf7416": 1798554105.895197,
     "ad92324e0df1907def7c": 1798432551.8080738,
     "ada0b31fd91becfe21be": 1798032959.2280288,
     "adb95db428b2f44e3551": 1797347464.5358372,
@@ -13372,6 +13374,7 @@
     "db012133f6ba33221ad7": 1797654957.6068792,
     "db04790114d9d4a8f8c2": 1797681349.9402788,
     "db0c67c6ac06c239e761": 1797929756.8872607,
+    "db10c9a531cff03a1c35": 1798554105.8951952,
     "db1c8dac5a238f27ea4b": 1798484154.6980298,
     "db206fcfebf01f8a1bcb": 1798464970.5670192,
     "db22df5ce2d333a0c851": 1797496560.5298576,
@@ -14571,55 +14574,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "sme_gnews": {
-      "error": null,
+      "error": "HTTP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:sme.sk&hl=sk&gl=SK&ceid=SK:sk",
       "name": "SME (GNews)",
-      "ok": true,
-      "ts": 1798553469.0434
+      "ok": false,
+      "ts": 1798554105.6665714
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798553469.0434
+      "ts": 1798554105.6665714
     },
     "tnlive": {
-      "error": null,
+      "error": "HTTP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnlive.sk%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
       "name": "TN Live",
-      "ok": true,
-      "ts": 1798553469.0434
+      "ok": false,
+      "ts": 1798554105.6665714
     }
   },
   "sport_recent": [
@@ -16174,6 +16177,30 @@
       "t": "Čínska bežkyňa prišla o titul pre chýbajúci nabíjací kábel",
       "ts": 1798553469.0434618,
       "u": "eb9ab97b104a9e4d4b77"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/vyhrala-100-kilometrovy-beh-no-o-triumf-prisla-pre-bizarny-detail-chybal-jej-kabel-k-powerbanke-2026122914192250792",
+      "p": "Čínska bežkyňa prišla o víťazstvo v 100-kilometrových pretekoch v horskom behu, pretože pri sebe nemala nabíjací kábel k prenosnej nabíjačke. V pondelok o tom informovali organizátori podujatia.",
+      "s": "Šport.sk",
+      "t": "Vyhrala 100-kilometrový beh, no o triumf prišla pre bizarný detail. Chýbal jej kábel k powerbanke",
+      "ts": 1798554105.8951929,
+      "u": "29f576ae5441639295c5"
+    },
+    {
+      "l": "https://sport.aktuality.sk/ostatne-sporty/clanok/petra-vlhova-dnes-expertka-pomenovala-preco-sa-nedokaze-dostat-medzi-elitu-2026122914160341208",
+      "p": "Petra Vlhová má za sebou posledné preteky v kalendárnom roku 2026, ale zďaleka jej nevyšli podľa predstáv. Slalom v novej destinácii Svetového pohára v rakúskom Gosau zakončila na 21. mieste, keď v súčte oboch kôl zaostala za Mikaelou Shiffrinovou o rovné tri sekundy.",
+      "s": "Šport.sk",
+      "t": "Shiffrinová to stále zvláda. Expertka pomenovala hlavný problém Petry Vlhovej: Chýba jej ešte veľa",
+      "ts": 1798554105.8951962,
+      "u": "db10c9a531cff03a1c35"
+    },
+    {
+      "l": "https://sport.aktuality.sk/futbal/clanok/mladik-potrebuje-viac-hrat-real-madrid-ho-poslal-hostovat-2026122914123671250",
+      "p": "Španielsky futbalový stredopoliar Thiago Pitarch z Realu Madrid strávi zvyšok sezóny na hosťovaní v Racingu Santander. „Biely balet“ to v utorok oznámil na svojej oficiálnej webovej stránke.",
+      "s": "Šport.sk",
+      "t": "Mladík potrebuje viac hrať. Real Madrid ho poslal hosťovať",
+      "ts": 1798554105.8951979,
+      "u": "ad661cecfca454cf7416"
     }
   ],
   "sport_source_status": {
@@ -16181,25 +16208,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798553469.0434215
+      "ts": 1798554105.666581
     },
     "sportnet_gnews": {
-      "error": null,
+      "error": "HTTP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asportnet.sme.sk&hl=sk&gl=SK&ceid=SK%3Ask",
       "name": "SPORTNET",
-      "ok": true,
-      "ts": 1798553469.0434244
+      "ok": false,
+      "ts": 1798554105.6665835
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798553469.0434268
+      "ts": 1798554105.6665857
     },
     "tvnoviny_sport_gnews": {
-      "error": null,
+      "error": "HTTP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atvnoviny.sk%2Fsport&hl=sk&gl=SK&ceid=SK%3Ask",
       "name": "TVNOVINY.sk",
-      "ok": true,
-      "ts": 1798553469.0434256
+      "ok": false,
+      "ts": 1798554105.6665847
     }
   }
 }
