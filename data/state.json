@@ -186,10 +186,10 @@
     "ts": 1798574176.617907
   },
   "meta": {
-    "last_collection_ts": 1798574161.8720937,
+    "last_collection_ts": 1798575662.419144,
     "last_feed_error_ts": 1798554105.8951836,
     "last_llm_error_ts": 1798547893.5353522,
-    "last_run_ts": 1798574162.7298608,
+    "last_run_ts": 1798575663.1163695,
     "last_synthesis_ts": 1798574176.6179018
   },
   "recent": [
@@ -4431,31 +4431,27 @@
       "t": "Lavína v Tatrách strhla skialpinistov, zasypala českého lyžiara",
       "ts": 1798574162.7292519,
       "u": "a0e51cf228d23e3fcc3c"
+    },
+    {
+      "l": "https://www.sme.sk/domov/c/hrinko-platil-v-tatrach-sluzobnou-kartou-ficov-zakon-o-majetku-skoncil-odskodnym-a-na-kercsky-most-sa-vracaju-auta?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Prečítajte alebo vypočujte si najdôležitejšie správy.",
+      "pub": 1798575512,
+      "s": "SME",
+      "t": "Ranný brífing: Hrinko platil v Tatrách služobnou kartou. Na Kerčský most sa vracajú autá",
+      "ts": 1798575663.1159692,
+      "u": "9673c040885a00d58f14"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/cFmU1OZ/pocasie-v-noci-na-slovensku-na-horach-vichrica-na-strednom-a-vychode-pozor-na-poladovicu/",
+      "p": "Počas noci na stredu 30. decembra bude na Slovensku premenlivá až veľká oblačnosť.",
+      "pub": 1798574400,
+      "s": "Aktuality",
+      "t": "Počasie v noci na Slovensku: na horách víchrica, na strednom a východe pozor na poľadovicu",
+      "ts": 1798575663.1159723,
+      "u": "49158998977e3d53df75"
     }
   ],
   "recent_alerts": [
-    {
-      "links": [
-        "https://www.aktuality.sk/clanok/KEhT49D/bratislava-docasne-vypne-mestske-weby-chrani-sa-pred-kyberutokmi-pocas-vianoc/",
-        "https://www.noviny.sk/slovensko/1304693-bratislava-pocas-vianoc-obmedzi-alebo-vypne-svoje-weby-dovodom-su-kyberneticke-hrozby"
-      ],
-      "model": "gemini/gemini-3.5-flash-lite",
-      "reason": "Magistrát hlavného mesta preventívne obmedzí online služby pre rastúce kybernetické hrozby a varovania bezpečnostných autorít.",
-      "signals": {
-        "direct_slovak_relevance": true,
-        "event_type": "security",
-        "geography": "slovakia",
-        "hazardous_materials": false,
-        "mass_casualty": false,
-        "ongoing_danger": true,
-        "public_impact": true,
-        "public_transport": false,
-        "strategic_infrastructure": false,
-        "terrorism": false
-      },
-      "title": "Bratislava dočasne vypne mestské weby, chráni sa pred kyberútokmi počas Vianoc",
-      "ts": 1797970868.0036662
-    },
     {
       "links": [
         "https://www.aktuality.sk/clanok/MaoA9ad/nocny-otras-pody-na-vychode-slovenska-ludi-poriadne-vylakal-epicentrum-zemetrasenia-bolo-pri-sobranciach/"
@@ -8544,6 +8540,7 @@
     "4904b4ea227a0a72403f": 1798540555.2676692,
     "490c823f55fd1fc674ea": 1798380666.4789934,
     "4914bc5196e9f554be5b": 1798536078.6365492,
+    "49158998977e3d53df75": 1798575663.1159708,
     "494c1a95b1fc7a8c8e50": 1797761460.78338,
     "494c536cdb670971a50b": 1797654957.6068645,
     "4953f68e0cef6b588969": 1797611749.1710563,
@@ -11009,6 +11006,7 @@
     "9659130d14c733f1eda5": 1798457751.2329729,
     "9662c6c74a4495a56104": 1797675658.8762314,
     "9664abcd0600be5b9f28": 1798318554.720084,
+    "9673c040885a00d58f14": 1798575663.1159647,
     "96762b5f9344c5209211": 1797443744.1930692,
     "9676f15a22aedcb6e507": 1797528070.8475728,
     "9679aeded01ab5bdc9b2": 1797856558.0750477,
@@ -12038,6 +12036,7 @@
     "b782105eb9afca53bbbd": 1797600971.0536366,
     "b78b6e64127f74adb25e": 1797702954.8164256,
     "b78d1d9e938ea9b25292": 1798120554.216537,
+    "b794137f9e5768e28016": 1798575663.1159735,
     "b79a9f6c02418d767e6d": 1797798058.2845488,
     "b79fd55038d06df8ada9": 1797443744.193064,
     "b7b3a3985905d2c70747": 1797591199.1956015,
@@ -12374,6 +12373,7 @@
     "c2796321e9f93e7a4e69": 1798373483.844953,
     "c2842d61b747976e4598": 1798402856.6910715,
     "c29656d2a774a3e97888": 1797886549.5087895,
+    "c2aa22c89bfa47d3cc94": 1798575663.115977,
     "c2abe8f6780f9ee7b7ba": 1797677754.3785815,
     "c2bccf5c2396fdd25a5f": 1798012549.78612,
     "c2be15174a9bfe553361": 1797574256.274272,
@@ -13313,6 +13313,7 @@
     "df35a832ef1df0e22893": 1798217762.1141663,
     "df378ddce77bd4a2d762": 1797686455.4668849,
     "df3960bcf5f7256ddb54": 1798179065.4581616,
+    "df3fe487087c60882dc1": 1798575663.1159785,
     "df407f06606af1f91511": 1797827759.0377126,
     "df4313324dad34db19a8": 1797750652.051657,
     "df43de487d87bcef1416": 1797834951.0317712,
@@ -14368,55 +14369,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798574162.7291994
+      "ts": 1798575663.1159377
     }
   },
   "sport_recent": [
@@ -16083,6 +16084,30 @@
       "t": "Slovenská 16-ka v Piešťanoch prvýkrát prehrala, podľahla Česku 4:8",
       "ts": 1798574162.729265,
       "u": "30f677980a5b4c87f4f2"
+    },
+    {
+      "l": "https://sport.aktuality.sk/hokej/clanok/nechutny-kroscek-nezostal-bez-odozvy-cesky-obranca-za-utok-na-hudacka-tvrdo-pyka-2026122920094175718",
+      "p": "Obranca Liberca Tomáš Hanousek bude pykať za faul na slovenského útočníka Libora Hudáčka v pondelkovom zápase 31. kola českej hokejovej extraligy s Třincom (4:2). Disciplinárna komisia ho za krosček do oblasti hlavy a krku dodatočne potrestala zákazom štartu v jednom stretnutí a udelila mu pokutu vo",
+      "s": "Šport.sk",
+      "t": "VIDEO Nechutný krosček nezostal bez odozvy. Český obranca za útok na Hudáčka tvrdo pyká",
+      "ts": 1798575663.115976,
+      "u": "b794137f9e5768e28016"
+    },
+    {
+      "l": "https://sport.aktuality.sk/mma/clanok/najvacsi-outsider-zapasovej-karty-sokoval-prahu-ked-pri-debute-v-oktagone-zdolal-favorizovaneho-nemca-2026122918363800746",
+      "p": "Jubilejný turnaj OKTAGON 100 priniesol veľké prekvapenie. Účastník projektu Cage Game Robin Chaloupka (1-0) nastúpil proti nemeckému bojovníkovi Janovi Holzerovi (1-0), bratovi známeho Maxa Holzera. Českému bojovníkovi pritom podľa predikcií používateľov portálu Tapology verili iba tri percentá fanú",
+      "s": "Šport.sk",
+      "t": "Najväčší outsider zápasovej karty šokoval Prahu, keď pri debute v OKTAGONE zdolal favorizovaného Nemca",
+      "ts": 1798575663.115978,
+      "u": "c2aa22c89bfa47d3cc94"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/hanousek-dostal-za-zakrok-na-hudacka/1018822-clanok.html",
+      "p": "Verdikt šéfa disciplinárnej komisia Radima Bičánka ovplyvnila aj skutočnosť, že Hanousek už bol v uplynulom období opakovane disciplinárny trestaný.",
+      "s": "TERAZ.SK",
+      "t": "Hanousek dostal za zákrok na Hudáčka dištanc na jeden zápas a pokutu",
+      "ts": 1798575663.1159797,
+      "u": "df3fe487087c60882dc1"
     }
   ],
   "sport_source_status": {
@@ -16090,25 +16115,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798574162.7292197
+      "ts": 1798575663.1159573
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798574162.7292228
+      "ts": 1798575663.1159601
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798574162.7292252
+      "ts": 1798575663.1159623
     },
     "tvnoviny_sport_gnews": {
-      "error": "HTTP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atvnoviny.sk%2Fsport&hl=sk&gl=SK&ceid=SK%3Ask",
+      "error": null,
       "name": "TVNOVINY.sk",
-      "ok": false,
-      "ts": 1798574162.7292237
+      "ok": true,
+      "ts": 1798575663.115961
     }
   }
 }
