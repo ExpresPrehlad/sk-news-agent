@@ -1,26 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "Ruský útok na Kyjev uväznil v bani vyše dvesto baníkov",
-      "ts": 1798614681.6401298
-    },
-    {
-      "headline": "Mexiko zvažuje azyl pre Kubáncov, Rubio odmieta okupáciu ostrova",
-      "ts": 1798614681.6401298
-    },
-    {
-      "headline": "Lidl ukončil spoluprácu s dodávateľom pre nálezy salmonely",
-      "ts": 1798614681.6401298
-    },
-    {
-      "headline": "Prezident zhodnotil rok 2026 ako náročný a plný výziev",
-      "ts": 1798614681.6401298
-    },
-    {
-      "headline": "Cirkev varuje pred falošným kňazom na východe Slovenska",
-      "ts": 1798614681.6401298
-    },
-    {
       "headline": "Zrútenie domu v Leverkusene: počet obetí stúpol na osem, polícia šetrí obyvateľa",
       "ts": 1798616309.6379488
     },
@@ -179,13 +159,51 @@
     {
       "headline": "Robert Fico chce spojiť krajiny V4 v boji za lacnejšie energie",
       "ts": 1798626962.3658051
+    },
+    {
+      "headline": "Kuba po americkom údere zadržala opozičných lídrov",
+      "ts": 1798629094.8259945
+    },
+    {
+      "headline": "Rusko a Ukrajina začali rozsiahlu výmenu vojnových zajatcov",
+      "ts": 1798629094.8259945
+    },
+    {
+      "headline": "Španielsko zadržalo podozrivého z kyberútoku využívajúceho umelú inteligenciu",
+      "ts": 1798629094.8259945
+    },
+    {
+      "headline": "Ústavný súd rozhodne o spore Pavla a Babiša o účasť na summitoch NATO",
+      "ts": 1798629094.8259945
+    },
+    {
+      "headline": "Učiteľke z Nitry hrozí za zneužívanie žiačky až 12 rokov väzenia",
+      "ts": 1798629094.8259945
+    },
+    {
+      "headline": "Benjamin Netanjahu odmieta opustiť oficiálnu premiérsku rezidenciu",
+      "ts": 1798629094.8259945
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.1-flash-lite",
     "topics": [
       {
-        "headline": "Rusko a Ukrajina začali rozsiahlu výmenu zajatcov",
+        "headline": "Kuba po americkom údere zadržala opozičných lídrov",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/kuba-po-utoku-usa-zadrzala-viacero-opozicnych-predstavitelov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ],
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/xpHrx0d/americky-federalny-urad-pre-letectvo-zrusil-zakaz-komercnych-letov-nad-vacsinou-uzemia-kuby-vratane-havany/"
+          ]
+        ],
+        "perex": "Po pondelkovom vojenskom zásahu USA na Kube začal tamojší režim zatýkať predstaviteľov opozície. Washington zároveň čiastočne uvoľnil zákaz letov nad ostrovom, pričom sa objavujú informácie o možnom mexickom azyle pre kubánskych disidentov."
+      },
+      {
+        "headline": "Rusko a Ukrajina začali rozsiahlu výmenu vojnových zajatcov",
         "links": [
           [
             "Aktuality",
@@ -196,147 +214,59 @@
             "https://www.noviny.sk/zahranicie/1307102-rusko-a-ukrajina-pripravuju-rozsiahlu-vymenu-zajatcov-do-bieloruska-dorazili-prve-lietadla"
           ]
         ],
-        "perex": "V bieloruskom Homli pristáli dve lietadlá s ukrajinskými zajatcami v rámci novej výmeny medzi oboma krajinami. Domov sa má vrátiť do 350 ľudí z každej strany."
+        "perex": "V Bielorusku pristáli lietadlá s ukrajinskými zajatcami, čím sa odštartovala jedna z najväčších výmen medzi znepriatelenými stranami. Podľa bieloruských zdrojov sa domov vráti celkovo 350 ľudí z oboch strán konfliktu."
       },
       {
-        "headline": "Na horách hrozí na Silvestra silná víchrica",
+        "headline": "Španielsko zadržalo podozrivého z kyberútoku využívajúceho umelú inteligenciu",
+        "links": [
+          [
+            "SME",
+            "https://www.sme.sk/svet/c/v-spanielsku-zadrzali-podozriveho-z-kyberutoku-spachaneho-s-vyuzitim-ai?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+          ]
+        ],
+        "perex": "Úrady v Španielsku identifikovali a zadržali osobu podozrivú z rozsiahleho kybernetického útoku na dopravný portál DGT. Útočník pri infiltrácii systému využil nástroje umelej inteligencie, čo narušilo registráciu vozidiel aj prevody vlastníctva."
+      },
+      {
+        "headline": "Ústavný súd rozhodne o spore Pavla a Babiša o účasť na summitoch NATO",
+        "links": [
+          [
+            "Pravda",
+            "https://www.pravda.sk/spravy/svet/clanok/2107333-pavel-verzus-babis-ustavny-sud-rozhodne-kto-ma-posledne-slovo-pri-ucasti-prezidenta-na-summitoch-nato?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+          ]
+        ],
+        "perex": "Český Ústavný súd oznámi 6. januára verdikt v kompetenčnej žalobe prezidenta Petra Pavla voči vláde. Spor sa týka právomoci rozhodovať o tom, kto bude krajinu zastupovať na vrcholných stretnutiach Severoatlantickej aliancie."
+      },
+      {
+        "headline": "Učiteľke z Nitry hrozí za zneužívanie žiačky až 12 rokov väzenia",
         "links": [
           [
             "Noviny.sk",
-            "https://www.noviny.sk/slovensko/1307020-na-horach-bude-na-silvestra-poriadne-nebezpecne-vietor-moze-dosiahnut-az-160-km-h"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/na-silvestra-moze-vietor-na-horach-dosiahnut-v-narazoch-rychlost-az-160-kilometrov-za-hodinu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.noviny.sk/krimi/1307078-nitra-ucitelka-sexualne-zneuzivanie-ziacky-obzaloba-sud"
           ]
         ],
-        "perex": "Slovenský hydrometeorologický ústav vydal výstrahy pred mimoriadne silným vetrom na horách. Nárazy vetra môžu na Silvestra dosiahnuť rýchlosť až 160 kilometrov za hodinu."
+        "perex": "Polícia a prokuratúra obžalovali učiteľku z Nitry zo sexuálneho zneužívania maloletého dievčaťa. Prípad vyšiel najavo po tom, čo matka našla v dcérinom mobilnom telefóne kompromitujúce správy."
       },
       {
-        "headline": "Národný bezpečnostný úrad hodnotí situáciu v kyberbezpečnosti",
+        "headline": "Benjamin Netanjahu odmieta opustiť oficiálnu premiérsku rezidenciu",
         "links": [
           [
             "Aktuality",
-            "https://www.aktuality.sk/clanok/BsVzfAv/narodny-bezpecnostny-urad-situacia-v-kybernetickej-bezpecnosti-na-slovensku-si-vyzaduje-pozornost-no-nie-je-kriticka/"
-          ],
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2107311-kyberneticka-bezpecnost-slovenska-pod-drobnohladom-nbu-zhodnotil-aktualnu-situaciu?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.aktuality.sk/clanok/uLc12ge/benjamin-netanjahu-odmieta-opustit-oficialnu-rezidenciu-premiera-novy-sef-vlady-gadi-eizenkot-byva-v-hoteli/"
           ]
         ],
-        "perex": "Národný bezpečnostný úrad uviedol, že aktuálna situácia v kybernetickej bezpečnosti na Slovensku si vyžaduje zvýšenú pozornosť. Súčasne však konštatoval, že nie je kritická."
-      },
-      {
-        "headline": "Vlakvedúci expresu Tatran utrpel vážne zranenie",
-        "links": [
-          [
-            "TN Live",
-            "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNl9fSEhzWmpwRVVNRG9JemcxMU5hRGczUl84czV4a2ZROUhUSVlKR2RMeE5IVG9rRjlDNW41elpWbDlDczVNOXlSZVZBNll2blhyMFJCQkdjTkZzVFRhUmxjVUYxQk13RkR3UmI0RV8wbXdpQm93RHlqbThVVjFzdlMxdTNIZEFYOEl3SFRDQVhSUWY0V3pxR2FnU3RSeWFLYWpPQmN4R0JqYVk1RUVWMm5DemI3bEN0THhCcUxfVnQ3eEswX0Flclh4TVd1Y294ZXc?oc=5"
-          ],
-          [
-            "Noviny.sk",
-            "https://www.noviny.sk/krimi/1307001-napadnutie-vlakveduceho-ex-628-tatran-meskanie-vlaku"
-          ]
-        ],
-        "perex": "Vo vlaku z Košíc do Bratislavy napadol cestujúci vlakvedúceho sklenenou fľašou do hlavy. Zranený pracovník konštatoval v nemocnici a útočník z miesta ušiel."
-      },
-      {
-        "headline": "Robert Fico chce spojiť krajiny V4 v boji za lacnejšie energie",
-        "links": [
-          [
-            "Pravda",
-            "https://www.pravda.sk/spravy/domace/clanok/2107293-fico-chce-spojit-v4-v-boji-za-lacnejsie-energie-v-hre-su-aj-rokovania-s-merzom-a-meloniovou?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ],
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/premier-slovenske-predsednictvo-v4-b/1018916-clanok.html"
-          ]
-        ],
-        "perex": "Predseda vlády SR deklaroval, že sa Slovensko počas predsedníctva V4 zameria na spájacie témy. Trvalou prioritou zostáva konkurencieschopnosť únie a ceny energií."
+        "perex": "Bývalý izraelský premiér Benjamin Netanjahu sa odmieta vysťahovať z oficiálneho sídla predsedu vlády. Nový premiér Gadi Eizenkot je preto nútený bývať v dočasnom hotelovom ubytovaní."
       }
     ],
-    "ts": 1798626962.3657956
+    "ts": 1798629094.8259854
   },
   "meta": {
-    "last_collection_ts": 1798628151.4202914,
+    "last_collection_ts": 1798629062.0872188,
     "last_feed_error_ts": 1798621874.7171545,
     "last_llm_error_ts": 1798621931.5469384,
-    "last_run_ts": 1798628151.980983,
-    "last_synthesis_ts": 1798626962.3657694
+    "last_run_ts": 1798629062.7993424,
+    "last_synthesis_ts": 1798629094.8259807
   },
   "recent": [
-    {
-      "l": "https://www.sme.sk/svet/c/rok-2027-moze-byt-pre-europu-osudovy-experti-vybrali-vitaza-roka-aj-udalost-ktora-otriasla-svetom?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "V roku 2027 môže prasknúť AI bublina a voľby môžu zásadne zmeniť Európsku úniu.",
-      "pub": 1798542107,
-      "s": "SME",
-      "t": "Rok 2027 môže byť pre Európu osudový. Experti vybrali víťaza roka aj udalosť, ktorá otriasla svetom",
-      "ts": 1798542669.5989616,
-      "u": "5b6137a1e57f30d4e7fe"
-    },
-    {
-      "l": "https://www.sme.sk/closer/c/knihy-do-150-stran-tipy-na-citanie-co-citat-2026?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Krátke knihy so silným príbehom.",
-      "pub": 1798542000,
-      "s": "SME",
-      "t": "10 výborných kníh s dĺžkou do 150 strán, ktoré stíhaš prečítať za jedno poobedie",
-      "ts": 1798542669.5989647,
-      "u": "68a004b1c20a1c5e3dee"
-    },
-    {
-      "l": "https://dennikn.sk/6468087/ficova-vlada-proti-zvysku-eu-preco-slovensko-ako-jedine-nepodporilo-stanovisko-o-americkom-utoku-na-kubu/",
-      "p": "Stanovisko EÚ nie je príliš kritické a explicitne nemenuje Trumpa. Expert Martin Vokálek si však myslí, že postoj Ficovej vlády je zvláštny. Slovensko síce kritizuje porušenie medzinárodného práva, ale zároveň podľa analytika oslabuje hlas, ktorý sa ho zastáva.",
-      "pub": 1798541849,
-      "s": "Denník N",
-      "t": "Ficova vláda proti zvyšku EÚ: prečo Slovensko ako jediné nepodporilo stanovisko o americkom útoku na Kubu",
-      "ts": 1798542669.5989666,
-      "u": "3a1e53f9b5198e3ed16b"
-    },
-    {
-      "l": "https://www.pravda.sk/spravy/svet/clanok/2106609-tragedia-v-spanielskych-horach-otec-zahynul-pri-pade-jeho-telo-vsak-synovi-zachranilo-zivot?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "p": "Rodinná túra v španielskych horách sa skončila tragicky. Otec so svojím 18-ročným synom sa počas výstupu na vysokohorský vrchol zrútili na nebezpečnom úseku. Kým 53-ročný muž pád neprežil, jeho syn zostal visieť nad priepasťou. V kritickej situácii mu napokon zachránila život okolnosť, ktorú by čaka",
-      "pub": 1798541987,
-      "s": "Pravda",
-      "t": "Tragédia v španielskych horách: Otec zahynul pri páde, jeho telo však synovi zachránilo život",
-      "ts": 1798542669.5989685,
-      "u": "cb49138d2b7ed6d31bed"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/vop-rok-2026-priniesol-pozitivne-zmeny/1018672-clanok.html",
-      "p": "Dobrovodský zdôraznil potrebu odstraňovania príčin porušovania základných práv a slobôd.",
-      "pub": 1798541460,
-      "s": "Teraz.sk",
-      "t": "Ombudsman: Rok 2026 priniesol pozitívne zmeny v ochrane práv ľudí v SR",
-      "ts": 1798542669.59897,
-      "u": "c6feaddf2ab921e7eb02"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzcwT3lpRzNZOHJsdVdmcWI3RThyR1ZHNWU4SzhocEZpSjlwbEE5d2NWbEJnd1JWQ3M1Zk5DWjAyeURGYWdPSXlTd21uR2VxMHAwQ3lqamVVblFTUkhaQWc0Tlg2U3F5ZHAzODR1MFYyUng3ZlVDR3NoN2ItWjFaclgzb2EwdGdEZ3E0OHdoS2gwc2VKNXNCWEFzZ2liZDlVb1d6X21aMzVIdzRXYXhfZEhCUUJjbEJ1UzJB?oc=5",
-      "p": "Outlet pri Slovensku zaplnili davy, polícia musela uzatvárať príjazdové cesty tnlive.sk",
-      "pub": 1798542240,
-      "s": "TN Live",
-      "t": "Outlet pri Slovensku zaplnili davy, polícia musela uzatvárať príjazdové cesty",
-      "ts": 1798542669.5989711,
-      "u": "20c56831984a8040a9c1"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1306702-papez-lev-xiv-vatikan-steniatko-pes-max-cau-cau",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "FOTO: Pápež Lev XIV. dostal dar, aký vo Vatikáne často nevídame. Zoznámte sa s Maxom",
-      "ts": 1798542669.5989723,
-      "u": "7e764575d87d9cd89dda"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1306602-usa-vojenska-zakladna-polsko-donald-trump-davos",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Americká armáda má veľké plány v Európe. Posledné slovo bude mať Trump",
-      "ts": 1798542669.5989738,
-      "u": "3449a05e13e9c3434b6c"
-    },
     {
       "l": "https://www.sme.sk/svet/c/usa-sa-podla-kalibafa-utokom-na-kubu-snazia-maskovat-svoju-porazku-vo-vojne-proti-iranu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Iránske ministerstvo zahraničných vecí odsúdilo americký útok.",
@@ -4647,6 +4577,87 @@
       "t": "Rusko útočilo na Ukrajinu pred začiatkom prímeria. Bez elektriny zostali státisíce domácností",
       "ts": 1798628151.9805746,
       "u": "3166d73988ab16183f79"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/v-spanielsku-zadrzali-podozriveho-z-kyberutoku-spachaneho-s-vyuzitim-ai?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Útok na portál DGT a jeho aplikáciu narušil registráciu vozidiel, prevody vlastníctva a ďalšie úkony.",
+      "pub": 1798628681,
+      "s": "SME",
+      "t": "V Španielsku zadržali podozrivého z kyberútoku spáchaného s využitím AI",
+      "ts": 1798629062.7989414,
+      "u": "f1459d74d92b85703c2c"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUR2ZjB6eGIxbmgza2xfSy1DRnZfTDZBanh3LTcteFlvSmctVDRNZDlRNzdvMUxpV3czRVJ5eVJpdW4xemdZMFpxWk1lVXA0MktBV1JYcjB6Z2l3NjVQdFlHNWljczMyOWdGNVBxQVh3elBvZG5ZWW1Ta0lJcWM3SkY2QmdsY0U?oc=5",
+      "p": "Sídlo SPÖ vo Viedni sa stalo cieľom podpaľačského útoku SME.sk",
+      "pub": 1798627994,
+      "s": "SME (GNews)",
+      "t": "Sídlo SPÖ vo Viedni sa stalo cieľom podpaľačského útoku",
+      "ts": 1798629062.798945,
+      "u": "b93a7b92689346d7acd4"
+    },
+    {
+      "l": "https://www.aktuality.sk/clanok/2l1S8NW/gasparko-v-kremelskych-kulisach-experti-vysvetluju-preco-je-robert-fico-pre-putina-dolezity/",
+      "p": "Za Ficovými opakovanými návštevami Moskvy sú podľa českých expertov aj jeho domáce politické záujmy. Putin ich zase môže využívať na vytváranie dojmu, že Rusko nie je v izolácii.",
+      "pub": 1798628400,
+      "s": "Aktuality",
+      "t": "„Gašparko v kremeľských kulisách.“ Experti vysvetľujú, prečo je Robert Fico pre Putina dôležitý",
+      "ts": 1798629062.798947,
+      "u": "d56ce8732a7df64d399c"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/j-bitala-k-poziaru-komina-dochadza/1018939-clanok.html",
+      "p": "Bitala v prípade požiaru komína odporúča okamžite prestať prikladať palivo do vykurovacieho zariadenia.",
+      "pub": 1798628460,
+      "s": "Teraz.sk",
+      "t": "J. Bitala: K požiaru komína dochádza vznietením sadzí a dechtu",
+      "ts": 1798629062.798948,
+      "u": "b50247a6ae73eb54e99d"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaGdERHRqcjFIN09ITk1XUkpjOEhRZ2dIeHJFVjlvdHhxQVVyaU5MX09OSThLV016YmVuRlh3cGtBb2dLSG5maFVMRjlGMm9uZ0hLc1BqZXBjdXd0Y3hRM1NvN0xvQmFsTmpLTFUweUxOWWtvcUk0YXlNMXh3SDlpUFJ0dkxuTXFRZ2ZsbllLZmo0cHBIaks2d3dvaTQ1eXBpZDNJcXZTbjZtamN0YXdvdHNObU9kc2R5S2lPX2h0c1BRMGJhTGd5QUNiU3ZGR0ZyTEFFdUhtU1NUWkJiRkZJc0VRdTdBQzlJcTdr?oc=5",
+      "p": "Porovnali sme najobľúbenejšie mená Slovákov od roku 1980. Niekdajšie kráľovné, Janu či Katarínu, už v top 50 nenájdete tnlive.sk",
+      "pub": 1798547280,
+      "s": "TN Live",
+      "t": "Porovnali sme najobľúbenejšie mená Slovákov od roku 1980. Niekdajšie kráľovné, Janu či Katarínu, už v top 50 nenájdete",
+      "ts": 1798629062.7989497,
+      "u": "da12d9249b0ff1aec833"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUWxJZS1VNG9mRE1xY0htWHRqMVlMcWRhT185ODRXcnVaMGhGVHFWZDBjLV82bFVoNFBrNUNLX3VwTndBYzJIeDY4d01oRGtPWUxscG9JNFBOYzJvOHlJRU81SlloMUlvTUgwQ1VxVGVjNUwzc1dncUFlUFJsMWY5TXE3T0VnX2FwR3EtSGxNVVVGSXJUelUweGZ6NzMycmlxWExuZ1c4eFJFRG51N3lxMVVaWktVT0poaHBSanFvTmxGQjBoUXlQLVFLcXhEQWl0aFlDcE5tQWVOWmc?oc=5",
+      "p": "Bývate v Bratislave? Policajti zostavili rebríček najproblémovejších ulíc. Možno je medzi nimi aj tá vaša tnlive.sk",
+      "pub": 1798627500,
+      "s": "TN Live",
+      "t": "Bývate v Bratislave? Policajti zostavili rebríček najproblémovejších ulíc. Možno je medzi nimi aj tá vaša",
+      "ts": 1798629062.798951,
+      "u": "bdf7613fca8b9d5a1459"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxzNHNqM1ZsSTl6UFVvSDc5ZEhxSlFKYk9oTFJ0YUtQYUFTbXNQTGZnMFhOQzBGbGRPNElpenBGQmhoREJTUEU4bDRwMWNINV9wd1FqZTVrUmd0cExkNzNxU01mMzdVcFVrYlNlOXJONUN3YktlREVhbFNvZm1MdTNGRHlfQmJDQkRxdlFyRENyOFNlMkJSTVBZdWo5U285?oc=5",
+      "p": "Po ruskom útoku zostalo v ukrajinskej bani uväznených 223 baníkov tnlive.sk",
+      "pub": 1798613439,
+      "s": "TN Live",
+      "t": "Po ruskom útoku zostalo v ukrajinskej bani uväznených 223 baníkov",
+      "ts": 1798629062.7989519,
+      "u": "269f3bf8f319d256a4c0"
+    },
+    {
+      "l": "https://www.noviny.sk/slovensko/1304319-silvester-ohnostroj-pyrotechnika-ako-ochranit-domace-zvierata-rady-veterinarov",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Silvester môže byť pre zvieratá nočnou morou: Veterinári radia, ako ich ochrániť",
+      "ts": 1798629062.7989533,
+      "u": "2e733dbf93bb43c7b7db"
+    },
+    {
+      "l": "https://www.noviny.sk/zahranicie/1307041-miliony-ludi-presvedcili-starostu-aby-si-nechal-maciatko-urobil-z-neho-tajomnika",
+      "p": "",
+      "pub": null,
+      "s": "Noviny.sk",
+      "t": "Milióny ľudí presvedčili starostu, aby si nechal mačiatko. Urobil z neho tajomníka",
+      "ts": 1798629062.7989545,
+      "u": "be3f90bd49c9723df732"
     }
   ],
   "recent_alerts": [
@@ -6548,6 +6559,27 @@
       },
       "title": "Sídlo SPÖ vo Viedni sa stalo cieľom podpaľačského útoku",
       "ts": 1798628159.9326966
+    },
+    {
+      "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxzNHNqM1ZsSTl6UFVvSDc5ZEhxSlFKYk9oTFJ0YUtQYUFTbXNQTGZnMFhOQzBGbGRPNElpenBGQmhoREJTUEU4bDRwMWNINV9wd1FqZTVrUmd0cExkNzNxU01mMzdVcFVrYlNlOXJONUN3YktlREVhbFNvZm1MdTNGRHlfQmJDQkRxdlFyRENyOFNlMkJSTVBZdWo5U285?oc=5"
+      ],
+      "model": "gemini/gemini-3.1-flash-lite",
+      "reason": "Ide o akútnu humanitárnu krízu a nebezpečenstvo ohrozenia života veľkého počtu ľudí v dôsledku vojenského konfliktu v susednej krajine.",
+      "signals": {
+        "direct_slovak_relevance": false,
+        "event_type": "accident",
+        "geography": "europe",
+        "hazardous_materials": false,
+        "mass_casualty": true,
+        "ongoing_danger": true,
+        "public_impact": true,
+        "public_transport": false,
+        "strategic_infrastructure": true,
+        "terrorism": false
+      },
+      "title": "Po ruskom útoku zostalo v ukrajinskej bani uväznených 223 baníkov",
+      "ts": 1798629082.066745
     }
   ],
   "seen": {
@@ -7757,6 +7789,7 @@
     "269bf6b656bcc267569d": 1797580551.6018562,
     "269c3e617479d03697aa": 1798318554.7200692,
     "269e4b992dff090741f5": 1797965759.025812,
+    "269f3bf8f319d256a4c0": 1798629062.7989514,
     "269fb5219c5ec54ea0a6": 1797516659.2477875,
     "26b0e980fe9576831866": 1797489349.3280954,
     "26b5a7f50451d0119852": 1798536955.972062,
@@ -7945,7 +7978,6 @@
     "2c84ee90fe31568cc09d": 1798444554.1672676,
     "2c9023eaeb11885ce4fc": 1797654957.606876,
     "2c98d5b69fdc61d108f9": 1798179065.458158,
-    "2ca68dbd73eb515e25b7": 1797419455.3926165,
     "2ca73e2860f6147f6704": 1797829864.2914891,
     "2ca908840a1c04425d7a": 1798558557.65095,
     "2caa296ac20503117d09": 1798127755.5428286,
@@ -7997,6 +8029,7 @@
     "2e5fa90f09a3266b8e0c": 1797942952.2214727,
     "2e654366b4cee8dd93fd": 1797946569.6948059,
     "2e6804b9ca58be7990ec": 1797934263.7843273,
+    "2e733dbf93bb43c7b7db": 1798629062.7989523,
     "2e7a2db1d59009547ab9": 1797864953.3326302,
     "2e7d1b58bc146f4e8748": 1797674164.699591,
     "2e88c073480f33174ecf": 1798391465.9799364,
@@ -8174,6 +8207,7 @@
     "345b9c91afd2b9a2b2d8": 1797526556.3613276,
     "345f060463bb82878524": 1798016149.7763286,
     "345f83547207e1ca5217": 1797482151.54347,
+    "346970b701fe29fa6cf9": 1798629062.7989593,
     "3477069c44e86d7b6a03": 1797598555.3056114,
     "347a9c9cb8a4be69cb3f": 1798448154.474626,
     "347fdb888597b2f09350": 1798346157.282094,
@@ -8283,7 +8317,6 @@
     "37c7c95648f19cf13968": 1797860152.248291,
     "37cfb2980da7e011a226": 1798547770.307564,
     "37d5ad776a997aa1bf54": 1798281348.8440752,
-    "37d63f24449020baae0c": 1797419455.3926148,
     "37de12ecac1819c496b8": 1797537347.7142806,
     "37df068abc5eca7d6773": 1797951354.9135578,
     "37e610b15f369384f87f": 1798048578.0692556,
@@ -8417,7 +8450,6 @@
     "3be89e025e26e0fbb6eb": 1797934263.7843292,
     "3bea3acbc141136478cf": 1798457751.2329834,
     "3bed9e2192e9c80f0096": 1798011353.500134,
-    "3bf96f4602cb35d79004": 1797419455.3926175,
     "3c0694ee4f4e53a0fc37": 1798014957.9787345,
     "3c0f807dd59c11f7ed4a": 1798013465.6680582,
     "3c11d9bdd21f51ea12d0": 1798394172.2246141,
@@ -9157,7 +9189,6 @@
     "52eec2363510b4caff4d": 1798530956.1993816,
     "52f02a4aee17d5539728": 1797666949.9095705,
     "5310fb3e95d51927bb21": 1797741355.6390934,
-    "531f3c28f3fa28220434": 1797419455.3926127,
     "53250e9bd0575754a284": 1798012549.7861137,
     "533486c2dfc6bf929df1": 1797769261.073063,
     "533711ceaac7700094b6": 1797860152.2483184,
@@ -11992,6 +12023,7 @@
     "abdc8baf385a23549900": 1798355506.0744326,
     "abe3f3c57281b78a42e4": 1798276264.5028234,
     "abe465b4ec852f52e5f1": 1798266948.8498416,
+    "abeb77c48388a70f337c": 1798629062.7989554,
     "ac02b44ee62d7d7e933f": 1797741355.6391375,
     "ac05a3d9aa47c28ce652": 1798452666.3845623,
     "ac0b8cee6e3e47b75aec": 1797944161.923736,
@@ -12279,6 +12311,7 @@
     "b4f2c88339c23982b21c": 1797889445.9632025,
     "b4fd6986845de2b3a6c2": 1797593765.9690216,
     "b5023574144c71bdb9d9": 1797598555.305598,
+    "b50247a6ae73eb54e99d": 1798629062.7989476,
     "b513f601c65df1ace5ca": 1797837059.6665823,
     "b525881e108cc2d5030d": 1797924955.0595324,
     "b5329bb6bbc2337084bb": 1797941484.990411,
@@ -12317,7 +12350,6 @@
     "b63baf9016d76407b6dd": 1798540555.2676587,
     "b63e327f258c947ce752": 1797693654.9271326,
     "b65e83b7d6c13495d0a2": 1797946569.6947858,
-    "b66280c25e05d4051817": 1797419455.3926063,
     "b665db2525c45e35f495": 1798366260.916199,
     "b66b48c239863a5c2659": 1797882948.0566192,
     "b6780e331dcfa992b76e": 1798120554.2165349,
@@ -12398,6 +12430,7 @@
     "b921eb9ec7e1883293ab": 1798626955.5432458,
     "b929e919f9906a60ab4b": 1797868548.5715804,
     "b92c5ba0d3d0e416c64c": 1797757857.4310586,
+    "b93a7b92689346d7acd4": 1798629062.798943,
     "b95cbd54b5ecea998b0a": 1797862264.930175,
     "b96001cc7bfc5cbfb196": 1797967268.3277543,
     "b96624d15f02691808db": 1797528070.847574,
@@ -12422,7 +12455,6 @@
     "b9dd2e46ee2ee6a41bda": 1798526151.5988045,
     "b9de1381a9ba5c91a581": 1797606658.9970882,
     "b9e1b7f6012fa8aa37f7": 1797688554.3031526,
-    "b9ebc8c333e82730ac29": 1797419455.392623,
     "b9ee36b5f633e45760f7": 1797850555.8216708,
     "b9fff17430c763f281c5": 1798359065.3058176,
     "ba04c7c9c0357fed274f": 1798402856.6910584,
@@ -12546,6 +12578,7 @@
     "bde36d1fd7e25d41927f": 1798538151.5544665,
     "bde4919d52a670b972ca": 1798548953.6871073,
     "bdf5f0807724e0ac16dd": 1798438267.649367,
+    "bdf7613fca8b9d5a1459": 1798629062.7989502,
     "bdf82faa88d5afd53bce": 1797918972.1650043,
     "be0125e3b3def2f66faa": 1797432944.352064,
     "be015f11692c6c87c7d7": 1798002662.3481712,
@@ -12555,6 +12588,7 @@
     "be24bc6c23e152cc0d88": 1797886549.508783,
     "be2c1905006789d94b7c": 1797597370.3117645,
     "be323c31da7e27773d2b": 1797663343.504495,
+    "be3f90bd49c9723df732": 1798629062.798954,
     "be414ae8fe431d392722": 1797459657.3726296,
     "be462477f4b6b6cfcbe8": 1797438945.2207003,
     "be4925b209bf1538b76f": 1798451752.4704912,
@@ -13327,6 +13361,7 @@
     "d56342c321bb1fd274d0": 1798212957.0178292,
     "d56947492fae47d04634": 1798618260.2296884,
     "d569cd19bef34d9cee79": 1798385759.8487213,
+    "d56ce8732a7df64d399c": 1798629062.7989461,
     "d5778296dc4e74f7b88d": 1797942952.2214906,
     "d578fb5f9822526e6fcb": 1798030558.1007986,
     "d57b76473fa25e6dc86e": 1798487758.4760547,
@@ -13469,6 +13504,7 @@
     "da021d76a0bd4307eb2d": 1798132859.4903731,
     "da0c6c3d928d05f7f8b6": 1797447348.252072,
     "da100c2a03011a17572f": 1797587749.7408721,
+    "da12d9249b0ff1aec833": 1798629062.7989485,
     "da15a8cdad2de8773755": 1798014957.9787223,
     "da166165306e80e4e9e8": 1798205749.9410696,
     "da1dad90e5ed1383b453": 1798628151.9805696,
@@ -14213,6 +14249,7 @@
     "f13d1839eae38179cb66": 1798290657.7316656,
     "f13d31777d30c09888ee": 1797692164.2159672,
     "f13f7c5f9141f1810fb5": 1797765058.4001863,
+    "f1459d74d92b85703c2c": 1798629062.798938,
     "f152fcc31b0451ed8d84": 1798559757.7258599,
     "f153b1dff68e1772fd26": 1797864953.3326182,
     "f15eb8710997d7be8f8e": 1797872157.0199142,
@@ -14511,7 +14548,6 @@
     "fa11e508a320f7e55783": 1797522948.9508328,
     "fa132cc2ba1205c681fd": 1797594952.9475632,
     "fa1f58225eb90303f7e2": 1798450560.1119156,
-    "fa2707320fe9a8b49d82": 1797419455.3926196,
     "fa32b1abe2476f4d4cbf": 1797780055.3534358,
     "fa42d248366e03ead81d": 1798312875.6175435,
     "fa55e665987d91c7f1b7": 1797620153.6188502,
@@ -14692,55 +14728,55 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798628151.9805276
+      "ts": 1798629062.7989123
     }
   },
   "sport_recent": [
@@ -16399,6 +16435,22 @@
       "t": "Kráľovná slalomu si prišla po svoje. Vlhová v Gosau opäť doplatila na druhé kolo",
       "ts": 1798628151.980581,
       "u": "7595276f9e0272941fc6"
+    },
+    {
+      "l": "https://sport.aktuality.sk/mma/clanok/muradov-sa-zapisal-do-historie-oktagonu-jotko-ho-poslal-k-zemi-no-mach-nasledne-ukazal-svoje-kvality-2026122923363352101",
+      "p": "Hlavný zápas jubilejného turnaja OKTAGON 100 priniesol zjednocovací súboj o titul strednej váhy. Dočasný šampión Makhmud Muradov nastúpil proti poľskému bojovníkovi Krzysztofovi Jotkovi , ktorý pred týmto duelom mimo organizácie UFC ešte nikdy neprehral pred limitom. Muradov vstupoval do zápasu ako ",
+      "s": "Šport.sk",
+      "t": "VIDEO Muradov sa zapísal do histórie OKTAGONu! Jotko ho poslal k zemi, no Mach následne ukázal svoje kvality",
+      "ts": 1798629062.7989583,
+      "u": "abeb77c48388a70f337c"
+    },
+    {
+      "l": "https://sport.aktuality.sk/sport-extra/clanok/darja-vidmanova-antidoping-kontroly-tenis-2026123010475907384",
+      "p": "Tenisový rok 2026 priniesol mnoho skvelých momentov, ale aj niekoľko ostro sledovaných prípadov týkajúcich sa antidopingových kontrol, a to tak na okruhu ATP, ako aj WTA – napríklad prípady Markéty Vondroušovej či Arthura Rinderknecha.",
+      "s": "Šport.sk",
+      "t": "Komisár ich sleduje aj v sprche. Česká tenistka odhalila drsnú realitu antidopingových kontrol",
+      "ts": 1798629062.7989604,
+      "u": "346970b701fe29fa6cf9"
     }
   ],
   "sport_source_status": {
@@ -16406,25 +16458,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798628151.9805458
+      "ts": 1798629062.7989302
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798628151.980549
+      "ts": 1798629062.7989328
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798628151.9805517
+      "ts": 1798629062.7989357
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798628151.9805508
+      "ts": 1798629062.7989342
     }
   }
 }
