@@ -1,26 +1,6 @@
 {
   "digest_topic_history": [
     {
-      "headline": "V Tatrách spadla ďalšia lavína, záchranári pomáhali poľským horolezcom",
-      "ts": 1798720560.6491585
-    },
-    {
-      "headline": "Východnú Jávu zasiahlo silné zemetrasenie s magnitúdou 6,0",
-      "ts": 1798720560.6491585
-    },
-    {
-      "headline": "Slovenskí hokejisti postúpili do štvrťfinále majstrovstiev sveta do 20 rokov",
-      "ts": 1798720560.6491585
-    },
-    {
-      "headline": "V Hormuzskom prielive narazili tankery na námorné míny",
-      "ts": 1798720560.6491585
-    },
-    {
-      "headline": "Železnice čelia sérii incidentov a útokov na personál",
-      "ts": 1798720560.6491585
-    },
-    {
       "headline": "Orlen obnovil prevádzku čerpacích staníc",
       "ts": 1798722671.6753256
     },
@@ -135,210 +115,106 @@
     {
       "headline": "Svet víta rok 2027, ako prvý vstúpilo doň Kiribati",
       "ts": 1798733476.110112
+    },
+    {
+      "headline": "Lavína v indickom Kašmíre si vyžiadala desiatky obetí",
+      "ts": 1798734966.2383568
+    },
+    {
+      "headline": "Vražda dievčatka v Maďarsku vyvolala vlnu reakcií",
+      "ts": 1798734966.2383568
+    },
+    {
+      "headline": "Guterres končí na čele OSN, organizáciu dočasne povedie Pollardová",
+      "ts": 1798734966.2383568
+    },
+    {
+      "headline": "Turecko presunulo ruské systémy S-400 a žiada zrušenie sankcií",
+      "ts": 1798734966.2383568
+    },
+    {
+      "headline": "Tragická nehoda autobusu v Ekvádore si vyžiadala 23 obetí",
+      "ts": 1798734966.2383568
+    },
+    {
+      "headline": "Nový zákon mení pravidlá pre krátkodobé prenájmy",
+      "ts": 1798734966.2383568
     }
   ],
   "last_digest": {
-    "model": "gemini/gemini-3.5-flash-lite",
+    "model": "gemini/gemini-3.1-flash-lite",
     "topics": [
       {
-        "headline": "Trump podpísal zákon o zákase predaja čínskych áut v USA",
+        "headline": "Lavína v indickom Kašmíre si vyžiadala desiatky obetí",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/UatE6xA/po-lavine-v-kasmiri-nasli-28-tiel-obeti-moze-byt-aj-viac-nez-60/"
+          ]
+        ],
+        "perex": "Záchranári v indickej časti Kašmíru objavili po ničivej lavíne najmenej 28 tiel. Počet obetí sa však podľa miestnych úradov môže vyšplhať až na šesťdesiat, keďže silné sneženie odrezalo zasiahnutú dedinu od sveta."
+      },
+      {
+        "headline": "Vražda dievčatka v Maďarsku vyvolala vlnu reakcií",
         "links": [
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2108017-cina-zuri-trump-podpisal-zakon-ktory-v-krajine-na-15-rokov-zakazuje-predaj-cinskych-aut?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/index/c/trump-podpisal-zakon-o-zakaze-predaja-cinskych-aut-v-usa-peking-protestuje?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
+            "https://www.pravda.sk/spravy/domace/clanok/2108079-vrazda-romskeho-dievcatka-v-madarsku-je-podla-pollaka-obrovskou-vystrahou-pre-slovensko-poukazal-na-kontrast-medzi-magyarom-a-ficom?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Spojené štáty zakazujú predaj čínskych áut aspoň do roku 2042 s možnosťou ďalšieho predlžovania. Čínske ministerstvo zahraničných vecí označilo tento krok za protekcionistický."
+        "perex": "Zastrelenie deväťročného rómskeho dievčatka v Maďarsku, ku ktorému došlo krátko pred koncom roka, šokovalo verejnosť. Slovenskí politici v tejto súvislosti varujú pred rastúcim napätím a zdôrazňujú potrebu dôkladného vyšetrenia rasového motívu."
       },
       {
-        "headline": "Rusko a Ukrajina si vymenili po 350 vojnových zajatcov",
+        "headline": "Guterres končí na čele OSN, organizáciu dočasne povedie Pollardová",
         "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/kKOpjki/rusko-a-ukrajina-si-vymenili-po-350-vojnovych-zajatcov/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/rusko-a-ukrajina-si-vymenili-po-350-vojnovych-zajatcov-vo-vojne-plati-primerie?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Informáciu o výmene po 350 zajatcoch oznámilo ruské ministerstvo obrany. Ruský rezort obrany súčasne obvinil Ukrajinu z porušenia novoročného prímeria."
-      },
-      {
-        "headline": "Pri útoku dronom na Charkov zahynulo dieťa",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/a46jra1/primerie-porusene-utokom-ruske-drony-dvakrat-zasiahli-druhe-najvacsie-mesto-ukrajiny/"
-          ],
-          [
-            "Noviny.sk",
-            "https://www.noviny.sk/zahranicie/1307670-ukrajina-rusko-porusenie-novorocneho-primeria-charkov-utok"
-          ]
-        ],
-        "perex": "Ruské drony zasiahli druhé najväčšie mesto Ukrajiny dvakrát počas novoročného prímeria. Pri náhlej detonácii zahynulo dieťa v aute a jeho rodina utrpela zranenia."
-      },
-      {
-        "headline": "Donald Trump formálne informoval Kongres o útokoch na Kubu",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/trump-formalne-informoval-kongres-o-utokoch-na-kubu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/W4TOgBz/donald-trump-informoval-kongres-o-utokoch-na-kubu/"
-          ]
-        ],
-        "perex": "Prezident USA tvrdil, že útoky na kubánsku lodenicu v Havane boli nevyhnutné. List do Senátu má legitimizovať letecké údery."
-      },
-      {
-        "headline": "Úrad vlády reaguje na správy o kybernetickom útoku",
-        "links": [
-          [
-            "Aktuality",
-            "https://www.aktuality.sk/clanok/plS3t3S/kyberneticky-utok-na-urad-vlady-stat-uistuje-obcanov-ze-zakladne-sluzby-funguju-bez-obmedzeni/"
-          ],
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/urad-vlady-poprel-zavazne-skody-po-kybernetickom-utoku-na-svoje-informacne-systemy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ]
-        ],
-        "perex": "Úrad vlády SR odmieta šírenie nepravdivých informácií a uvádza, že k úniku dát nedošlo. Systémy boli vypli preventívne a základné služby fungujú bez obmedzení."
-      },
-      {
-        "headline": "Zásahové tímy eliminovali v tomto roku 93 medveďov",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/domov/c/zasahove-timy-eliminovali-v-tomto-roku-93-medvedov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
-          [
-            "Teraz.sk",
-            "https://www.teraz.sk/slovensko/zasahove-timy-eliminovali-93-medvedo/1019283-clanok.html"
-          ]
-        ],
-        "perex": "Štátna ochrana prírody eviduje v tomto roku celkovo 13 útokov medveďa hnedého, pri ktorých došlo k zraneniu človeka. Najviac jedincov bolo eliminovaných v Liptovskom Mikuláši, Martine a Banskej Bystrici."
-      },
-      {
-        "headline": "Svet víta rok 2027, ako prvý vstúpilo doň Kiribati",
-        "links": [
-          [
-            "SME",
-            "https://www.sme.sk/svet/c/novy-rok-2027-svet-oslavy?utm_source=rss&utm_medium=feed&utm_campaign=www-rss"
-          ],
           [
             "Pravda",
-            "https://www.pravda.sk/spravy/svet/clanok/2107997-svet-oslavuje-novy-rok-2027-ako-prvy-do-neho-vstupil-tichomorsky-ostrov-kiribati?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
+            "https://www.pravda.sk/spravy/svet/clanok/2108185-guterres-po-desiatich-rokoch-odchadza-z-postu-generalneho-tajomnika-osn-budete-prekvapeni-kto-ho-nahradi?utm_source=pravda&utm_medium=rss&utm_campaign=rss"
           ]
         ],
-        "perex": "Ako prvé obývané miesto na Zemi oslávil príchod nového roka tichomorský atol Kiritimati. Ako posledná obývaná časť planéty oslávia nový rok polynézske ostrovné celky Americká Samoa a Niue."
+        "perex": "Generálny tajomník Organizácie Spojených národov António Guterres po desiatich rokoch opúšťa svoj post. Dočasné vedenie inštitúcie preberá guyanská diplomatka Catherine Pollardová, čo sa deje prvýkrát od roku 1961."
+      },
+      {
+        "headline": "Turecko presunulo ruské systémy S-400 a žiada zrušenie sankcií",
+        "links": [
+          [
+            "Aktuality",
+            "https://www.aktuality.sk/clanok/mdNj2yw/turecko-od-usa-ocakava-zrusenie-sankcii-po-presune-systemov-s-400-do-zahranicia/"
+          ]
+        ],
+        "perex": "Ankara po presune ruských protivzdušných systémov S-400 mimo svojho územia očakáva od Spojených štátov rýchle zrušenie sankcií. Turecko verí, že tento krok mu otvorí cestu k nákupu moderných amerických stíhačiek F-35."
+      },
+      {
+        "headline": "Tragická nehoda autobusu v Ekvádore si vyžiadala 23 obetí",
+        "links": [
+          [
+            "TN Live",
+            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd3MzOVRFR0xYdS0tWEp2T2E3bFZZcTFNU2h3YzZkTzc3R0lUeG1sZVZEcFE0amtGcWxWejlZMkF5ZGdnVF9JZ0J4UURrcWk4R25Hbm0zZVlEZzB6ZWtRaE1XQ0g2TEJWdHVSMlJyY3ZWZ2ZWLUhHcTlxUXhNZmRuLUI5YVkxNzZER2lFMFczOXdhYU9jOXVXOGYzelZtYk1RTHV6MXE2enUyc0N4NjYycHVWb3lqZlJuZFRwNU85OUlleHF6bUV1MmNxZzFXcDM3UVJobVJn?oc=5"
+          ]
+        ],
+        "perex": "Pri havárii autobusu s turistami na zľadovatenej ceste v Ekvádore zahynulo najmenej 23 ľudí. Vozidlo sa po strate kontroly zrútilo zo svahu, pričom záchranári na mieste potvrdili vysoký počet obetí."
+      },
+      {
+        "headline": "Nový zákon mení pravidlá pre krátkodobé prenájmy",
+        "links": [
+          [
+            "TN Live",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnlaQkhEMnBrSWtOckxUXzZEYnB6R0lFanZiNkdxdVc4TTJKSjNSMmVGWjBJMS1tUHlWSWVORnRFQzJCcFJxaWw3UllxVllWWC0yRXVVMU90bUQ5cWNzTnF5NjhoSmpwWXdhMUtHcXlkcVIzOFNvdHRCTnNWN1pvWGhtT2h3RWd6MDE3MHpvREpNakowQlJHMXJucmZxQVBPVGw2QjJiTGxZZVk?oc=5"
+          ]
+        ],
+        "perex": "Na Slovensku nadobúdajú účinnosť nové legislatívne pravidlá upravujúce poskytovanie krátkodobého ubytovania. Zmeny majú za cieľ lepšie regulovať tento sektor a nastaviť jasnejšie podmienky pre prenajímateľov."
       }
     ],
-    "ts": 1798733476.1100998
+    "ts": 1798734966.2383451
   },
   "meta": {
-    "last_collection_ts": 1798733469.6853693,
+    "last_collection_ts": 1798734947.6511762,
     "last_feed_error_ts": 1798725402.2433958,
     "last_llm_error_ts": 1798729109.932828,
-    "last_run_ts": 1798733469.9726462,
-    "last_synthesis_ts": 1798733476.1100938
+    "last_run_ts": 1798734948.0280144,
+    "last_synthesis_ts": 1798734966.2383392
   },
   "recent": [
-    {
-      "l": "https://www.teraz.sk/slovensko/kdh-ziada-zvolat-bezpecnostnu-radu-s/1019036-clanok.html",
-      "p": "V poslednom období sa podľa Národného bezpečnostného úradu zvýšila miera kybernetických útokov.",
-      "pub": 1798647000,
-      "s": "Teraz.sk",
-      "t": "KDH žiada zvolať Bezpečnostnú radu SR pre kybernetické útoky",
-      "ts": 1798647680.7954786,
-      "u": "d00bc47d5f7460b31b88"
-    },
-    {
-      "l": "https://www.teraz.sk/slovensko/platforma-ubian-zaznamenala-unik-udajo/1019035-clanok.html",
-      "p": "Platforma tiež apeluje na opatrnosť pri neočakávaných správach.",
-      "pub": 1798646820,
-      "s": "Teraz.sk",
-      "t": "Platforma Ubian zaznamenala únik údajov, odporúča zmenu hesla",
-      "ts": 1798647680.7954817,
-      "u": "a73aec1dcefdb13b0f91"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mZUJsYmZNdGZDaGZTbjNEem15aEF4Ump6Smp2bWlCbzhVRzdkU1ViVlRJcE5FX0JPeDhJd1d2ZU81ZHBUdHJ5SDZaQktyaVp6WGlQSg?oc=5",
-      "p": "Cirkev varuje Zobraziť článok tnlive.sk",
-      "pub": 1798643281,
-      "s": "TN Live",
-      "t": "Cirkev varuje Zobraziť článok",
-      "ts": 1798647680.795483,
-      "u": "9b88dd262d5010e56c24"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEZ1VVlnaEVVX1JTWVN1UHU0SkQ4THlPcjdURllZanRrenF0S3RXWVY4WWo1Z0pka3VDVWwyUGdwNllKODNQTTN4NTFRb2JiYWtVNFpWQTRJTktOQW5LaEVjZFV6RWNKdzVKMTczSFNQX3JGaGpKQnc3UFpsUnNnQ1JHMFlnMURfOXcwRWszbnFwMnpkeW9BTWRtY1gzRFU?oc=5",
-      "p": "Arménsko vyšetruje údajný pokus ruských vojakov o únos v Jerevane tnlive.sk",
-      "pub": 1798637291,
-      "s": "TN Live",
-      "t": "Arménsko vyšetruje údajný pokus ruských vojakov o únos v Jerevane",
-      "ts": 1798647680.795485,
-      "u": "fa67b561c48f05c1cc8f"
-    },
-    {
-      "l": "https://www.noviny.sk/zahranicie/1307260-akovina-pluc-znecistenie-vzduchu-v-domacnosti-varenie-zdravotne-rizika",
-      "p": "",
-      "pub": null,
-      "s": "Noviny.sk",
-      "t": "Rakovina pľúc nehrozí len fajčiarom. Riziko môžu zvyšovať aj škodliviny v domácnosti",
-      "ts": 1798647680.7954867,
-      "u": "190f2ec9b116e6c077d6"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/bola-to-nehoda-alebo-test-nato-ruska-strela-sa-do-finska-dostala-udajne-pre-technicku-chybu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Niektorí experti sa prikláňajú k chybe, iní nevylučujú zámer testovať reakciu NATO.",
-      "pub": 1798648176,
-      "s": "SME",
-      "t": "Bola to nehoda alebo test NATO? Ruská strela sa do Fínska dostala údajne pre technickú chybu",
-      "ts": 1798648555.6326532,
-      "u": "2487d044f5dd6447c710"
-    },
-    {
-      "l": "https://www.sme.sk/svet/c/izrael-zautocil-na-zasielku-zbrani-hizballahu-pri-libanonskom-tripolise?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "p": "Terčom úderu bol podľa libanonských médií autobus so sýrskym evidenčným číslom.",
-      "pub": 1798647907,
-      "s": "SME",
-      "t": "Izrael zaútočil na zásielku zbraní Hizballáhu pri libanonskom Tripolise",
-      "ts": 1798648555.632656,
-      "u": "a321eeec6debab7d2a12"
-    },
-    {
-      "l": "https://www.aktuality.sk/clanok/okgbF7o/kauzy-pri-kavicke-v-rakusku-maju-2-000-eur-mesacne-slovenski-uradnici-to-minu-za-par-dni-kto-a-ako-strazi-statne-karty/",
-      "p": "Platobná karta v rukách politika alebo úradníka je dnes asi najdiskutovanejší kus plastu na Slovensku. Médiá preverujú takmer každú transakciu a verejnosť sa pýta, kto im to dovolil a kto to celé kontroluje? V Kauzách pri kávičke sme sa s Martinom Turčekom pozreli na to, kto za peniaze na kartách ru",
-      "pub": 1798648200,
-      "s": "Aktuality",
-      "t": "Kauzy pri kávičke: V Rakúsku majú 2 000 eur mesačne, slovenskí úradníci to minú za pár dní. Kto a ako stráži štátne karty?",
-      "ts": 1798648555.6326585,
-      "u": "851df737403c78a33423"
-    },
-    {
-      "l": "https://dennikn.sk/6470726/shooty-ocakavanie/",
-      "p": "",
-      "pub": 1798647604,
-      "s": "Denník N",
-      "t": "Shooty: Očakávanie",
-      "ts": 1798648555.63266,
-      "u": "e3891d7dc3bdf2f5c16d"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObEJhZmF2NjlOaW9FX3JLRXZERUEwMEFlRUNiUzVtMWl2SnBCcUJtMXRsaXBBakVlU0dYcm1mUVJhcTk4cXpuaTlGbmQtUG1QeW9rNW8tbWhra256eW43UkswTFFRWGFjMzZ3NGpYRXpETVY5em0yMHUtc2RYcElqZHZ5M3BQc1BDcW1xZloybENMUmZXTmxOWDdQQzBSY00xNFNZLXdmNlAySnp4X2l4VzdqZl8tWlhPOEdhTzdueDVMQ3pOUDFQaUNjQzJENXQzMUMtT2RMZ3o3MjBYdE9GN2o2dFc0NXJI?oc=5",
-      "p": "Čech policajtom oznámil, že jeho švagor servíruje v reštaurácii ľudské mäso. Sám tam pritom chodieval na obedy tnlive.sk",
-      "pub": 1798631340,
-      "s": "TN Live",
-      "t": "Čech policajtom oznámil, že jeho švagor servíruje v reštaurácii ľudské mäso. Sám tam pritom chodieval na obedy",
-      "ts": 1798648555.6326613,
-      "u": "6503402fd281f6b0d99b"
-    },
     {
       "l": "https://www.sme.sk/index/c/banky-celia-masivnym-utokom-klientom-ukradli-peniaze-nie-vzdy-ich-musi-banka-vratit?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "p": "Útočníci zneužívajú umelú inteligenciu.",
@@ -4523,6 +4399,51 @@
       "t": "Zásahové tímy eliminovali 93 medveďov, došlo k 13 útokom so zranením. Vieme, kedy útočili najčastejšie",
       "ts": 1798733469.9722486,
       "u": "5b35f337e87043e6e38f"
+    },
+    {
+      "l": "https://www.sme.sk/svet/c/na-letisku-v-tel-avive-postrelili-muza-po-prerazeni-vstupnej-brany?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Polícia spustila streľbu a muž utrpel ľahké poranenie nohy.",
+      "pub": 1798734207,
+      "s": "SME",
+      "t": "Na letisku v Tel Avive postrelili muža po prerazení vstupnej brány",
+      "ts": 1798734948.027667,
+      "u": "0d123f2c27d85ea54cf9"
+    },
+    {
+      "l": "https://www.sme.sk/index/c/system-najomneho-byvania-sa-otvara-podielovym-fondom-a-sirsiemu-okruhu-investorov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "p": "Agentúra štátom podporovaného nájomného bývania v uplynulom roku podpísala zmluvy s ďalšími troma investičnými partnermi.",
+      "pub": 1798733731,
+      "s": "SME",
+      "t": "Systém nájomného bývania sa otvára podielovým fondom a širšiemu okruhu investorov",
+      "ts": 1798734948.0276697,
+      "u": "617d8cf983bb560b1ca3"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWTlZcVVYN19Kam90dUJCNkdnZTY3ZVhIOUdvV09oWVJ3cXZFTmJETXBZQXZ2bld4aXZzbUJweDFKNXZMQzFDS0VqZDdpSmtoTTRoZGpJenJYRWZfQ0tCSVk1ZVZKTTY5V2JzWVB6QUZod1JOQk04VjA2NGhrVjBMUlI1WFZWLW9MUXBWbUticXltSThfbTRFVHFoTQ?oc=5",
+      "p": "Šimečka sa obáva, že s Matovičom nebude možné zostaviť stabilnú vládu SME.sk",
+      "pub": 1798711571,
+      "s": "SME (GNews)",
+      "t": "Šimečka sa obáva, že s Matovičom nebude možné zostaviť stabilnú vládu",
+      "ts": 1798734948.027671,
+      "u": "1411272c513398e331e0"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUFXRW0yWGF0dnZXNVBoblQ2NVN3U3h0T3VqTFFJQUZlTF9BNG14RFlUWEg4eWZFbmNSOWZfdXljUkNGQ2ZqSEkxc3BtRkUtMksyRVhTVGE4T1l4T2lxRTdTWlplbUNES19QeDcyOWFVQ21zcWlRSWJWQXRwVC1lQmk5SUFTcWFjWXBPTzlkSFpRWkZTRlRvRkJKM1BHN3JpVVlWWnZqOVU?oc=5",
+      "p": "Iránske médiá odvysielali fiktívne video, v ktorom sa Trump stal cieľom atentátu SME.sk",
+      "pub": 1798695909,
+      "s": "SME (GNews)",
+      "t": "Iránske médiá odvysielali fiktívne video, v ktorom sa Trump stal cieľom atentátu",
+      "ts": 1798734948.0276725,
+      "u": "b39ce236b754f3149b85"
+    },
+    {
+      "l": "https://www.teraz.sk/slovensko/enviro-wwf-slovensko-vyzyva-ludi-ab/1019288-clanok.html",
+      "p": "Nečakané svetelné záblesky a hlučné výbuchy plašia nielen psy a mačky, ale aj voľne žijúce vtáky a cicavce.",
+      "pub": 1798733760,
+      "s": "Teraz.sk",
+      "t": "WWF Slovensko vyzýva ľudí, aby sa vzdali petárd a ohňostrojov",
+      "ts": 1798734948.027674,
+      "u": "823bf866532a1597a65e"
     }
   ],
   "recent_alerts": [
@@ -7083,6 +7004,7 @@
     "0ce98d5316517ff8ac14": 1797572151.4900239,
     "0ce9e89ce6050f9faeee": 1798568468.058349,
     "0cfed9352dffd8b15d16": 1797926171.0524662,
+    "0d123f2c27d85ea54cf9": 1798734948.0276628,
     "0d1710a2a1ae656b742c": 1798574162.7292628,
     "0d217eb78401e99c43b9": 1798269067.0599468,
     "0d2fa1f24bba484b56d1": 1797765058.4002087,
@@ -7289,6 +7211,7 @@
     "13f31aaf88199e76093f": 1798456276.3563535,
     "13f70949d0c3d803ec5b": 1798259763.7288544,
     "13fac48cc6c261580e5c": 1797582106.400412,
+    "1411272c513398e331e0": 1798734948.0276706,
     "14178f891e5e0131c112": 1798625463.8910964,
     "14238c819af6ccd26853": 1797525377.3841321,
     "1443e07a6e04e7128710": 1798489277.2623296,
@@ -9463,7 +9386,6 @@
     "597ec2277b11c4096c2d": 1797858684.9154773,
     "598231b9fc5fb6621789": 1797960064.2013474,
     "5987a819f8207cf207fa": 1798724152.6529286,
-    "5987f6ffefda8646b40d": 1797523880.9018238,
     "599116bb9cc3ba7396f1": 1798269067.0599685,
     "5996533ebcda985209aa": 1798219262.6674306,
     "59a42d3be56003b2e75f": 1798438267.6493402,
@@ -9687,6 +9609,7 @@
     "60c5d80f1bd4128767a1": 1797936958.4468412,
     "60c7125067140cdc8ce0": 1797922574.9617426,
     "60cb32bd57a5f0fa2bea": 1798263376.0587647,
+    "60d927b7b834fc71de0b": 1798734948.027678,
     "60e89078f387dac1d047": 1797605771.986697,
     "60ea3df28e5a6eb3b094": 1797610251.7593532,
     "60ea4f2e78cdc85972f7": 1797855052.9495904,
@@ -9705,6 +9628,7 @@
     "615bbc8c081e19c116fb": 1797690060.3487065,
     "6170683132abf44aa74b": 1798279860.7171462,
     "61793816ad76e708bec1": 1797620153.6188443,
+    "617d8cf983bb560b1ca3": 1798734948.0276682,
     "61857bb7c2c223cd9f11": 1797765058.4002042,
     "618f6130a6711bebcd69": 1798205749.9410632,
     "61916753a0c90917dd17": 1798695354.467642,
@@ -10527,7 +10451,6 @@
     "7c5dae4c5c6fd53ace3c": 1797546053.640144,
     "7c753effbcfc834ce596": 1798366260.9161975,
     "7c80cd9f057e748a7dff": 1798196149.6971195,
-    "7c92a73f22793e95581d": 1797523880.9018302,
     "7c93da52735d226a886d": 1798529750.121076,
     "7c98e53103edb6e97300": 1798287067.24449,
     "7c9e9146ae0b8c5b3348": 1798726262.9797142,
@@ -10702,6 +10625,7 @@
     "82290a320526e9bc76df": 1798301466.0195916,
     "822a96bf39d50bffc026": 1798728951.0242536,
     "8238e50bf59ae012fdb6": 1798373483.8449562,
+    "823bf866532a1597a65e": 1798734948.0276728,
     "823e4794547d3993ea35": 1798052159.6157444,
     "82475d58ba7b0d5abc33": 1797867351.9086547,
     "824876bd8dbd6f1439f3": 1797713747.1630642,
@@ -10883,6 +10807,7 @@
     "87f156d4ef3cb201e816": 1798104090.9779048,
     "88095d272df33d3f14a2": 1798654870.7713783,
     "880d69aff005d63bc33f": 1797604572.7402973,
+    "8818b97273921a9e283a": 1798734948.027675,
     "88196e8f90a9c0867826": 1798369912.1252806,
     "882e51d07bc73a0aed00": 1797574256.274299,
     "883974e42c98cf0c8d77": 1797741355.6390707,
@@ -11630,7 +11555,6 @@
     "9e5c60cf600ea5c6df05": 1797854149.082442,
     "9e61e538adcb3cb1e54b": 1797670547.8575668,
     "9e66da160883cb0f2c78": 1797852958.717666,
-    "9e6e19d1677ccccba79d": 1797523880.9018278,
     "9e6ec62635e87cd4931c": 1797542455.062237,
     "9e767d915bc65290012d": 1798544151.2136436,
     "9e803c30483cabe0cfba": 1798311497.2215772,
@@ -12044,7 +11968,6 @@
     "ac6c82efae011c947e29": 1798394172.224604,
     "ac7b7008e76cc0a480a5": 1798089086.4718213,
     "ac80e934ccd08ade7915": 1798120554.2165406,
-    "ac820b8b98436a56d954": 1797523880.9018207,
     "ac859dfa86ca5ea2a04d": 1797863771.7315593,
     "ac88d174e89b9c4d6ccd": 1798464970.56699,
     "ac8dd92e26e5557836f9": 1798039279.730107,
@@ -12262,6 +12185,7 @@
     "b391b4fb297adc5eb191": 1797531659.1810668,
     "b39bd3d2b4b699bff535": 1797672060.3300107,
     "b39ca0c6026534308f6b": 1798616168.4257271,
+    "b39ce236b754f3149b85": 1798734948.0276716,
     "b3a3d48fbe6b6c56be39": 1797604572.7403057,
     "b3b27343cc1fb3c91d12": 1797612945.6741405,
     "b3b511bbe44af0f5e4c4": 1798461352.7505856,
@@ -13136,7 +13060,6 @@
     "cf47ca29b38c0a20d457": 1798651262.2686853,
     "cf4d2be377bc09fd7b8e": 1798109750.6611612,
     "cf4e9277003173676c50": 1797664855.2926302,
-    "cf4f555682c9ff93fd0e": 1797523880.9018264,
     "cf578ad1832487a3208e": 1798636274.1509132,
     "cf643d2c489792420d36": 1798556159.1122937,
     "cf648c75407058727981": 1798524662.5792663,
@@ -13221,7 +13144,6 @@
     "d2366c8400fec8a837e0": 1798382156.4428096,
     "d23ea64210b1e4b5d0a2": 1798654870.771367,
     "d24435ee396e396422ee": 1798107066.0021012,
-    "d2459a93dc237011e9d4": 1797523880.9018335,
     "d24a3876e26802bd3d65": 1797598555.3056002,
     "d24d2a6074e28f3ac58c": 1797962168.7760606,
     "d2578f182f20022405b3": 1798179065.4581633,
@@ -14572,7 +14494,6 @@
     "fcb7fc7a709662bcfe6b": 1798346157.2821012,
     "fcc46c7d7a67e2744b15": 1797616551.701372,
     "fccc56967ddac682b3ea": 1798012549.7861173,
-    "fce8ab4d703e70f85e65": 1797523880.9018123,
     "fd014adb1c31ed6733bb": 1798647680.7954917,
     "fd0510d3d679db031063": 1797688554.303169,
     "fd0870560ea15ebb2e6c": 1798397771.6714215,
@@ -14678,90 +14599,58 @@
       "error": null,
       "name": "Aktuality",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "dennikn": {
       "error": null,
       "name": "Denník N",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "noviny": {
       "error": null,
       "name": "Noviny.sk",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "pravda": {
       "error": null,
       "name": "Pravda",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "sme": {
       "error": null,
       "name": "SME",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "sme_gnews": {
       "error": null,
       "name": "SME (GNews)",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "ta3": {
       "error": null,
       "name": "TA3",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "teraz": {
       "error": null,
       "name": "Teraz.sk",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     },
     "tnlive": {
       "error": null,
       "name": "TN Live",
       "ok": true,
-      "ts": 1798733469.9722035
+      "ts": 1798734948.0276375
     }
   },
   "sport_recent": [
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/club-brugge-trener-alfred-schreuder-navrat-2026123016203025122",
-      "p": "Holandský futbalový tréner Alfred Schreuder nahradil Ivana Leka na lavičke úradujúceho belgického majstra Club Bruggy. Klub v stredu oznámil zmenu na poste trénera po sérii siedmich zápasov, v ktorých dosiahol jediné víťazstvo.",
-      "s": "Šport.sk",
-      "t": "Účastník Ligy majstrov mení trénera. Vracia sa bývalý asistent Juliana Nagelsmanna",
-      "ts": 1798647680.7954893,
-      "u": "73b3395b5593867fb396"
-    },
-    {
-      "l": "https://sport.aktuality.sk/futbal/clanok/gianluigi-buffon-pauza-futbal-diplom-studium-2026123016022968258",
-      "p": "Bývalý taliansky reprezentačný brankár sa zapísal do posledného ročníka účtovníckeho odboru.",
-      "s": "Šport.sk",
-      "t": "Prečo si dal pauzu od futbalu? Gianluigi Buffon sa priznal k podvodu: Už by som to neurobil",
-      "ts": 1798647680.795491,
-      "u": "28d39f1a7ffeee1cfac8"
-    },
-    {
-      "l": "https://www.teraz.sk/sport/slovaci-bodovali-v-nhl-orszagh-ich-pr/1019033-clanok.html",
-      "p": "Calgary je zatiaľ mimo pozícií zaručujúcich účasť v play off, po 40 odohraných dueloch je s 36 bodmi na 14. mieste.",
-      "s": "TERAZ.SK",
-      "t": "Slováci bodovali v NHL, Országh ich prišiel osobne skontrolovať",
-      "ts": 1798647680.7954924,
-      "u": "fd014adb1c31ed6733bb"
-    },
-    {
-      "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1poZ1Nadl9Ya2xvUlZpZEhrOHJGZlhoRlhQTUxLbDRDNWIyY0JYcTYwcHYzY2pNUW9PZDlfV1hoTGw2TW1MMmNkbEtDNEM1Tk8yLUNkQ19wbF8zUE1MNWlObjBPdnYtdkVSenNrUERMWHhaemtfR2Q3SnRBNHV1cjdxcDdla2NIYUFQYjVkQUE3d2ZVT1Uzcm9Qb3pVQkdGRGliYWd3?oc=5",
-      "p": "Vlhová sa v slalome trápi a výhoda sa jej míňa. Dokedy si ešte bude žrebovať číslo? Sportnet",
-      "s": "SPORTNET",
-      "t": "Vlhová sa v slalome trápi a výhoda sa jej míňa. Dokedy si ešte bude žrebovať číslo?",
-      "ts": 1798648555.6326642,
-      "u": "2bf6880688a5b0535a5f"
-    },
     {
       "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVW92enNTRDY3azJfMkpVRGJLdDZ2bUNtb2M5Mks3YUtiODFsTzNYZlpUWTZTSzZDVTZmTi1jV2hoTmVEZFlabm1iTmlqVTJSdFpMNEllMEFXSTJPWGU4YlUzMkNKME5fWUtOcmF4S3drbUF4RUI0VUdIcXY2TGkzbHloU1FQbFVuRmNBaXBzcjQtWE1DdkU1Si14VHdzUVZq?oc=5",
       "p": "Országh sledoval naživo dvojicu Slovákov v NHL. Témou bola aj účasť na MS v hokeji Sportnet",
@@ -16097,6 +15986,22 @@
       "t": "ONLINE Lotyšsko - Švajčiarsko / MS v hokeji U20",
       "ts": 1798733469.9722545,
       "u": "dc36e88a51b0b6493071"
+    },
+    {
+      "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQUt6Tnp1bDhmUDItd3gzSFB5SEdLVTk0X3JYUUxlVWtzLW9kLVpucmlUbnlZMGxOLWlmOXJMUGYxcjUxNjJJU2pwUU50Ym1ZVmRFcXYwTVF0a1BLN0JjU0NMdGMzTGt5dFJ2ekxVbFlHeHkzQWUzWllOWFF1bU00bDQzbGU5OFU3eHNjZjlMam85Yks4UWUtVmpjamlNS2lYZURKQjYwYjlZQ0o1djN5VnpYZw?oc=5",
+      "p": "Diskusia: Kráľovná slalomu bude iba diváčkou. Shiffrinová po triumfe oznámila nečakané rozhodnutie Sportnet",
+      "s": "SPORTNET",
+      "t": "Diskusia: Kráľovná slalomu bude iba diváčkou. Shiffrinová po triumfe oznámila nečakané rozhodnutie",
+      "ts": 1798734948.0276768,
+      "u": "8818b97273921a9e283a"
+    },
+    {
+      "l": "https://www.teraz.sk/sport/futbal-brazilsky-stredopoliar-andre-za/1019290-clanok.html",
+      "p": "Dvadsaťročný stredný záložník má za sebou vydarenú sezónu 2026, a to aj napriek nestabilným výsledkom Corinthiansu, ktorý v brazílskej lige obsadil až 12. miesto.",
+      "s": "TERAZ.SK",
+      "t": "Brazílsky stredopoliar Andre zamieril z Corinthiansu do Neapola",
+      "ts": 1798734948.0276787,
+      "u": "60d927b7b834fc71de0b"
     }
   ],
   "sport_source_status": {
@@ -16104,25 +16009,25 @@
       "error": null,
       "name": "Šport.sk",
       "ok": true,
-      "ts": 1798733469.972226
+      "ts": 1798734948.0276566
     },
     "sportnet_gnews": {
       "error": null,
       "name": "SPORTNET",
       "ok": true,
-      "ts": 1798733469.9722283
+      "ts": 1798734948.0276592
     },
     "teraz_sport": {
       "error": null,
       "name": "TERAZ.SK",
       "ok": true,
-      "ts": 1798733469.9722314
+      "ts": 1798734948.027661
     },
     "tvnoviny_sport_gnews": {
       "error": null,
       "name": "TVNOVINY.sk",
       "ok": true,
-      "ts": 1798733469.97223
+      "ts": 1798734948.0276604
     }
   }
 }
